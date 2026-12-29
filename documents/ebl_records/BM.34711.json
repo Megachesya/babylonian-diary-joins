@@ -1,0 +1,1069 @@
+{
+ "museumNumber": {
+  "prefix": "BM",
+  "number": "34711",
+  "suffix": ""
+ },
+ "accession": {
+  "prefix": "Sp-II",
+  "number": "200",
+  "suffix": ""
+ },
+ "publication": "LBAT 329; Sachs-Hunger, Astronomical Diaries II, no. -187 A",
+ "acquisitions": [],
+ "description": "Astronomical Diary for SE 124. + Sp-III.249 + 1882,0704.131. LBAT 329; Sachs and Hunger, ADART II, no. -187 A.",
+ "cdliImages": [],
+ "collection": "Babylon",
+ "legacyScript": "NB",
+ "traditionalReferences": [
+  "AD -187 A",
+  "AD -187.A",
+  "AD -187A",
+  "AD 2 -187 A",
+  "AD 2 -187.A",
+  "AD 2 -187A",
+  "AD 2 No. -187 A",
+  "AD 2 No. -187.A",
+  "AD 2 No. -187A",
+  "AD 2 Nr. -187 A",
+  "AD 2 Nr. -187.A",
+  "AD 2 Nr. -187A",
+  "AD 2 n-187 A",
+  "AD 2 n-187.A",
+  "AD 2 n-187A",
+  "AD 2 no. -187 A",
+  "AD 2 no. -187.A",
+  "AD 2 no. -187A",
+  "AD 2, -187 A",
+  "AD 2, -187.A",
+  "AD 2, -187A",
+  "AD 2, No. -187 A",
+  "AD 2, No. -187.A",
+  "AD 2, No. -187A",
+  "AD 2, Nr. -187 A",
+  "AD 2, Nr. -187.A",
+  "AD 2, Nr. -187A",
+  "AD 2, n-187 A",
+  "AD 2, n-187.A",
+  "AD 2, n-187A",
+  "AD 2, no. -187 A",
+  "AD 2, no. -187.A",
+  "AD 2, no. -187A",
+  "AD II -187 A",
+  "AD II -187.A",
+  "AD II -187A",
+  "AD II No. -187 A",
+  "AD II No. -187.A",
+  "AD II No. -187A",
+  "AD II Nr. -187 A",
+  "AD II Nr. -187.A",
+  "AD II Nr. -187A",
+  "AD II n-187 A",
+  "AD II n-187.A",
+  "AD II n-187A",
+  "AD II no. -187 A",
+  "AD II no. -187.A",
+  "AD II no. -187A",
+  "AD II, -187 A",
+  "AD II, -187.A",
+  "AD II, -187A",
+  "AD II, No. -187 A",
+  "AD II, No. -187.A",
+  "AD II, No. -187A",
+  "AD II, Nr. -187 A",
+  "AD II, Nr. -187.A",
+  "AD II, Nr. -187A",
+  "AD II, n-187 A",
+  "AD II, n-187.A",
+  "AD II, n-187A",
+  "AD II, no. -187 A",
+  "AD II, no. -187.A",
+  "AD II, no. -187A",
+  "AD No. -187 A",
+  "AD No. -187.A",
+  "AD No. -187A",
+  "AD Nr. -187 A",
+  "AD Nr. -187.A",
+  "AD Nr. -187A",
+  "AD n-187 A",
+  "AD n-187.A",
+  "AD n-187A",
+  "AD no. -187 A",
+  "AD no. -187.A",
+  "AD no. -187A",
+  "AD, -187 A",
+  "AD, -187.A",
+  "AD, -187A",
+  "AD, No. -187 A",
+  "AD, No. -187.A",
+  "AD, No. -187A",
+  "AD, Nr. -187 A",
+  "AD, Nr. -187.A",
+  "AD, Nr. -187A",
+  "AD, n-187 A",
+  "AD, n-187.A",
+  "AD, n-187A",
+  "AD, no. -187 A",
+  "AD, no. -187.A",
+  "AD, no. -187A",
+  "ADART -187 A",
+  "ADART -187.A",
+  "ADART -187A",
+  "ADART 2 -187 A",
+  "ADART 2 -187.A",
+  "ADART 2 -187A",
+  "ADART 2 326-335 No. -187.A",
+  "ADART 2 No. -187 A",
+  "ADART 2 No. -187.A",
+  "ADART 2 No. -187A",
+  "ADART 2 Nr. -187 A",
+  "ADART 2 Nr. -187.A",
+  "ADART 2 Nr. -187A",
+  "ADART 2 Pl. 131-132, 132a",
+  "ADART 2 n-187 A",
+  "ADART 2 n-187.A",
+  "ADART 2 n-187A",
+  "ADART 2 no. -187 A",
+  "ADART 2 no. -187.A",
+  "ADART 2 no. -187A",
+  "ADART 2, -187 A",
+  "ADART 2, -187.A",
+  "ADART 2, -187A",
+  "ADART 2, 326-335 No. -187.A",
+  "ADART 2, No. -187 A",
+  "ADART 2, No. -187.A",
+  "ADART 2, No. -187A",
+  "ADART 2, Nr. -187 A",
+  "ADART 2, Nr. -187.A",
+  "ADART 2, Nr. -187A",
+  "ADART 2, Pl. 131-132, 132a",
+  "ADART 2, n-187 A",
+  "ADART 2, n-187.A",
+  "ADART 2, n-187A",
+  "ADART 2, no. -187 A",
+  "ADART 2, no. -187.A",
+  "ADART 2, no. -187A",
+  "ADART II -187 A",
+  "ADART II -187.A",
+  "ADART II -187A",
+  "ADART II No. -187 A",
+  "ADART II No. -187.A",
+  "ADART II No. -187A",
+  "ADART II Nr. -187 A",
+  "ADART II Nr. -187.A",
+  "ADART II Nr. -187A",
+  "ADART II n-187 A",
+  "ADART II n-187.A",
+  "ADART II n-187A",
+  "ADART II no. -187 A",
+  "ADART II no. -187.A",
+  "ADART II no. -187A",
+  "ADART II, -187 A",
+  "ADART II, -187.A",
+  "ADART II, -187A",
+  "ADART II, No. -187 A",
+  "ADART II, No. -187.A",
+  "ADART II, No. -187A",
+  "ADART II, Nr. -187 A",
+  "ADART II, Nr. -187.A",
+  "ADART II, Nr. -187A",
+  "ADART II, n-187 A",
+  "ADART II, n-187.A",
+  "ADART II, n-187A",
+  "ADART II, no. -187 A",
+  "ADART II, no. -187.A",
+  "ADART II, no. -187A",
+  "ADART No. -187 A",
+  "ADART No. -187.A",
+  "ADART No. -187A",
+  "ADART Nr. -187 A",
+  "ADART Nr. -187.A",
+  "ADART Nr. -187A",
+  "ADART n-187 A",
+  "ADART n-187.A",
+  "ADART n-187A",
+  "ADART no. -187 A",
+  "ADART no. -187.A",
+  "ADART no. -187A",
+  "ADART, -187 A",
+  "ADART, -187.A",
+  "ADART, -187A",
+  "ADART, No. -187 A",
+  "ADART, No. -187.A",
+  "ADART, No. -187A",
+  "ADART, Nr. -187 A",
+  "ADART, Nr. -187.A",
+  "ADART, Nr. -187A",
+  "ADART, n-187 A",
+  "ADART, n-187.A",
+  "ADART, n-187A",
+  "ADART, no. -187 A",
+  "ADART, no. -187.A",
+  "ADART, no. -187A",
+  "LBAT 329",
+  "LBAT No. 329",
+  "LBAT no. 329",
+  "LBAT, 329",
+  "Pinches, LBAT 329",
+  "Sachs/Hunger, Diaries -187 A",
+  "Sachs/Hunger, Diaries -187.A",
+  "Sachs/Hunger, Diaries -187A",
+  "Sachs/Hunger, Diaries 2 -187 A",
+  "Sachs/Hunger, Diaries 2 -187.A",
+  "Sachs/Hunger, Diaries 2 -187A",
+  "Sachs/Hunger, Diaries 2 No. -187 A",
+  "Sachs/Hunger, Diaries 2 No. -187.A",
+  "Sachs/Hunger, Diaries 2 No. -187A",
+  "Sachs/Hunger, Diaries 2 Nr. -187 A",
+  "Sachs/Hunger, Diaries 2 Nr. -187.A",
+  "Sachs/Hunger, Diaries 2 Nr. -187A",
+  "Sachs/Hunger, Diaries 2 n-187 A",
+  "Sachs/Hunger, Diaries 2 n-187.A",
+  "Sachs/Hunger, Diaries 2 n-187A",
+  "Sachs/Hunger, Diaries 2 no. -187 A",
+  "Sachs/Hunger, Diaries 2 no. -187.A",
+  "Sachs/Hunger, Diaries 2 no. -187A",
+  "Sachs/Hunger, Diaries 2, -187 A",
+  "Sachs/Hunger, Diaries 2, -187.A",
+  "Sachs/Hunger, Diaries 2, -187A",
+  "Sachs/Hunger, Diaries 2, No. -187 A",
+  "Sachs/Hunger, Diaries 2, No. -187.A",
+  "Sachs/Hunger, Diaries 2, No. -187A",
+  "Sachs/Hunger, Diaries 2, Nr. -187 A",
+  "Sachs/Hunger, Diaries 2, Nr. -187.A",
+  "Sachs/Hunger, Diaries 2, Nr. -187A",
+  "Sachs/Hunger, Diaries 2, n-187 A",
+  "Sachs/Hunger, Diaries 2, n-187.A",
+  "Sachs/Hunger, Diaries 2, n-187A",
+  "Sachs/Hunger, Diaries 2, no. -187 A",
+  "Sachs/Hunger, Diaries 2, no. -187.A",
+  "Sachs/Hunger, Diaries 2, no. -187A",
+  "Sachs/Hunger, Diaries II -187 A",
+  "Sachs/Hunger, Diaries II -187.A",
+  "Sachs/Hunger, Diaries II -187A",
+  "Sachs/Hunger, Diaries II No. -187 A",
+  "Sachs/Hunger, Diaries II No. -187.A",
+  "Sachs/Hunger, Diaries II No. -187A",
+  "Sachs/Hunger, Diaries II Nr. -187 A",
+  "Sachs/Hunger, Diaries II Nr. -187.A",
+  "Sachs/Hunger, Diaries II Nr. -187A",
+  "Sachs/Hunger, Diaries II n-187 A",
+  "Sachs/Hunger, Diaries II n-187.A",
+  "Sachs/Hunger, Diaries II n-187A",
+  "Sachs/Hunger, Diaries II no. -187 A",
+  "Sachs/Hunger, Diaries II no. -187.A",
+  "Sachs/Hunger, Diaries II no. -187A",
+  "Sachs/Hunger, Diaries II, -187 A",
+  "Sachs/Hunger, Diaries II, -187.A",
+  "Sachs/Hunger, Diaries II, -187A",
+  "Sachs/Hunger, Diaries II, No. -187 A",
+  "Sachs/Hunger, Diaries II, No. -187.A",
+  "Sachs/Hunger, Diaries II, No. -187A",
+  "Sachs/Hunger, Diaries II, Nr. -187 A",
+  "Sachs/Hunger, Diaries II, Nr. -187.A",
+  "Sachs/Hunger, Diaries II, Nr. -187A",
+  "Sachs/Hunger, Diaries II, n-187 A",
+  "Sachs/Hunger, Diaries II, n-187.A",
+  "Sachs/Hunger, Diaries II, n-187A",
+  "Sachs/Hunger, Diaries II, no. -187 A",
+  "Sachs/Hunger, Diaries II, no. -187.A",
+  "Sachs/Hunger, Diaries II, no. -187A",
+  "Sachs/Hunger, Diaries No. -187 A",
+  "Sachs/Hunger, Diaries No. -187.A",
+  "Sachs/Hunger, Diaries No. -187A",
+  "Sachs/Hunger, Diaries Nr. -187 A",
+  "Sachs/Hunger, Diaries Nr. -187.A",
+  "Sachs/Hunger, Diaries Nr. -187A",
+  "Sachs/Hunger, Diaries n-187 A",
+  "Sachs/Hunger, Diaries n-187.A",
+  "Sachs/Hunger, Diaries n-187A",
+  "Sachs/Hunger, Diaries no. -187 A",
+  "Sachs/Hunger, Diaries no. -187.A",
+  "Sachs/Hunger, Diaries no. -187A",
+  "Sachs/Hunger, Diaries, -187 A",
+  "Sachs/Hunger, Diaries, -187.A",
+  "Sachs/Hunger, Diaries, -187A",
+  "Sachs/Hunger, Diaries, No. -187 A",
+  "Sachs/Hunger, Diaries, No. -187.A",
+  "Sachs/Hunger, Diaries, No. -187A",
+  "Sachs/Hunger, Diaries, Nr. -187 A",
+  "Sachs/Hunger, Diaries, Nr. -187.A",
+  "Sachs/Hunger, Diaries, Nr. -187A",
+  "Sachs/Hunger, Diaries, n-187 A",
+  "Sachs/Hunger, Diaries, n-187.A",
+  "Sachs/Hunger, Diaries, n-187A",
+  "Sachs/Hunger, Diaries, no. -187 A",
+  "Sachs/Hunger, Diaries, no. -187.A",
+  "Sachs/Hunger, Diaries, no. -187A"
+ ],
+ "museum": "THE_BRITISH_MUSEUM",
+ "width": {
+  "value": 18.0
+ },
+ "length": {
+  "value": 11.0
+ },
+ "thickness": {
+  "value": 5.0
+ },
+ "joins": [
+  [
+   {
+    "museumNumber": {
+     "prefix": "BM",
+     "number": "34711",
+     "suffix": ""
+    },
+    "isChecked": true,
+    "joinedBy": "",
+    "date": "",
+    "note": "",
+    "legacyData": "",
+    "isInFragmentarium": true,
+    "isEnvelope": false
+   },
+   {
+    "museumNumber": {
+     "prefix": "1882,0704",
+     "number": "131",
+     "suffix": ""
+    },
+    "isChecked": true,
+    "joinedBy": "",
+    "date": "",
+    "note": "",
+    "legacyData": "",
+    "isInFragmentarium": true,
+    "isEnvelope": false
+   },
+   {
+    "museumNumber": {
+     "prefix": "Sp-III",
+     "number": "249",
+     "suffix": ""
+    },
+    "isChecked": true,
+    "joinedBy": "",
+    "date": "",
+    "note": "",
+    "legacyData": "",
+    "isInFragmentarium": true,
+    "isEnvelope": false
+   }
+  ]
+ ],
+ "record": [
+  {
+   "user": "Sachs/Hunger",
+   "type": "Transliteration",
+   "date": "2025-11-16T19:01:15.410236"
+  }
+ ],
+ "folios": [
+  {
+   "name": "JS",
+   "number": "II 674a"
+  },
+  {
+   "name": "JS",
+   "number": "II 674b"
+  }
+ ],
+ "signs": "ABZ61 ABZ480 ABZ532 24 ABZ406v2 ABZ480 ABZ13 ABZ73 ABZ397 ABZ130 ABZ7 ABZ411 ABZ480 ABZ112 ABZ537 ABZ536 ABZ579 ABZ545 ABZ151 ABZ533 ABZ52 ABZ459a ABZ480 ABZ470 ABZ70 ABZ7 ABZ483 ABZ112 ABZ579 ABZ374 ABZ480 ABZ411 ABZ411 ABZ592 ABZ427 ABZ570 ABZ411 ABZ411 ABZ411 ABZ1 ABZ449\nABZ1 ABZ449 ABZ1 ABZ69 N N ABZ480 ABZ545 ABZ206 ABZ411 ABZ411 ABZ411 ABZ570 ABZ318 ABZ480 ABZ49 ABZ592 ABZ545 ABZ545 ABZ1 ABZ393 ABZ13 ABZ411 ABZ319 ABZ142 ABZ586 ABZ480 ABZ480 ABZ480 ABZ545 ABZ545 ABZ49 ABZ411 ABZ366 ABZ396 ABZ206\nABZ427 ABZ598a ABZ115 ABZ427 ABZ411 ABZ411 ABZ411 ABZ592 ABZ112 ABZ76 N N ABZ598a ABZ545 ABZ545 ABZ461 ABZ545 ABZ411 ABZ411 ABZ10 ABZ10 ABZ13 ABZ411 ABZ319 ABZ427 ABZ598b ABZ115 ABZ427\nABZ1 ABZ449 ABZ144 ABZ480 ABZ480 ABZ318 ABZ480 ABZ545 ABZ206 ABZ480 ABZ112 ABZ545 ABZ597 ABZ112 ABZ77 ABZ75 ABZ15 ABZ411 ABZ13 ABZ411 ABZ319 ABZ598b ABZ1 ABZ367 ABZ483 ABZ112 ABZ579 ABZ13 ABZ586 ABZ427 ABZ598n1 ABZ115 ABZ427\nABZ427 ABZ598 ABZ107 ABZ1 ABZ69 ABZ592 ABZ376 ABZ381 ABZ480 ABZ318 ABZ115 ABZ427 ABZ112 ABZ579 ABZ13 ABZ586 ABZ411 ABZ112 ABZ579 ABZ554 ABZ13 ABZ586 ABZ427 11 ABZ115 ABZ427\nABZ480 ABZ545 ABZ481 ABZ427 12 ABZ115 ABZ427 ABZ411 ABZ411 ABZ411 ABZ592 ABZ376 ABZ306 ABZ597 ABZ115 ABZ536 N ABZ318 ABZ411 ABZ411 ABZ411 N ABZ318 ABZ480 ABZ433 ABZ537 12 ABZ470 ABZ473 ABZ545 ABZ75 ABZ60 ABZ427 13\nABZ570 ABZ318 13 4 ABZ411 X ABZ70 ABZ480 X ABZ532 ABZ112 ABZ579 ABZ374 ABZ112 ABZ579 ABZ13 ABZ586 ABZ411 ABZ411 ABZ411 ABZ87 ABZ458 ABZ483 ABZ483 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411\nABZ427 ABZ470 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ308 ABZ376 X ABZ597 ABZ367 ABZ69 ABZ74 ABZ74 ABZ570 ABZ318 ABZ411 ABZ411 ABZ411 ABZ74 ABZ318 ABZ480 ABZ545 ABZ481 ABZ470 ABZ112 ABZ579 ABZ554 ABZ13\n17 ABZ545 ABZ545 ABZ1 ABZ538 ABZ592 ABZ411 ABZ480 ABZ99 ABZ545 ABZ15 ABZ545 ABZ68 ABZ13 ABZ411 ABZ319 ABZ427 18\nN ABZ318 ABZ427 19 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ592 ABZ151 N N ABZ427 ABZ411 ABZ411 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ1 ABZ449 ABZ296 ABZ77 ABZ579 ABZ480 ABZ318 ABZ411 ABZ411 ABZ112 ABZ579 ABZ13 ABZ586 ABZ427 21\nABZ112 ABZ579 ABZ13 ABZ586 ABZ427 22 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ592 ABZ1 ABZ597 ABZ449 ABZ461 ABZ1 ABZ1 ABZ570 ABZ74 ABZ318 ABZ411 ABZ411 ABZ411 ABZ74 ABZ318 ABZ480 ABZ545 ABZ481 22 ABZ112 ABZ579 ABZ13 ABZ586 ABZ427 23 ABZ112 ABZ579 ABZ13\nABZ427 25 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ592 ABZ393 ABZ597 ABZ49 ABZ570 ABZ318 ABZ427 26 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ306 ABZ393 ABZ597 ABZ112 ABZ480 ABZ480 ABZ480 ABZ318 ABZ427 27 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ1 ABZ449 ABZ113 ABZ74 ABZ318 27 9 X ABZ366\nABZ545 ABZ52 ABZ214 ABZ461 ABZ435 ABZ367 ABZ399 ABZ111 ABZ111 BAN₂ ABZ15 ABZ565 ABZ342 ABZ111 ABZ111 BAN₂ ABZ192 ABZ111 ABZ111 ABZ313 ABZ335 BARIG BAN₂ ABZ367 ABZ296 ABZ231 BARIG BAN₂\nABZ480 ABZ480 ABZ595 ABZ468 ABZ381 ABZ535 ABZ545 ABZ142 ABZ75 ABZ545 ABZ376 ABZ381 ABZ1 ABZ295 ABZ1 ABZ69 ABZ1 ABZ295 ABZ1 ABZ69 ABZ52 ABZ1 ABZ76 ABZ144 ABZ480 ABZ1 ABZ76 ABZ297 ABZ381 ABZ411 ABZ13 ABZ597 ABZ545 ABZ533 ABZ75 ABZ449 ABZ533 ABZ52 ABZ214 ABZ579 ABZ322 4 ABZ112 ABZ206\nABZ52 ABZ56 ABZ411 ABZ411 ABZ411 ABZ411 ABZ211 ABZ70 ABZ7 ABZ579 ABZ406v2 ABZ374 ABZ480 ABZ411 ABZ411 ABZ592 ABZ411 ABZ411 ABZ411 ABZ1 ABZ449 ABZ376 ABZ381 ABZ570 ABZ318 ABZ480 ABZ545 ABZ206 ABZ411 ABZ411 ABZ411 ABZ480 ABZ74 ABZ318 ABZ480 ABZ49 ABZ592 ABZ427 ABZ570 ABZ411 ABZ411 ABZ411 ABZ1 ABZ449 ABZ112 ABZ76 ABZ480 ABZ74 ABZ318 ABZ411 ABZ411 ABZ411 ABZ480 ABZ480 ABZ480 ABZ318 ABZ480 ABZ49 ABZ592\nABZ1 ABZ449 ABZ1 ABZ69 N N ABZ480 ABZ545 ABZ206 ABZ480 ABZ384 ABZ545 ABZ77 ABZ75 ABZ480 ABZ112 ABZ545 ABZ597 ABZ112 X X ABZ480 ABZ480 ABZ480 ABZ297 ABZ381 ABZ1 ABZ545 ABZ1 ABZ295 ABZ570 ABZ318 ABZ306 ABZ376 ABZ381 ABZ297 ABZ381 ABZ480 ABZ74 ABZ318 ABZ480 ABZ49 ABZ592 ABZ449 ABZ366 ABZ433 ABZ579 16 ABZ70 ABZ7 ABZ148 X ABZ449\nX N ABZ70 ABZ376 ABZ381 ABZ427 4 ABZ115 ABZ427 ABZ411 ABZ411 ABZ411 ABZ1 ABZ449 ABZ376 ABZ449 ABZ597 ABZ403 ABZ76 ABZ480 ABZ480 ABZ480 ABZ318 ABZ1 ABZ449 ABZ144 ABZ480 ABZ480 ABZ480 ABZ480 ABZ318 ABZ480 ABZ545 ABZ206 ABZ107 ABZ1 ABZ69 ABZ592 ABZ112 ABZ76 ABZ570 ABZ74 ABZ318 ABZ107 ABZ144 ABZ480 ABZ480 ABZ433 ABZ1 ABZ481 ABZ545\nABZ308 ABZ376 ABZ449 ABZ597 ABZ403 ABZ76 14 ABZ112 ABZ427 ABZ598a ABZ115 ABZ427 ABZ411 ABZ411 ABZ411 ABZ306 ABZ376 ABZ306 ABZ597 ABZ403 ABZ76 ABZ480 ABZ74 ABZ318 ABZ427 ABZ598b ABZ598b ABZ112 ABZ579 ABZ13 ABZ586 ABZ427 ABZ598n1 ABZ112 ABZ579 ABZ13 ABZ586 ABZ427 ABZ598 ABZ115 ABZ427 ABZ112 ABZ579 ABZ13 ABZ537 ABZ13\nABZ115 ABZ427 ABZ545 ABZ1 ABZ393 ABZ13 ABZ411 ABZ536 ABZ598 ABZ322 ABZ532 ABZ112 ABZ579 ABZ13 ABZ586 ABZ10 ABZ15 ABZ411 ABZ13 ABZ233 ABZ537 ABZ427 9 ABZ115 ABZ427 ABZ112 ABZ579 ABZ13 ABZ537 ABZ10 ABZ15 ABZ411 ABZ491 ABZ78 ABZ57 ABZ13 ABZ83 ABZ233 ABZ537 ABZ322 ABZ427 ABZ545 9 ABZ322 ABZ532\nABZ13 ABZ70 ABZ298 ABZ545 ABZ427 ABZ411 ABZ112 ABZ579 ABZ13 ABZ586 ABZ115 ABZ427 ABZ411 ABZ411 ABZ411 ABZ592 ABZ376 ABZ449 ABZ597 ABZ115 ABZ536 ABZ480 ABZ74 ABZ318 ABZ411 ABZ411 ABZ411 ABZ74 ABZ318 ABZ480 ABZ545 ABZ481 ABZ411 ABZ322 ABZ532 ABZ112 ABZ579 ABZ13 ABZ586 ABZ148 11 ABZ376 ABZ381 ABZ1 ABZ295 ABZ545 ABZ427 12 ABZ115 ABZ411 ABZ411 ABZ411 ABZ306 ABZ376 ABZ376 N N\nABZ427 13 ABZ115 ABZ427 ABZ411 ABZ411 ABZ411 ABZ1 ABZ449 ABZ101 ABZ486 ABZ597 ABZ112 N N 13 N ABZ545 ABZ112 ABZ579 ABZ374 ABZ427 14 ABZ598b ABZ532 ABZ112 ABZ579 ABZ374 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ308 ABZ74 ABZ74 ABZ597 ABZ295 ABZ537 ABZ480 ABZ480 ABZ480 ABZ318 ABZ411 ABZ411 ABZ411 ABZ74 ABZ318 ABZ480 ABZ433 ABZ537 14 N ABZ70\nABZ112 ABZ579 ABZ75 ABZ60 ABZ427 ABZ470 ABZ598b ABZ427 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ592 ABZ74 ABZ74 ABZ306 N N ABZ411 ABZ411 ABZ411 ABZ142 ABZ586 ABZ480 ABZ433 ABZ537 ABZ470 18 ABZ70 ABZ597 ABZ297 ABZ381 ABZ427 16 ABZ115 ABZ427 ABZ112 ABZ579 ABZ13 ABZ537 ABZ13 ABZ411 ABZ536 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ306 ABZ376 ABZ306 ABZ597 ABZ560 ABZ597 ABZ49 N N\nABZ1 ABZ69 ABZ480 ABZ144 ABZ480 ABZ376 ABZ367 ABZ232 ABZ84 ABZ545 ABZ75 ABZ579 ABZ589 ABZ533 ABZ15 ABZ314 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ592\nABZ318 ABZ427 ABZ411 ABZ411 ABZ107 ABZ1 ABZ69 ABZ308 ABZ376 ABZ306 ABZ597 ABZ403 ABZ76 N N\nABZ393 ABZ597 ABZ49\nX X X\nABZ1 ABZ69 ABZ1 ABZ69 ABZ395 ABZ532 ABZ545 ABZ148 ABZ470 ABZ297 ABZ381 ABZ1 ABZ545 ABZ1 ABZ395 ABZ532 ABZ449\nABZ13 ABZ1 ABZ559 ABZ52 ABZ214 ABZ480 ABZ480 ABZ480 18 ABZ166 ABZ371 ABZ461 ABZ211 X X ABZ480 ABZ545 24\nABZ598n1 ABZ480 ABZ308 ABZ461 X ABZ324 ABZ167 ABZ383 ABZ533 ABZ597 X X X ABZ12 ABZ586 X\nX ABZ545 ABZ75 ABZ597 ABZ61 ABZ545 ABZ297 ABZ411 ABZ537 ABZ438 ABZ533 ABZ480 ABZ13 ABZ99 ABZ13 ABZ350 ABZ598a ABZ13 ABZ533 ABZ343 ABZ533 ABZ480 ABZ515 ABZ457 ABZ545 ABZ411 ABZ480 ABZ515 ABZ595 ABZ597 ABZ557 ABZ545 ABZ411 ABZ579 ABZ533 ABZ545 ABZ230 ABZ211 ABZ538 ABZ75\nABZ597 ABZ1 ABZ354 ABZ142 ABZ579 ABZ545 X X X X X ABZ61 ABZ579 ABZ94 ABZ68 ABZ457 X X X X ABZ61 ABZ579 ABZ94 ABZ480 ABZ480 ABZ480 ABZ545 ABZ461 ABZ330 ABZ314 X X ABZ483 ABZ483 ABZ231 ABZ559 ABZ381 ABZ1 ABZ366 ABZ597 ABZ10\nABZ58 ABZ306 ABZ381 4 ABZ406v2 ABZ1 ABZ133 ABZ564 ABZ55 ABZ133 ABZ343 ABZ142 ABZ597 ABZ324 ABZ115 ABZ483 X X X ABZ297 ABZ533 ABZ411 ABZ537 ABZ438 ABZ533 ABZ480 ABZ13 ABZ99 ABZ13 ABZ350 ABZ598a ABZ13 ABZ533 ABZ343 ABZ533 ABZ480 ABZ515 ABZ457 ABZ545\nABZ411 ABZ480 ABZ515 ABZ595 ABZ597 ABZ557 ABZ545 ABZ411 ABZ579 ABZ533 ABZ545 ABZ230 ABZ211 ABZ211 ABZ538 ABZ75 ABZ330 ABZ384 ABZ381 ABZ324 ABZ115 ABZ483 ABZ411 ABZ308 ABZ461 ABZ533 ABZ330 ABZ40 ABZ597 ABZ324 ABZ115 ABZ483\nABZ354 ABZ9 ABZ545 ABZ461 ABZ59 ABZ59 ABZ597 ABZ480 ABZ449 ABZ595 ABZ468 ABZ85 ABZ480 ABZ480 ABZ13 ABZ151 ABZ205 ABZ126 ABZ75 ABZ397 ABZ381 ABZ214 ABZ330 ABZ295 ABZ295 ABZ308 ABZ461 ABZ411 ABZ330 ABZ371 ABZ59 ABZ457 ABZ308\nABZ597 ABZ1 ABZ308 ABZ461 ABZ468 ABZ85 ABZ480 ABZ480 ABZ13 ABZ151 ABZ597 ABZ533 ABZ381 ABZ214 ABZ480 ABZ324 ABZ115 ABZ483 ABZ458 ABZ206 ABZ211 ABZ538 ABZ75 ABZ381 ABZ214 ABZ480 ABZ324 ABZ381 ABZ480 ABZ406v2 ABZ58 ABZ306 ABZ297 ABZ533 ABZ537 ABZ438 ABZ533 ABZ480 ABZ13 ABZ99 ABZ13 ABZ350 ABZ598a\nABZ411 ABZ13 ABZ533 ABZ343 ABZ533 ABZ1 ABZ449 ABZ13 ABZ103 ABZ465 ABZ367 NUN&NUN ABZ461 ABZ347 ABZ468 ABZ85 ABZ90 ABZ383 ABZ597 ABZ13 ABZ75 ABZ468 ABZ85 ABZ597 ABZ13 ABZ350 ABZ598a ABZ411 ABZ536 ABZ539 ABZ115 ABZ597 ABZ480 ABZ13 ABZ295 ABZ597 ABZ206 ABZ331 ABZ151 ABZ597 ABZ1 ABZ324 ABZ371 ABZ367 ABZ308 ABZ597 ABZ533 ABZ230\nX ABZ61 ABZ579 ABZ94 ABZ1 ABZ324 ABZ371 ABZ367 ABZ308 ABZ597 ABZ533 ABZ381 ABZ206 ABZ296 ABZ331e+152i ABZ151 ABZ597 ABZ1 ABZ9 ABZ86 ABZ381 ABZ545 ABZ579 ABZ142 ABZ376 ABZ400 ABZ381 ABZ214 ABZ480 ABZ324 ABZ343 ABZ545 ABZ58 ABZ306 ABZ381 ABZ598a\nABZ297 ABZ533 ABZ411 ABZ537 ABZ438 ABZ533 ABZ1 ABZ324 X X X ABZ335 ABZ230 ABZ211 ABZ381 13 ABZ406v2 ABZ480 ABZ38 ABZ74 ABZ395 ABZ58 ABZ381 14 ABZ406v2 ABZ480 ABZ190 ABZ111 ABZ83 ABZ597 ABZ324 ABZ84 ABZ335\nABZ354 ABZ142 ABZ579 ABZ13 ABZ97 ABZ13 ABZ70 ABZ70 ABZ579 ABZ411 ABZ13 ABZ533 ABZ343 ABZ533 ABZ597 ABZ74 ABZ395 ABZ461 ABZ13 ABZ399 ABZ597 ABZ1 ABZ449 ABZ342 ABZ480 ABZ38 ABZ74 ABZ395 ABZ461 ABZ206 ABZ533 ABZ231 ABZ296 ABZ586 ABZ69 ABZ297 ABZ533 ABZ411 ABZ537 ABZ438 ABZ533 ABZ1 ABZ411 ABZ15\nX X X X ABZ86 ABZ172 ABZ458 ABZ206 ABZ397 ABZ411 ABZ480 ABZ5 ABZ397 ABZ318 ABZ366 ABZ1 ABZ384 ABZ214 ABZ128 ABZ86 ABZ535 ABZ9 ABZ313 ABZ342 ABZ461 X\nX X X X X ABZ86 ABZ458 ABZ206 ABZ342 ABZ330 ABZ312 ABZ533 ABZ597 ABZ139 ABZ296 ABZ86 ABZ537 ABZ1 ABZ384 ABZ142 ABZ172 ABZ398 ABZ396 ABZ296 X X ABZ172\nABZ381 21 ABZ151 ABZ139 ABZ38 ABZ74 ABZ395 ABZ461 ABZ480 ABZ308 ABZ461 ABZ58 ABZ306 ABZ480 ABZ324 ABZ115 ABZ483 ABZ458 ABZ206 ABZ297 ABZ411 ABZ537 ABZ438 ABZ480 ABZ13 ABZ99 ABZ13 ABZ350 ABZ598a ABZ411 ABZ13 ABZ533 ABZ343 ABZ533 ABZ230 ABZ211 ABZ211 ABZ538 ABZ75\nABZ381 ABZ214 ABZ1 ABZ538 ABZ592 ABZ139 ABZ308 ABZ461 ABZ480 ABZ38 ABZ112 ABZ537 ABZ461 ABZ397 ABZ579 ABZ597 ABZ480 ABZ411 ABZ15 ABZ396 ABZ579 LAGAB×HAL ABZ106 ABZ333 ABZ411 ABZ579 LAGAB×HAL ABZ151 ABZ381 ABZ206 ABZ52 ABZ214\nABZ52 ABZ367 ABZ411 ABZ411 ABZ411 ABZ75 ABZ60 ABZ112 ABZ579 ABZ554 ABZ13 ABZ537 ABZ427 ABZ480 ABZ107 ABZ297 ABZ381 ABZ592 ABZ376 ABZ306 ABZ597 ABZ115 ABZ536 4 ABZ318 ABZ322 ABZ427 ABZ532 ABZ396 ABZ308 ABZ49 ABZ396 ABZ322 ABZ427 ABZ570 ABZ411 ABZ411 ABZ411 ABZ306 ABZ297 ABZ381 ABZ570\nABZ13 ABZ586 ABZ480 ABZ480 ABZ480 ABZ1 ABZ69 ABZ1 ABZ433 ABZ1 ABZ69 ABZ395 ABZ532 ABZ449 ABZ75 ABZ60 ABZ322 ABZ532 ABZ545 X X ABZ411 ABZ480 ABZ545 ABZ570 ABZ545 ABZ480 ABZ480 ABZ480 ABZ545 ABZ15 ABZ68 ABZ457 ABZ427 4 ABZ115 ABZ427 ABZ411 ABZ411 ABZ411 ABZ306 ABZ296 ABZ335 N N\nABZ427 ABZ598a ABZ411 ABZ411 ABZ411 ABZ306 ABZ101 ABZ486 ABZ597 ABZ49 ABZ480 ABZ74 ABZ318 ABZ598a ABZ112 ABZ579 ABZ13 ABZ586 ABZ427 ABZ598b ABZ115 ABZ427 ABZ411 ABZ411 ABZ411 ABZ1 ABZ449 ABZ74 ABZ74 ABZ449 ABZ480 ABZ480 ABZ480 ABZ318 ABZ598b ABZ322 ABZ532 ABZ545 ABZ13 ABZ7 ABZ308 ABZ371 ABZ167 ABZ427 ABZ598n1 ABZ115 ABZ427 ABZ411 ABZ411 ABZ411\nABZ586 ABZ112 ABZ206 ABZ598n1 ABZ112 ABZ579 ABZ13 ABZ586 ABZ427 ABZ598 ABZ115 ABZ427 ABZ411 ABZ411 ABZ411 ABZ306 ABZ376 ABZ306 ABZ597 ABZ560 ABZ597 ABZ49 N N ABZ112 ABZ579 ABZ13 ABZ586 ABZ598 ABZ322 ABZ532 ABZ112 ABZ579 ABZ13 ABZ586 ABZ427 9 ABZ115 ABZ427 ABZ112 ABZ579 ABZ13\nABZ427 11 ABZ115 ABZ427 ABZ411 ABZ411 ABZ411 ABZ1 ABZ449 ABZ444 ABZ306 ABZ597 ABZ579 ABZ480 ABZ74 ABZ318 ABZ427 12 ABZ112 ABZ579 ABZ13 ABZ537 12 ABZ112 ABZ579 ABZ13 ABZ586 ABZ427 13 ABZ115 ABZ427 ABZ411 ABZ411 ABZ411\nABZ139 11 ABZ60 ABZ75 ABZ449 ABZ427 14 ABZ570 ABZ532 ABZ374 ABZ427 ABZ537 ABZ49 ABZ396 ABZ206 ABZ427 ABZ470 11 ABZ427 ABZ374 ABZ112 ABZ579 ABZ13 ABZ586 ABZ107\nABZ427 16 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ1 ABZ449 ABZ376 ABZ592 ABZ597 ABZ115 ABZ10 ABZ124 N N ABZ427 17 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ306 ABZ113 ABZ480 ABZ74 ABZ318 17 ABZ112 ABZ579 ABZ13 ABZ586 ABZ427 18 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ306 ABZ376 ABZ366 ABZ597 ABZ15 ABZ12 ABZ295 N N\nABZ480 ABZ480 ABZ480 ABZ545 ABZ15 ABZ545 ABZ68 ABZ457 ABZ13 ABZ411 ABZ319 ABZ322 ABZ532 ABZ396 ABZ411 ABZ411 ABZ112 ABZ579 ABZ13 ABZ586 ABZ112 ABZ396 ABZ427 21 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ1 ABZ449 ABZ112 ABZ76 N N\nABZ427 23 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ306 ABZ376 ABZ306 ABZ597 ABZ403 ABZ76 ABZ480 ABZ318 ABZ411 ABZ411 ABZ411 ABZ142 ABZ586 ABZ480 X X ABZ427 24 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ306 ABZ144 ABZ480 N N ABZ480 ABZ433 ABZ206 ABZ411 ABZ411 ABZ411 ABZ572 ABZ318 ABZ480 ABZ112 ABZ433 24 ABZ112 ABZ579 ABZ13 ABZ586 ABZ112 ABZ206\nABZ427 27 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ306 ABZ1 ABZ69 ABZ570 X ABZ318 ABZ480 ABZ433 ABZ206 ABZ427 28 ABZ545 ABZ545 28 9 ABZ366 ABZ75 ABZ60 ABZ545 ABZ545 ABZ52 ABZ214 ABZ461 ABZ435\nABZ111 ABZ313 ABZ335 BARIG ABZ383 ABZ367 ABZ296 ABZ231 ABZ62 ABZ539 ABZ396 ABZ579 ABZ598a ABZ342 ABZ70 ABZ142 ABZ75 ABZ545 ABZ376 ABZ381 ABZ1 ABZ76 ABZ148\nABZ52 ABZ214 ABZ579 ABZ322 ABZ99 ABZ480 ABZ480 ABZ480 ABZ99 ABZ411 ABZ74 ABZ318 ABZ481 29 ABZ70 ABZ139 12 ABZ99 ABZ470\nABZ99 ABZ87 ABZ597 ABZ85 ABZ231 ABZ308 ABZ597 ABZ139 ABZ52 ABZ459a ABZ99 ABZ69 ABZ52 ABZ367 ABZ597 ABZ61 ABZ480 ABZ532 24 ABZ406v2 ABZ480 ABZ13 ABZ411 ABZ480 ABZ112 ABZ579 ABZ545 ABZ151 ABZ533",
+ "notes": {
+  "text": "",
+  "parts": []
+ },
+ "references": [
+  {
+   "id": "RN808a",
+   "type": "DISCUSSION",
+   "pages": "no. 329",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "RN808a",
+    "type": "book",
+    "title": "Late Babylonian Astronomical and Related Texts",
+    "title-short": "LBAT",
+    "author": [
+     {
+      "family": "Pinches",
+      "given": "Theophilus G."
+     },
+     {
+      "family": "Strassmaier",
+      "given": "Johann"
+     }
+    ],
+    "editor": [
+     {
+      "family": "Sachs",
+      "given": "Abraham"
+     },
+     {
+      "family": "Schaumberger",
+      "given": "Johann"
+     }
+    ],
+    "collection-title": "Brown University Studies",
+    "container-title-short": "LBAT",
+    "publisher": "Brown University Press",
+    "publisher-place": "Providence, RI",
+    "issued": {
+     "date-parts": [
+      [
+       1955
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "RN808xy",
+   "type": "EDITION",
+   "pages": "326-335 No. -187.A",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "RN808xy",
+    "author": [
+     {
+      "family": "Sachs",
+      "given": "Abraham"
+     },
+     {
+      "family": "Hunger",
+      "given": "Hermann"
+     }
+    ],
+    "title": "Astronomical Diaries and Related Texts from Babylonia. Volume II. Diaries from 261 B.C. to 165 B.C.",
+    "publisher": "Österreichische Akademie der Wissenschaften",
+    "collection-title": "Astronomical Diaries and Related Text from Babylonia",
+    "container-title-short": "ADART",
+    "collection-number": "2",
+    "publisher-place": "Wien",
+    "type": "book",
+    "citation-label": "RN808xy",
+    "issued": {
+     "date-parts": [
+      [
+       1989
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "RN808xy",
+   "type": "COPY",
+   "pages": "Pl. 131-132, 132a",
+   "notes": "No. -187.A",
+   "linesCited": [],
+   "document": {
+    "id": "RN808xy",
+    "author": [
+     {
+      "family": "Sachs",
+      "given": "Abraham"
+     },
+     {
+      "family": "Hunger",
+      "given": "Hermann"
+     }
+    ],
+    "title": "Astronomical Diaries and Related Texts from Babylonia. Volume II. Diaries from 261 B.C. to 165 B.C.",
+    "publisher": "Österreichische Akademie der Wissenschaften",
+    "collection-title": "Astronomical Diaries and Related Text from Babylonia",
+    "container-title-short": "ADART",
+    "collection-number": "2",
+    "publisher-place": "Wien",
+    "type": "book",
+    "citation-label": "RN808xy",
+    "issued": {
+     "date-parts": [
+      [
+       1989
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "RN808xy",
+   "type": "PHOTO",
+   "pages": "Pl. 130, 133",
+   "notes": "No. -187.A",
+   "linesCited": [],
+   "document": {
+    "id": "RN808xy",
+    "author": [
+     {
+      "family": "Sachs",
+      "given": "Abraham"
+     },
+     {
+      "family": "Hunger",
+      "given": "Hermann"
+     }
+    ],
+    "title": "Astronomical Diaries and Related Texts from Babylonia. Volume II. Diaries from 261 B.C. to 165 B.C.",
+    "publisher": "Österreichische Akademie der Wissenschaften",
+    "collection-title": "Astronomical Diaries and Related Text from Babylonia",
+    "container-title-short": "ADART",
+    "collection-number": "2",
+    "publisher-place": "Wien",
+    "type": "book",
+    "citation-label": "RN808xy",
+    "issued": {
+     "date-parts": [
+      [
+       1989
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "RN3551",
+   "type": "DISCUSSION",
+   "pages": "261",
+   "notes": "Astronomical Diary for SE 124. + Sp-III.249 + 1882,0704.131. LBAT 329; Sachs and Hunger, ADART II, no. -187 A.",
+   "linesCited": [],
+   "document": {
+    "id": "RN3551",
+    "author": [
+     {
+      "family": "Leichty",
+      "given": "Erle"
+     },
+     {
+      "family": "Finkel",
+      "given": "Irving L."
+     },
+     {
+      "family": "Walker",
+      "given": "Christopher B.F."
+     }
+    ],
+    "title": "Catalogue of the Babylonian Tablets in the British Museum. Volumes IV-V",
+    "publisher": "Zaphon",
+    "publisher-place": "Münster",
+    "collection-title": "Dubsar",
+    "container-title-short": "Dubsar",
+    "collection-number": "10",
+    "title-short": "Catalogue of the Babylonian Tablets in the British Museum",
+    "volume": "4-5",
+    "type": "book",
+    "issued": {
+     "date-parts": [
+      [
+       2019
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "everling2013materials",
+   "type": "DISCUSSION",
+   "pages": "",
+   "notes": "Seleucid Era (311-146 B.C.) > Antiochus III - Seleucus IV, SE year 124. - (188/187 B.C.): Pinches, LBAT 329. (SE.124.o.o, o)",
+   "linesCited": [],
+   "document": {
+    "id": "everling2013materials",
+    "author": [
+     {
+      "family": "Everling",
+      "given": "J."
+     }
+    ],
+    "publisher-place": "Pécs",
+    "issued": {
+     "date-parts": [
+      [
+       2000
+      ],
+      [
+       2013
+      ]
+     ]
+    },
+    "URL": "https://btk.pte.hu/sites/btk.pte.hu/files/tortenettudomanyi-intezet/SEAL/sea-l_3_jeverling_materials_vol1.pdf",
+    "collection-number": "3",
+    "collection-title": "Specimina Electronica Antiquitatis – Libri",
+    "title": "Materials for the Study of First Millennium B.C. Babylonian Texts. Volume 1. Chronological List of Babylonian Texts from the First Millennium B.C. Babylonia",
+    "type": "book"
+   }
+  },
+  {
+   "id": "RN698",
+   "type": "DISCUSSION",
+   "pages": "203, 217",
+   "notes": "Astronomical Diary. Sachs and Hunger, ADART II, no. -187 A.",
+   "linesCited": [],
+   "document": {
+    "id": "RN698",
+    "author": [
+     {
+      "given": "Joachim",
+      "family": "Oelsner"
+     }
+    ],
+    "title": "Materialien zur babylonischen Gesellschaft und Kultur in hellenistischer Zeit",
+    "publisher": "Eötvös Loránd Tudományegyetem",
+    "publisher-place": "Budapest",
+    "URL": "http://books.google.com/books/about/Materialien_zur_babylonischen_Gesellscha.html?id=Mb1tAAAAMAAJ",
+    "type": "book",
+    "citation-label": "RN698",
+    "issued": {
+     "date-parts": [
+      [
+       1986
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "Lopez2023Catalogue",
+   "type": "DISCUSSION",
+   "pages": "",
+   "notes": "124 (SE); provenance: Babylon",
+   "linesCited": [],
+   "document": {
+    "id": "Lopez2023Catalogue",
+    "title": "Catalogue of Cuneiform Tablets from the Hellenistic and Parthian Periods",
+    "type": "book",
+    "issued": {
+     "date-parts": [
+      [
+       2023
+      ]
+     ]
+    },
+    "author": [
+     {
+      "family": "López",
+      "given": "Daniel"
+     }
+    ]
+   }
+  },
+  {
+   "id": "vanderspek2025babylonian",
+   "type": "EDITION",
+   "pages": "§2 398-409",
+   "notes": "Diary -187A \\[Bibliography: ADART 2:326–35 and plates 130–33; LBAT \\*329; Del Monte 1997, 66–68; Mitsuma 2008, 2015b; Pirngruber 2010, 538; Hackl 2021b; Graslin-Thomé, Clancier, and Monerie 2023, 211–17.\\]",
+   "linesCited": [],
+   "document": {
+    "id": "vanderspek2025babylonian",
+    "author": [
+     {
+      "family": "Spek",
+      "given": "R. J.",
+      "non-dropping-particle": "van der"
+     },
+     {
+      "family": "Finkel",
+      "given": "Irving L."
+     },
+     {
+      "family": "Pirngruber",
+      "given": "Reinhard"
+     },
+     {
+      "family": "Stevens",
+      "given": "Kathryn"
+     }
+    ],
+    "publisher-place": "Atlanta, GA",
+    "issued": {
+     "date-parts": [
+      [
+       2025
+      ]
+     ]
+    },
+    "genre": "Book",
+    "publisher": "SBL Press",
+    "ISBN": "9781628375879 (paperback); 9781628375886 (hardback); 9781628375893 (eBook)",
+    "title": "Babylonian Chronographic Texts from the Hellenistic Period",
+    "type": "book",
+    "URL": "https://cart.sbl-site.org/books/061560P"
+   }
+  },
+  {
+   "id": "graslin-thomé2023la",
+   "type": "TRANSLATION",
+   "pages": "211-217",
+   "notes": "AD 2, -187 A, r. 4-18; journal astronomique; Date: 187 a. C.; Provenance: Babylone, bibliothèque de l'Esagil",
+   "linesCited": [],
+   "document": {
+    "id": "graslin-thomé2023la",
+    "author": [
+     {
+      "family": "Graslin-Thomé",
+      "given": "Laetitia"
+     },
+     {
+      "family": "Clancier",
+      "given": "Philippe"
+     },
+     {
+      "family": "Monerie",
+      "given": "Julien"
+     }
+    ],
+    "publisher-place": "Paris",
+    "issued": {
+     "date-parts": [
+      [
+       2023
+      ]
+     ]
+    },
+    "publisher": "Les Belles Lettres",
+    "ISBN": "9782251454139",
+    "number-of-pages": "336",
+    "title": "La Babylonie hellénistique. Textes traduits et commentés",
+    "type": "book"
+   }
+  },
+  {
+   "id": "stevens2019babylon",
+   "type": "DISCUSSION",
+   "pages": "201 fn. 11",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "stevens2019babylon",
+    "type": "chapter",
+    "title": "From Babylon to Baḫtar: the Geography of the Astronomical Diaries",
+    "author": [
+     {
+      "family": "Stevens",
+      "given": "Kathryn"
+     }
+    ],
+    "editor": [
+     {
+      "family": "Haubold",
+      "given": "Johannes"
+     },
+     {
+      "family": "Steele",
+      "given": "John"
+     },
+     {
+      "family": "Stevens",
+      "given": "Kathryn"
+     }
+    ],
+    "container-title": "Keeping Watch in Babylon. The Astronomical Diaries in Context",
+    "collection-title": "Culture and History of the Ancient Near East",
+    "collection-number": "100",
+    "publisher": "Brill",
+    "publisher-place": "Leiden/Boston",
+    "issued": {
+     "date-parts": [
+      [
+       2019
+      ]
+     ]
+    },
+    "page": "198–236",
+    "DOI": "10.1163/9789004397767_009"
+   }
+  },
+  {
+   "id": "visscher2019royal",
+   "type": "DISCUSSION",
+   "pages": "243, 247 fn. 35, 253 fn. 55",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "visscher2019royal",
+    "type": "chapter",
+    "title": "Royal Presence in the Astronomical Diaries",
+    "author": [
+     {
+      "family": "Visscher",
+      "given": "Marijn"
+     }
+    ],
+    "editor": [
+     {
+      "family": "Haubold",
+      "given": "Johannes"
+     },
+     {
+      "family": "Steele",
+      "given": "John"
+     },
+     {
+      "family": "Stevens",
+      "given": "Kathryn"
+     }
+    ],
+    "container-title": "Keeping Watch in Babylon. The Astronomical Diaries in Context",
+    "collection-title": "Culture and History of the Ancient Near East",
+    "collection-number": "100",
+    "publisher": "Brill",
+    "publisher-place": "Leiden/Boston",
+    "issued": {
+     "date-parts": [
+      [
+       2019
+      ]
+     ]
+    },
+    "page": "237–268",
+    "DOI": "10.1163/9789004397767_010"
+   }
+  },
+  {
+   "id": "haubold2019history",
+   "type": "DISCUSSION",
+   "pages": "290 fn. 54",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "haubold2019history",
+    "type": "chapter",
+    "title": "History and Historiography in the Early Parthian Diaries",
+    "author": [
+     {
+      "family": "Haubold",
+      "given": "Johannes"
+     }
+    ],
+    "editor": [
+     {
+      "family": "Haubold",
+      "given": "Johannes"
+     },
+     {
+      "family": "Steele",
+      "given": "John"
+     },
+     {
+      "family": "Stevens",
+      "given": "Kathryn"
+     }
+    ],
+    "container-title": "Keeping Watch in Babylon. The Astronomical Diaries in Context",
+    "collection-title": "Culture and History of the Ancient Near East",
+    "collection-number": "100",
+    "publisher": "Brill",
+    "publisher-place": "Leiden/Boston",
+    "issued": {
+     "date-parts": [
+      [
+       2019
+      ]
+     ]
+    },
+    "page": "269–293",
+    "DOI": "10.1163/9789004397767_011"
+   }
+  },
+  {
+   "id": "mitsuma2019relationship",
+   "type": "DISCUSSION",
+   "pages": "298",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "mitsuma2019relationship",
+    "type": "chapter",
+    "title": "The Relationship between Greco-Macedonian Citizens and the “Council of Elders” in the Arsacid Period: New Evidence from Astronomical Diary BM 35269 + 35347 + 35358",
+    "author": [
+     {
+      "family": "Mitsuma",
+      "given": "Yasuyuki"
+     }
+    ],
+    "editor": [
+     {
+      "family": "Haubold",
+      "given": "Johannes"
+     },
+     {
+      "family": "Steele",
+      "given": "John"
+     },
+     {
+      "family": "Stevens",
+      "given": "Kathryn"
+     }
+    ],
+    "container-title": "Keeping Watch in Babylon. The Astronomical Diaries in Context",
+    "collection-title": "Culture and History of the Ancient Near East",
+    "collection-number": "100",
+    "publisher": "Brill",
+    "publisher-place": "Leiden/Boston",
+    "issued": {
+     "date-parts": [
+      [
+       2019
+      ]
+     ]
+    },
+    "page": "294",
+    "DOI": "10.1163/9789004397767_012"
+   }
+  },
+  {
+   "id": "joannès2025les",
+   "type": "DISCUSSION",
+   "pages": "191-192 fn. 2",
+   "notes": "",
+   "linesCited": [
+    "r 11′"
+   ],
+   "document": {
+    "id": "joannès2025les",
+    "author": [
+     {
+      "family": "Joannès",
+      "given": "Francis"
+     }
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2025
+      ]
+     ]
+    },
+    "page": "191-220",
+    "container-title": "Ktêma: Civilisations de l'Orient, de la Grèce et de Rome antiques",
+    "title": "Les trésors des temples babyloniens et leur contenu au Ier millénaire avant notre ère",
+    "type": "article-journal",
+    "URL": "https://hal.science/hal-05458400v1",
+    "volume": "50"
+   }
+  }
+ ],
+ "uncuratedReferences": [
+  {
+   "document": "Clancier 2009 Les bibliothèques en Babylonie dans le deuxième moitié du 1er millénaire av. J.-C AOAT 363",
+   "pages": [
+    212
+   ],
+   "searchTerm": null
+  },
+  {
+   "document": "Sachs & Hunger 1989 Astronomical Diaries and Related Texts from Babylonia. Volume II. Diaries from 261 B.C. to 165 B.C AstrDiar 2",
+   "pages": [
+    163,
+    315
+   ],
+   "searchTerm": null
+  },
+  {
+   "document": "CatBM 6 Leichty [Tablets from Sippar 1]",
+   "pages": [
+    111
+   ],
+   "searchTerm": null
+  }
+ ],
+ "genres": [
+  {
+   "category": [
+    "CANONICAL",
+    "Technical",
+    "Astronomy",
+    "Astronomical Diaries"
+   ],
+   "uncertain": false
+  }
+ ],
+ "introduction": {
+  "text": "Created by Reinhard Pirngruber for the @url{https://oracc.museum.upenn.edu/adsd/}{Astronomical Diaries Digital Project} (2018–2022) and released under a @url{https://creativecommons.org/licenses/by-sa/3.0/}{CC BY-SA 3.0 License} (2007–2017). ADsD is an outcome of the research grant (P 30311) @url{https://doi.org/10.55776/P30311}{Astronomical Diaries Digital}, sponsored by the Austria Science Funds (FWF), carried out at the Austrian Academy of Sciences (Division: Austrian Centre for Digital Humanities) and led by Reinhard Pirngruber. Thanks are expressed to Reinhard Pirngruber for permission to use the edition here.",
+  "parts": [
+   {
+    "text": "Created by Reinhard Pirngruber for the ",
+    "type": "StringPart"
+   },
+   {
+    "url": "https://oracc.museum.upenn.edu/adsd/",
+    "text": "Astronomical Diaries Digital Project",
+    "type": "UrlPart"
+   },
+   {
+    "text": " (2018–2022) and released under a ",
+    "type": "StringPart"
+   },
+   {
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "text": "CC BY-SA 3.0 License",
+    "type": "UrlPart"
+   },
+   {
+    "text": " (2007–2017). ADsD is an outcome of the research grant (P 30311) ",
+    "type": "StringPart"
+   },
+   {
+    "url": "https://doi.org/10.55776/P30311",
+    "text": "Astronomical Diaries Digital",
+    "type": "UrlPart"
+   },
+   {
+    "text": ", sponsored by the Austria Science Funds (FWF), carried out at the Austrian Academy of Sciences (Division: Austrian Centre for Digital Humanities) and led by Reinhard Pirngruber. Thanks are expressed to Reinhard Pirngruber for permission to use the edition here.",
+    "type": "StringPart"
+   }
+  ]
+ },
+ "script": {
+  "period": "Hellenistic",
+  "periodModifier": "None",
+  "uncertain": false,
+  "sortKey": 18
+ },
+ "externalNumbers": {
+  "cdliNumber": "P364517",
+  "bmIdNumber": "W_Sp-II-200"
+ },
+ "projects": [
+  "RECC"
+ ],
+ "date": {
+  "year": {
+   "value": "124",
+   "isBroken": false,
+   "isUncertain": false
+  },
+  "month": {
+   "value": "",
+   "isBroken": false,
+   "isUncertain": false,
+   "isIntercalary": false
+  },
+  "day": {
+   "value": "",
+   "isBroken": false,
+   "isUncertain": false
+  },
+  "isAssyrianDate": false,
+  "isSeleucidEra": true
+ },
+ "datesInText": [],
+ "archaeology": {
+  "excavationNumber": null,
+  "site": null,
+  "isRegularExcavation": false,
+  "date": null,
+  "findspotId": null,
+  "findspot": null,
+  "isFindspotUncertain": null,
+  "siteId": null
+ },
+ "dossiers": [],
+ "namedEntities": [],
+ "realia": [],
+ "atf": "@obverse\n1. [MU 1 ME 24.KAM₂ {m}an-t]i-ʾu-uk-su u [{m}se-lu-ku A-šu₂ LUGAL{meš} {itu}DU₆] 1 15 na-su KUR₄ DIR muš ana šamaš₂ SIG GE₆# 2# sin# ina# [IGI? ...]\n#tr.en: [Year 124, kings Ant]iochus and [Seleucus, his son. Month VII,] the 1st (of which followed the 30th of the preceding month), sunset to moonset: 15°; it was bright, measured (despite) clouds; it was low to the sun. Night of the 2nd, the moon was [...] in fr[ont@sup{?} of ...,]\n2. [ina IGI dele-bat N N ana] ŠU₂# GUB sin 2 KUŠ₃ ana UL[U₃ SIG ... Š]U₂.ŠU₂ ina ZALAG₂ AN UTAH i-ṣa 3 ŠU₂.ŠU₂ ULU₃ u KUR ŠAR₂ GI[N ...]\n#tr.en: it stood [... in front of Venus to] the west, the moon being 2 cubits [low] to the sou[th ...] very overcast; last part of the night, a little rain shower. The 3rd, very overcast, gusty south and east winds blew [...]\n3. [... GE₆] 5# SAG GE₆ sin SIG SI-MAŠ₂ [N N ...] 5# ŠU₂.ŠU₂ ki ŠU₂ šamaš₂ GIR₂ GIR₂ AN UTAH GE₆ 6 SAG GE₆ [...]\n#tr.en: [... Night] of the 5th, beginning of the night, the moon was [...] below β Capricorni [...] The 5th, very overcast; at sunset, lightning flashed, rain shower. Night of the 6th, beginning of the night, [...]\n4. [... ina IGI GEN]NA 1 KUŠ₃ ana ŠU₂ GUB ana SI-šu₂ ša₂ S[I? kun-nu ... G]U₃ U AN UTAH 6 ina še-ri₃ DIR AN ZA GE₆ 7 SAG [GE₆ ...]\n#tr.en: [...] (the moon) stood 1 cubit [in front of Satu]rn to the west, [it was set] to its northern@sup{?} horn [..., th]under, rain shower. The 6th, in the morning, clouds were in the sky. Night of the 7th, beginning [of the night, ...]\n5. [... GE₆] 8# USAN dele-bat SIG MUL₂.BABBAR 1 KUŠ₃ [... SA]G GE₆ DIR AN ZA 10 DIR SAL AN ZA GE₆ 11 SAG G[E₆ ...]\n#tr.en: [... Night] of the 8th, first part of the night, Venus was 1 cubit below Jupiter [... beginn]ing of the night, clouds were in the sky. The 10th, thin clouds were in the sky. Night of the 11th, beginning of the ni[ght, ...]\n6. [... ana] ŠU₂# LAL GE₆ 12 SAG GE₆ sin [SIG MUL₂-ar₂-ša₂-SAG-HUN N KUŠ₃ sin N] KUŠ₃ ana NIM DIB 12 15.40 ŠU₂ NU PAP GE₆ 13 [...]\n#tr.en: [...] back to the west. Night of the 12th, beginning of the night, the moon was [nn cubits below α Arietis, the moon] having passed [nn] cubits to the east. The 12th, moonset to sunrise: 15° 40'; I did not watch. Night of the 13th, [...]\n7. [...] 2?# KUŠ₃ 13 4 10+[x na ...] 1#+x# ME DIR muš DIR AN ZA sin TUR₃ NIGIN ina ZALAG₂ sin [...]\n#tr.en: [...] 2@sup{?} cubits. The 13th, [sunrise to moonset:] 4° 10+[x' ...] moonrise to sunset: ⸢1+x⸣, measured (despite) clouds; clouds were in the sky, the moon was surrounded by a halo; last part of the night, the moon [...]\n8. [... GE₆ 15 ina ZALAG₂ sin e MUL₂-x]-ša₂-še-pit₂-MAŠ.MAŠ 2 KUŠ₃ sin ½ KUŠ₃ ana ŠU₂ LAL 15 DIR SAL A[N ...]\n#tr.en: [... Night of the 15th, last part of the night, the moon was] 2 cubits [above η/μ] Geminorum, the moon being 1/2 cubit back to the west. The 15th, thin clouds were [in the sky ...]\n9. [...] 17 ŠU₂.ŠU₂ ina KIN.SIG U 1-en-šu₂ GU₃-šu₂ ŠUB AN UTAH GE₆ [18 ...]\n#tr.en: [...] The 17th, very overcast; in the afternoon, it thundered once, rain shower. Night [of the 18th, ...]\n10. [... N] KUŠ₃ GE₆ 19 ina ZALAG₂ sin SIG L[UGAL N N] GE₆ 20 ina ZALAG₂ sin ina IGI GIŠ.KUN-A 1 KUŠ₃ 20 DIR [AN] ZA GE₆ 21 [...]\n#tr.en: [... nn] cubits. Night of the 19th, last part of the night, the moon was [...] below α Leo[nis]. Night of the 20th, last part of the night, the moon was 1 cubit in front of ϑ Leonis. The 20th, clouds were in the [sky]. Night of the 21st, [...]\n11. [... D]IR AN ZA GE₆ 22 ina ZALAG₂ sin SIG DELE-[ša₂-IG]I-ABSIN 2 ½ KUŠ₃ sin ½ KUŠ₃ ana ŠU₂ LAL 22 DIR AN ZA GE₆ 23 DIR A[N ...]\n#tr.en: [... cl]ouds were in the sky. Night of the 22nd, last part of the night, the moon was 2 1/2 cubits below γ Virginis, the moon being 1/2 cubit back to the west. The 22nd, clouds were in the sky. Night of the 23rd, clouds [...] the sky [...]\n12. [... GE₆ 25 ina ZALA]G₂ sin SIG RIN₂-ša₂-ULU₃ 2 KUŠ₃ GE₆ 26 [ina] ZALAG₂ sin ar₂ RIN₂-ša₂-SI 3 KUŠ₃ GE₆ 27 ina ZALAG₂ sin ina IGI SI₄ ½ KUŠ₃ 27 9 [(x) KUR ...]\n#tr.en: [... Night of the 25th, last part of the ni]ght, the moon was 2 cubits below α Librae. Night of the 26th, last part of the night, the moon was 3 cubits behind β Librae. Night of the 27th, last part of the night, the moon was 1/2 cubit in front of α Scorpii. The 27th, [moonrise to sunrise]: 9° [...]\n13. [...] ŠU₂ ITU BI KI.LAM še-im 2(GUR) GUR 5#(BAN₂#) ZU₂.LUM.MA 3(GUR) GUR 5(BAN₂) kas₃ 5(GUR) GUR sah-le₁₀ 3(BARIG) 2(BAN₂) ŠE.GIŠ.I₃ 1(BARIG) 5?(BAN₂) [...]\n#tr.en: [...] overcast. That month, the equivalent was: barley, 2 @i{kurru} 5 @i{sūtu}; dates, 3 @i{kurru} 5 @i{sūtu}; mustard, 5 @i{kurru}; cress, 3 @i{pānu} 2 @i{sūtu}; sesame, 1 @i{pānu} 5 @i{sūtu}@sup{?} [...]\n14. [... ana 1 GIN₂ KU₃.BABBAR e]p-šu₂ i-nu-šu₂ MUL₂.BABBAR ina PA dele-bat ina PA ina TIL I[T]U ina MAŠ₂ GENNA ina MAŠ₂ GU₄.UD u AN ša₂ ŠU₂{meš} NU IGI{meš} ITU BI ILLU 4 SI GIN [...]\n#tr.en: were sold [for 1 shekel of silver]. At that time, Jupiter was in Sagittarius; Venus was in Sagittarius, at the end of the month, in Capricorn; Saturn was in Capricorn; Mercury and Mars, which had set, were not visible. That month, the river level rose 4 fingers [...]\n$ single ruling\n15. [{itu}APIN 30 10 U]Š na-su a-kam₂ muš ana šamaš₂ SIG sin ina IG[I MU]L₂.BABBAR 2 KUŠ₃ ana ŠU₂ GUB sin 1 ½ KUŠ₃ ana ULU₃ SIG GE₆ 2 sin ina IGI SI MAŠ₂ 1 ½ KUŠ₃ sin 3 KUŠ₃ ana ULU₃ [SIG ...]\n#tr.en: [Month VIII, (the 1st of which was identical with) the 30th (of the preceding month),] sunset to moonset: [10]°, measured (despite) mist; it was low to the sun; the moon stood 2 cubits in front of Jupiter to the west, the moon being 1 1/2 cubits low to the south. Night of the 2nd, the moon was 1 1/2 cubits in front of β Capricorni, the moon being 3 cubits [low] to the south [...]\n16. [... ina IGI dele-bat N N] ana ŠU₂ GUB ana ŠA₃-šu₂ kun-nu ana SI-šu₂ ša₂ SI x# x# 3 GU₄.UD ina ŠU₂ ina PA 2 KUŠ₃ ar₂ MUL₂.BABBAR GU₄.UD 1 ½ KUŠ₃ ana ULU₃ SIG IGI KUR NIM-a 16 na-su i[n x IGI ...]\n#tr.en: [...] it stood [... in front of Venus] to the west; it was set towards its inside, ... to its northern horn. The 3rd, Mercury’s first appearance in the west in Sagittarius, 2 cubits behind Jupiter, Mercury being 1 1/2 cubits low to the south; it was bright (and) high, sunset to setting of Mercury: 16°, [(ideal) first appearance] o[n the xth ...]\n17. [x N na M]UL₂.BABBAR GE₆ 4 SAG GE₆ sin ina IGI MUL₂-IGI-ša₂-SU[HU]R-MAŠ₂ 3 KUŠ₃ ina IGI GENNA 3 KUŠ₃ ana ŠU₂ GUB USAN dele-bat SIG SI-MAŠ₂ 2 ½ KUŠ₃ USAN GENNA ana NIM [ina LAL-šu₂]\n#tr.en: [sunset to setting of Ju]piter: [nn°]. Night of the 4th, beginning of the night, the moon was 3 cubits in front of γ Capricorni, it stood 3 cubits in front of Saturn to the west; first part of the night, Venus was 2 1/2 cubits below β Capricorni; first part of the night, Saturn, while [moving back] to the east,\n18. [e MUL₂]-IGI-ša₂-SUHUR-MAŠ₂ 14 SI GE₆ 5 SAG GE₆ sin ar₂ M[U]L₂-ar₂-ša₂-SUHUR-MAŠ₂ 1 ½ KUŠ₃ GE₆ 6 6 DIR AN ZA GE₆ 7 DIR AN ZA GE₆ 8 SAG GE₆ DIR AN DIB A[N ...]\n#tr.en: was 14 fingers [above] γ Capricorni. Night of the 5th, beginning of the night, the moon was 1 1/2 cubits behind δ Capricorni. Night of the 6th (and) the 6th, clouds were in the sky. Night of the 7th, clouds were in the sky. Night of the 8th, beginning of the night, clouds crossed the sky, rain@sup{?} [...]\n19. [SAG] GE₆ ŠU₂ ina ZALAG₂ AN DUL 8 kal ME DIR AN ZA GIR₂ GU₃ U [A]N PISAN DIB GE₆ 9 SAG GE₆ DIR AN DIB GIR₂ GU₃ U ṣar-hu MAH AN rad PISAN DIB kal GE₆ ŠU₂ 9 kal [ME ...]\n#tr.en: [beginning] of the night, overcast; last part of the night, rain DUL. The 8th, all day clouds were in the sky, lightning, thunder, rain PISAN DIB. Night of the 9th, beginning of the night, clouds crossed the sky, lightning, much wailing thunder, cloudburst, PISAN DIB; all night overcast. The 9th, all day [...]\n20. [A]N na-al-šu₂ GE₆ 10 DIR AN ZA SAG GE₆ sin SIG MUL₂-IGI-ša₂-[SAG-HU]N 1 ½ KUŠ₃ sin ½ KUŠ₃ ana ŠU₂ LAL 10 kal ME DIR AN ZA in 11 MUL₂.BABBAR ina PA ŠU₂ GE₆ 12 SAG <GE₆> sin ar₂ MUL₂.M[UL₂ N N ...]\n#tr.en: dew. Night of the 10th, clouds were in the sky; beginning of the night, the moon was 1 1/2 cubits below β [Arie]tis, the moon being 1/2 cubit back to the west. The 10th, all day clouds were in the sky. Around the 11th, Jupiter’s last appearance in Sagittarius. Night of the 12th, beginning <of the night>, the moon was [...] behind η Tau[ri ...]\n21. GE₆# 13 SAG GE₆ sin ina IGI ŠUR-GIGIR-ša₂#-S[I N N 13 N ŠU₂ D]IR muš GE₆ 14 6 ME DIR muš ina ZALAG₂ sin e MAŠ.MAŠ-ša₂-SIPA 3 KUŠ₃ sin ½ KUŠ₃ ana NIM DIB 14 [N na]\n#tr.en: Night of the 13th, beginning of the night, the moon was [...] in front of β Tauri. [The 13th, moonset to sunrise: nn°;] measured (despite) clouds. Night of the 14th, moonrise to sunset: 6°, measured (despite) clouds; last part of the night, the moon was 3 cubits above γ Geminorum, the moon having passed 1/2 cubit to the east. The 14th, [sunrise to moonset: nn°;]\n22. [DIR N]U PAP GE₆ 15 6? G[E₆ ina ZALAG₂ sin SIG MAŠ.MAŠ-ar₂ N N sin i]-ṣa ana NIM DIB 15 18 na ša₂ GU₄.UD GE₆ 16 SAG GE₆ DIR AN DIB AN DUL ina ZALAG₂ sin ar₂ MUL₂-ar₂-ša₂-ALLA-ša₂-UL[U₃ N N]\n#tr.en: [clouds, I did] not watch. Night of the 15th, sunset to moonrise: 6°@sup{?}; [last part of the night, the moon was ... below β Geminorum, the moon] having passed a little to the east. The 15th, sunset to setting of Mercury: 18°. Night of the 16th, beginning of the night, clouds crossed the sky, rain DUL; last part of the night, the moon was [...] behind δ Cancri.\n23. [... dele-bat ana GEN]NA TE ŠE.ER.ZI-šu₂-nu a-ha-meš ka-šid? ina ZALAG₂ sin SIG [...]\n#tr.en: [... Venus] came close [to Sat]urn, their glows reached@sup{?} each other; last part of the night, the moon was [...] below [...]\n24. [...] KUŠ₃# GE₆# 20# USAN dele-bat e MUL₂-ar₂-ša₂-SU[HUR-MAŠ₂ N N ...]\n#tr.en: [...] cubits. Night of the 20th, first part of the night, Venus was [...] above δ Capricorni [...]\n25. [...] RIN₂?#-ša₂?#-ULU₃?# [...]\n#tr.en: [...] α Librae@sup{?} [...]\n@reverse\n1'. [...] x# x# x# [...]\n#tr.en: [...] ... [...]\n2'. [... dele-ba]t ina TIL zib{me} ŠU₂ in 15 GU₄.UD# [ina] ŠU₂# ina# [zib{me} IGI ...]\n#tr.en: [... Venu]s’ last appearance in the end of Pisces; around the 15th, Mercury’s [first appearance in] the west in [Pisces; ...]\n3'. [... AN ina] GU ITU BI [...] 3 18 DANNA ki UŠ [x x] ana ŠU₂ 24 [...]\n#tr.en: [... Mars was in] Aquarius. That month, [...] the 3rd@sup{?}, 18 double-hours ... [...] ... [...]\n4'. [...] 7? ana E{ki} [...] x# [...] E₂? gap?-pi?{meš} ša₂ x x [x] tar-ṣa x# [...]\n#tr.en: [...] the 7th@sup{?} to Babylon [...] ... [...] the house of ... which ... [...]\n5'. [...] x#-šu₂-nu ša₂ MU-šu₂# [...] GU₄ u {udu}S[ISKUR{meš} ana {d}EN {d}GAŠAN-ia₂ DINGIR{meš} GAL]{meš} ana bul-ṭi-šu₂ u ana bul-ṭu ša₂ DAM-šu₂ u A{meš}-šu₂ [DU₃ uš-kin-nu]\n#tr.en: [...] their ... [... sacrificed] cattle and sheep for his life and for the life of his wife and his sons [...]\n6'. [...] ša₂ ina ŠU{ii}-šu₂ x# x# x# x# [x] MU-a-ti₃ ŠUB-di x# [x x x] MU#-a-ti₃ 3-šu₂ KI {lu₂}SANGA? [x x] NIGIN ni-gu-tu₂ ina! [KUR GAR-at₂]\n#tr.en: [...] which were in his hands ... this ... this ... three times with the ... merry-making and [...]\n7'. [...] KU₄-ub U₄ 4.KAM₂ ina KA₂.SIKIL.LA KA₂ GAL-i ša₂ E₂.SAG.GIL₂ x# x# x# GU₄{meš} u {udu}[SISKUR]{meš} ana {d}EN {d}G[AŠAN-ia₂ DINGIR{meš} GAL{meš} ana bul-ṭi-šu₂]\n#tr.en: [...] entered. The 4th, at Kasikila, the great gate of Esangil ... cattle and sheep for Bēl, Bē[ltiya ...]\n8'. [u ana bul-ṭu] ša₂ DAM-šu₂ u A{meš}-šu₂ DU₃?-uš!# uš-kin-nu {lu₂}ŠA₃.TAM E₂.SAG.GIL₂ u E{ki}{meš} {lu₂}UKKIN ša₂ E₂.SAG.GIL₂ [...]\n#tr.en: [... for the life] of his wife and his sons he sacrificed (and) prostrated himself. The šatammu of Esangil and the Babylonians, the assembly of Esangil [...]\n9'. [...] šu?-pal-šu₂ ki-li-[l]i ša₂ 1 lim GIN₂ KU₃.GI ana {m}an LUGAL il-tak-nu-uʾ U₄ BI {lu₂}pa-h[at] E{ki} [u {lu₂}pu-li-ṭe-e]\n#tr.en: [...] under@sup{?} it, a crown of 1 thousand shekels of gold they presented to king Antiochus. That day, the governor of Babylon [...]\n10'. [ša₂ ina E{ki} ... KU₃].GI ana {m}an LUGAL GAR{meš} U₄ [B]I ana E₂.SAG.GIL₂ E₁₁ uš-kin-nu U₄ BI ana E₂-U₄.1.KAM₂ KU₄-ub GU₄{meš} {udu}SISKU[R{meš} ana {d}EN {d}GAŠAN-ia₂]\n#tr.en: [... go]ld they presented to king Antiochus. That day, he went up to Esangil and prostrated himself. That day, he entered the akītu temple; cattle and sheep [...]\n11'. [u DINGIR{meš} GAL{meš} ina IGI {d}INNIN T]IN.TIR{ki} AGA KU₃.GI {gada#}pi-ša₂-an-nu KU₃.GI ša₂ {d}GAŠAN-ia₂ u TUG₂ SIG₂.SAG ša₂ {m}{d}PA-NIG₂.DU-ŠEŠ LUGAL ša₂ ina E₂ bu-[še-e GAR{meš} DU₃]\n#tr.en: [... T]intir, a golden crown [...], a golden box of Bēltiya, and the purple garment of king Nebukadnezar, which in the treasure house [...]\n12'. [...] x# MU-a-ti₃ ina E₂ b[u]-še-e GAR#{meš} E₃ {giš}KIRI₆ LUGAL ša₂ ina BAL.RI <{d}>UTU.ŠU₂.A i-te-bir U₄ BI ana E₂.GAL-šu₂ KU₄-ub U₄ 5 [...]\n#tr.en: [...] this [...] came out from the treasure house. He went over to@sup{?} the royal garden which is on the west bank. That day, he entered his palace. On the 5th, [...]\n13'. [... GU₄{meš} u {udu}S]ISKUR{meš} ina E₂? x x x DA DU₃-uš U₄ 13.KAM₂ ana {uru}BAR.SIP₃ KU₄ U₄ 14.KAM₂ ana ziq-qur-rat ša₂ E₂.ZI.[DA ...]\n#tr.en: [...] made sacrifices in the temple@sup{?} ... On the 13th, he entered Borsippa. On the 14th, he [...] to the @i{ziqqurrat} of Ezi[da ...]\n14'. [ŠU{ii} {d}AG {d}na-na-a u] DINGIR#{meš} GAL{meš} ša₂ <{uru}>BAR?.[SIP₃]{ki?} {d}IM ša₂ ina IGI-ma ana {uru}BAR.SIP₃{ki} GIN{meš}-ni iṣ-ṣa-bat GU₄{meš} u {udu}SISKUR{meš} ina U[GU ...]\n#tr.en: [...] great ... which ... he took ... of Adad which had come to Borsippa before. Cattle and sheep ... [...]\n15'. [...] x# x# [x x] ri ne E₁₁-uʾ u ana ba-ʾu-u₂-lat ina lib₃-bi ab-ri ib-bal-kit-ma KI x [...]\n#tr.en: [...] ... [...] ... went up, and crossed over to the people inside the ... and ... [...]\n16'. [...] x x x x [... x]-ri E₁₁-ma {lu₂}UN{meš} ša₂ TA {giš}tal-lu ina ŠA₃ i?-ne-eh-hi-is [x x] NE [...]\n#tr.en: [...] ... [...] went up, and the people which were receding from the beam@sup{?} inside ... [...]\n17'. [... U₄] 21?# LUGAL TA {uru}BAR.SIP₃{ki} ana E{ki} KU₄-[ub ana] E₂.SAG.GIL₂ E₁₁ GU₄ u {udu}SISKUR ana {d}EN {d}GAŠAN-ia₂ u DINGIR{meš} GAL[{meš} DU₃-uš uš-kin-nu]\n#tr.en: [...] the king entered Babylon from Borsippa [...] went up to Esangil. Cattle and sheep [he sacrificed] to Bēl, Bēltiya, and the great gods [...]\n18'. [...] U₄# BI ina KIN.SIG TA E{ki} ana# {uru?#}se-[lu-ke-ʾ-a] ša₂ ana muh-hi {id₂}IDI[GNA u ID₂] LUGAL E₃ ITU BI [...]\n#tr.en: [...] That day, in the afternoon, he went out from Babylon to Seleucia on the Tigris, the royal [city]. That month, [...]\n$ single ruling\n19'. [{itu}ŠE 30 ... N]U PAP DIR SAL AN DIB GE₆ 1 USAN GU₄.UD SIG MU[L₂-ar₂-ša₂-SAG-HUN] 4? KUŠ₃ kal GE₆ me-he-e ULU₃ ŠAR₂ KA[LAG G]E₆ 2 sin ar₂ GU₄.UD 2?# [...]\n#tr.en: [Month XII, (the 1st of which was identical with) the 30th (of the preceding month), ... I did n]ot watch; thin clouds crossed the sky. Night of the 1st, first part of the night, Mercury was 4@sup{?} cubits below [α Arietis]; all night strong gusty south storm. Night of the 2nd, the moon [stood] 2@sup{?} [...] behind Mercury [to the east ...]\n20'. [...] AN ZA 3 dele-bat ina NIM ina TIL zib{me} IGI NU PAP kal ME ŠU₂? [x x U] 1-šu₂ 2-šu₂ 3-šu₂ GU₃-<šu₂> ŠUB-di GE₆ 4 SAG GE₆ sin ar₂ is-le₁₀ [N N ...]\n#tr.en: [...] were in the sky. The 3rd, Venus’ first appearance in the east in the end of Pisces; I did not watch; all day overcast@sup{?} [...] it thundered once, twice, or thrice. Night of the 4th, beginning of the night, the moon was [...] behind α Tauri [...]\n21'. [... GE₆ 5 sin ar₂ ŠUR-GIGI]R-ša₂-ULU₃ 1 ½ KUŠ₃ 5 DIR AN ZA GE₆ 6 SAG G[E₆ sin ina IGI MAŠ].MAŠ-IGI 3 KUŠ₃ 6 kal ME ŠU₂ AN {ku[š}]E.SIR₂ TUH GE₆ 7 SAG GE₆ s[in ...]\n#tr.en: [... Night of the 5th, beginning of the night, the moon was] 1 1/2 cubits [behind] ζ Tauri. The 5th, clouds were in the sky. Night of the 6th, beginning of the ni[ght, the moon was] 3 cubits [in front of] α Geminorum. The 6th, all day overcast, rain so that the sandal was removed. Night of the 7th, beginning of the night, the m[oon ...]\n22'. [... Z]A? SI GIN 7 DIR AN ZA GE₆ 8 SAG GE₆ sin ar₂ MUL₂-a[r₂-ša₂-ALLA-ša₂-ULU₃ N N D]IR AN ZA 8 kal ME DIR AN ZA GE₆ 9 SAG GE₆ DIR AN [...]\n#tr.en: [...] ..., the north wind blew. The 7th, clouds were in the sky. Night of the 8th, beginning of the night, the moon was [...] behind δ [Cancri; cl]ouds were in the sky. The 8th, all day clouds were in the sky. Night of the 9th, beginning of the night, clouds [...] the sky [...]\n23'. [...] GE₆ 11 SAG GE₆ sin ina IGI GIR₃-ar₂-ša₂-A 1 ½ KUŠ₃ [...] GE₆ 12 DIR AN DIB 12 DIR AN ZA GE₆ 13 SAG GE₆ si[n ...]\n#tr.en: [...] Night of the 11th, beginning of the night, the moon was 1 1/2 cubits in front of β Virginis [...] Night of the 12th, clouds crossed the sky. The 12th, clouds were in the sky. Night of the 13th, beginning of the night, the moo[n ...]\n24'. [...] TA 11 <ki> PAP NU IGI GE₆ 14 2 ME muš G[E₆ ...] DIB ULU₃ ŠAR₂ GIN GE₆ 15 11 GE₆ muš DIR AN ZA US[AN ...]\n#tr.en: [...] from the 11th, <when> I watched, I did not see it. Night of the 14th, moonrise to sunset: 2°, measured; ni[ght@sup{?} ...] ..., a gusty south wind blew. Night of the 15th, sunset to moonrise: 11°, measured; clouds were in the sky; first part [of the night, ...]\n25'. [... G]E₆ 16 ina ZALAG₂ sin ina IGI MUL₂-SIG-ša₂-SAG-G[IR₂.TAB N N GE₆ 17 ina ZALAG₂ sin] ar₂ SI₄ 1 ½ KUŠ₃ 17 DIR AN ZA GE₆ 18 ina ZALAG₂ sin ar₂ [MUL₂-KUR-ša₂-KIR₄-šil-PA N N]\n#tr.en: [... Ni]ght of the 16th, last part of the night, the moon was [...] in front of π Scorp[ii. Night of the 17th, last part of the night, the moon was] 1 1/2 cubits behind α Scorpii. The 17th, clouds were in the sky. Night of the 18th, last part of the night, the moon was [...] behind [ϑ Ophiuchi]\n26'. [...] 3-šu₂ GU₃-šu₂ ŠUB-di AN UTAH kal M[E ...] ŠAR₂ 20 DIR AN ZA SI ŠAR₂ GE₆ 21 ina ZALAG₂ sin ina IGI SI-MAŠ₂ [N N ...]\n#tr.en: [...] it thundered thrice, rain shower, all d[ay ...] gusty [wind]. The 20th, clouds were in the sky, gusty north wind. Night of the 21st, last part of the night, the moon was [...] in front of β Capricorni [...]\n27'. [... GE₆ 23 ina ZALAG₂ sin ar₂ MU]L₂-ar₂-ša₂-SUHUR-MAŠ₂ 1 KUŠ₃ sin i-ṣ[a ana x x GE₆ 24 ina ZALAG₂ sin ar₂ GENNA N N ana NIM] GUB sin ⅔ KUŠ₃ ana SI NIM 24? DIR AN ZA SI G[IN ...]\n#tr.en: [... Night of the 23rd, last part of the night, the moon was] 1 cubit [behind] δ Capricorni, the moon being a little [... Night of the 24th, last part of the night, the moon] stood [... behind Saturn to the east,] the moon being 2/3 cubit high to the north. The 24th@sup{?}, clouds were in the sky, the north wind bl[ew ...]\n@top\n1. [... G]E₆ 27 ina ZALAG₂ sin ar₂ dele-bat 2+[x KUŠ₃ ana NIM GUB ...] GE₆ 28 ŠU₂.ŠU₂ 28 9 KUR NU PAP ŠU₂.ŠU₂ ITU BI K[I.LAM ...]\n#tr.en: [... Ni]ght of the 27th, last part of the night, the moon [stood] 2+[x behind Venus [to the east ...] Night of the 28th, very overcast. The 28th, moonrise to sunrise: 9°; I did not watch; very overcast. That month, the e[quivalent (for 1 shekel of silver was): ...]\n2. [...] GUR sah-le₁₀ 3(BARIG) PI ŠE.[GIŠ.I₃ ...] qa? SIG₂{hi.a} 5 MA.NA i-nu-šu₂ MUL₂.BABBAR ina MAŠ₂ i[n ...]\n#tr.en: [...] @i{kurru}; cress, 3 @i{pānu}; se[same, ...] qa@sup{?}; wool, 5 minas. At that time, Jupiter was in Capricorn; ar[ound ...]\n3. [... IT]U BI ILLU EN 3 [...] EN 10 ($___$) ½ KUŠ₃ LAL 29 na TA 12 ($___$) EN 15 [...]\n#tr.en: [...] That month, the river level until the 3rd [...] until the 10th@sup{sic}, it receded 1/2 cubit, 29 was the @i{na} na-gauge; from the 12th@sup{sic} to the 15th, [...]\n$ single ruling\n4. EN.NUN ša₂ gi-n[e₂-e ša₂ TA {itu}DU₆ EN TIL {it]u}ŠE ša₂ MU 1 ME 24.KAM₂ {m}an u [{m}se A-šu₂ LUGAL{meš}]\n#tr.en: Diary [from month VII to the end of mo]nth XII of year 124, [kings] Antiochus and [Seleucus, his son.]",
+ "hasPhoto": true
+}

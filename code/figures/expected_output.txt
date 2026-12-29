@@ -1,0 +1,15 @@
+$ python download_photos.py "BM 46193" "BM 40106" "BM 35054" "BM 35276"
+BM 46193 1928517 bytes
+BM 40106 3242791 bytes
+BM 35054 3268230 bytes
+BM 35276 1407426 bytes
+$ python measure_photos.py "BM 46193" "BM 40106" "BM 35054" "BM 35276"
+BM 46193 591.6 px/cm; same as fragments.csv: True ; same photograph (sha256): True
+BM 40106 232.5 px/cm; same as fragments.csv: True ; same photograph (sha256): True
+BM 35054 233.8 px/cm; same as fragments.csv: True ; same photograph (sha256): True
+BM 35276 231.5 px/cm; same as fragments.csv: True ; same photograph (sha256): True
+$ python build_joins.py 17 25
+17_BM46193_BM40106_joined.jpg (2248, 3656) 218 px/cm 952 KB
+17_BM46193_BM40106_exploded.jpg (1894, 2734) 159 px/cm 555 KB
+25_BM35054_BM35276_joined.jpg (1820, 2833) 160 px/cm 641 KB
+25_BM35054_BM35276_exploded.jpg (1521, 2145) 117 px/cm 386 KB

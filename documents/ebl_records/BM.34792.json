@@ -1,0 +1,730 @@
+{
+ "museumNumber": {
+  "prefix": "BM",
+  "number": "34792",
+  "suffix": ""
+ },
+ "accession": {
+  "prefix": "Sp-II",
+  "number": "285",
+  "suffix": ""
+ },
+ "publication": "Sachs-Hunger, Astronomical Diaries I, no. -373 B",
+ "acquisitions": [],
+ "description": "Astronomical Diary. LBAT 601; Sachs and Hunger, ADART I, no. -373 B.",
+ "cdliImages": [],
+ "collection": "Babylon",
+ "legacyScript": "NB",
+ "traditionalReferences": [
+  "AD -373 B",
+  "AD -373.B",
+  "AD -373B",
+  "AD 1 -373 B",
+  "AD 1 -373.B",
+  "AD 1 -373B",
+  "AD 1 No. -373 B",
+  "AD 1 No. -373.B",
+  "AD 1 No. -373B",
+  "AD 1 Nr. -373 B",
+  "AD 1 Nr. -373.B",
+  "AD 1 Nr. -373B",
+  "AD 1 n-373 B",
+  "AD 1 n-373.B",
+  "AD 1 n-373B",
+  "AD 1 no. -373 B",
+  "AD 1 no. -373.B",
+  "AD 1 no. -373B",
+  "AD 1, -373 B",
+  "AD 1, -373.B",
+  "AD 1, -373B",
+  "AD 1, No. -373 B",
+  "AD 1, No. -373.B",
+  "AD 1, No. -373B",
+  "AD 1, Nr. -373 B",
+  "AD 1, Nr. -373.B",
+  "AD 1, Nr. -373B",
+  "AD 1, n-373 B",
+  "AD 1, n-373.B",
+  "AD 1, n-373B",
+  "AD 1, no. -373 B",
+  "AD 1, no. -373.B",
+  "AD 1, no. -373B",
+  "AD I -373 B",
+  "AD I -373.B",
+  "AD I -373B",
+  "AD I No. -373 B",
+  "AD I No. -373.B",
+  "AD I No. -373B",
+  "AD I Nr. -373 B",
+  "AD I Nr. -373.B",
+  "AD I Nr. -373B",
+  "AD I n-373 B",
+  "AD I n-373.B",
+  "AD I n-373B",
+  "AD I no. -373 B",
+  "AD I no. -373.B",
+  "AD I no. -373B",
+  "AD I, -373 B",
+  "AD I, -373.B",
+  "AD I, -373B",
+  "AD I, No. -373 B",
+  "AD I, No. -373.B",
+  "AD I, No. -373B",
+  "AD I, Nr. -373 B",
+  "AD I, Nr. -373.B",
+  "AD I, Nr. -373B",
+  "AD I, n-373 B",
+  "AD I, n-373.B",
+  "AD I, n-373B",
+  "AD I, no. -373 B",
+  "AD I, no. -373.B",
+  "AD I, no. -373B",
+  "AD No. -373 B",
+  "AD No. -373.B",
+  "AD No. -373B",
+  "AD Nr. -373 B",
+  "AD Nr. -373.B",
+  "AD Nr. -373B",
+  "AD n-373 B",
+  "AD n-373.B",
+  "AD n-373B",
+  "AD no. -373 B",
+  "AD no. -373.B",
+  "AD no. -373B",
+  "AD, -373 B",
+  "AD, -373.B",
+  "AD, -373B",
+  "AD, No. -373 B",
+  "AD, No. -373.B",
+  "AD, No. -373B",
+  "AD, Nr. -373 B",
+  "AD, Nr. -373.B",
+  "AD, Nr. -373B",
+  "AD, n-373 B",
+  "AD, n-373.B",
+  "AD, n-373B",
+  "AD, no. -373 B",
+  "AD, no. -373.B",
+  "AD, no. -373B",
+  "ADART -373 B",
+  "ADART -373.B",
+  "ADART -373B",
+  "ADART 1 -373 B",
+  "ADART 1 -373.B",
+  "ADART 1 -373B",
+  "ADART 1 104-107 No. -373.B",
+  "ADART 1 No. -373 B",
+  "ADART 1 No. -373.B",
+  "ADART 1 No. -373B",
+  "ADART 1 Nr. -373 B",
+  "ADART 1 Nr. -373.B",
+  "ADART 1 Nr. -373B",
+  "ADART 1 n-373 B",
+  "ADART 1 n-373.B",
+  "ADART 1 n-373B",
+  "ADART 1 no. -373 B",
+  "ADART 1 no. -373.B",
+  "ADART 1 no. -373B",
+  "ADART 1, -373 B",
+  "ADART 1, -373.B",
+  "ADART 1, -373B",
+  "ADART 1, 104-107 No. -373.B",
+  "ADART 1, No. -373 B",
+  "ADART 1, No. -373.B",
+  "ADART 1, No. -373B",
+  "ADART 1, Nr. -373 B",
+  "ADART 1, Nr. -373.B",
+  "ADART 1, Nr. -373B",
+  "ADART 1, n-373 B",
+  "ADART 1, n-373.B",
+  "ADART 1, n-373B",
+  "ADART 1, no. -373 B",
+  "ADART 1, no. -373.B",
+  "ADART 1, no. -373B",
+  "ADART I -373 B",
+  "ADART I -373.B",
+  "ADART I -373B",
+  "ADART I No. -373 B",
+  "ADART I No. -373.B",
+  "ADART I No. -373B",
+  "ADART I Nr. -373 B",
+  "ADART I Nr. -373.B",
+  "ADART I Nr. -373B",
+  "ADART I n-373 B",
+  "ADART I n-373.B",
+  "ADART I n-373B",
+  "ADART I no. -373 B",
+  "ADART I no. -373.B",
+  "ADART I no. -373B",
+  "ADART I, -373 B",
+  "ADART I, -373.B",
+  "ADART I, -373B",
+  "ADART I, No. -373 B",
+  "ADART I, No. -373.B",
+  "ADART I, No. -373B",
+  "ADART I, Nr. -373 B",
+  "ADART I, Nr. -373.B",
+  "ADART I, Nr. -373B",
+  "ADART I, n-373 B",
+  "ADART I, n-373.B",
+  "ADART I, n-373B",
+  "ADART I, no. -373 B",
+  "ADART I, no. -373.B",
+  "ADART I, no. -373B",
+  "ADART No. -373 B",
+  "ADART No. -373.B",
+  "ADART No. -373B",
+  "ADART Nr. -373 B",
+  "ADART Nr. -373.B",
+  "ADART Nr. -373B",
+  "ADART n-373 B",
+  "ADART n-373.B",
+  "ADART n-373B",
+  "ADART no. -373 B",
+  "ADART no. -373.B",
+  "ADART no. -373B",
+  "ADART, -373 B",
+  "ADART, -373.B",
+  "ADART, -373B",
+  "ADART, No. -373 B",
+  "ADART, No. -373.B",
+  "ADART, No. -373B",
+  "ADART, Nr. -373 B",
+  "ADART, Nr. -373.B",
+  "ADART, Nr. -373B",
+  "ADART, n-373 B",
+  "ADART, n-373.B",
+  "ADART, n-373B",
+  "ADART, no. -373 B",
+  "ADART, no. -373.B",
+  "ADART, no. -373B",
+  "LBAT 601",
+  "LBAT No. 601",
+  "LBAT no. 601",
+  "LBAT, 601",
+  "LBAT, No. 601",
+  "LBAT, no. 601",
+  "Pinches, LBAT 601",
+  "Pinches, LBAT No. 601",
+  "Pinches, LBAT no. 601",
+  "Pinches, LBAT, 601",
+  "Pinches, LBAT, No. 601",
+  "Pinches, LBAT, no. 601",
+  "Sachs/Hunger, Diaries -373 B",
+  "Sachs/Hunger, Diaries -373.B",
+  "Sachs/Hunger, Diaries -373B",
+  "Sachs/Hunger, Diaries 1 -373 B",
+  "Sachs/Hunger, Diaries 1 -373.B",
+  "Sachs/Hunger, Diaries 1 -373B",
+  "Sachs/Hunger, Diaries 1 No. -373 B",
+  "Sachs/Hunger, Diaries 1 No. -373.B",
+  "Sachs/Hunger, Diaries 1 No. -373B",
+  "Sachs/Hunger, Diaries 1 Nr. -373 B",
+  "Sachs/Hunger, Diaries 1 Nr. -373.B",
+  "Sachs/Hunger, Diaries 1 Nr. -373B",
+  "Sachs/Hunger, Diaries 1 n-373 B",
+  "Sachs/Hunger, Diaries 1 n-373.B",
+  "Sachs/Hunger, Diaries 1 n-373B",
+  "Sachs/Hunger, Diaries 1 no. -373 B",
+  "Sachs/Hunger, Diaries 1 no. -373.B",
+  "Sachs/Hunger, Diaries 1 no. -373B",
+  "Sachs/Hunger, Diaries 1, -373 B",
+  "Sachs/Hunger, Diaries 1, -373.B",
+  "Sachs/Hunger, Diaries 1, -373B",
+  "Sachs/Hunger, Diaries 1, No. -373 B",
+  "Sachs/Hunger, Diaries 1, No. -373.B",
+  "Sachs/Hunger, Diaries 1, No. -373B",
+  "Sachs/Hunger, Diaries 1, Nr. -373 B",
+  "Sachs/Hunger, Diaries 1, Nr. -373.B",
+  "Sachs/Hunger, Diaries 1, Nr. -373B",
+  "Sachs/Hunger, Diaries 1, n-373 B",
+  "Sachs/Hunger, Diaries 1, n-373.B",
+  "Sachs/Hunger, Diaries 1, n-373B",
+  "Sachs/Hunger, Diaries 1, no. -373 B",
+  "Sachs/Hunger, Diaries 1, no. -373.B",
+  "Sachs/Hunger, Diaries 1, no. -373B",
+  "Sachs/Hunger, Diaries I -373 B",
+  "Sachs/Hunger, Diaries I -373.B",
+  "Sachs/Hunger, Diaries I -373B",
+  "Sachs/Hunger, Diaries I No. -373 B",
+  "Sachs/Hunger, Diaries I No. -373.B",
+  "Sachs/Hunger, Diaries I No. -373B",
+  "Sachs/Hunger, Diaries I Nr. -373 B",
+  "Sachs/Hunger, Diaries I Nr. -373.B",
+  "Sachs/Hunger, Diaries I Nr. -373B",
+  "Sachs/Hunger, Diaries I n-373 B",
+  "Sachs/Hunger, Diaries I n-373.B",
+  "Sachs/Hunger, Diaries I n-373B",
+  "Sachs/Hunger, Diaries I no. -373 B",
+  "Sachs/Hunger, Diaries I no. -373.B",
+  "Sachs/Hunger, Diaries I no. -373B",
+  "Sachs/Hunger, Diaries I, -373 B",
+  "Sachs/Hunger, Diaries I, -373.B",
+  "Sachs/Hunger, Diaries I, -373B",
+  "Sachs/Hunger, Diaries I, No. -373 B",
+  "Sachs/Hunger, Diaries I, No. -373.B",
+  "Sachs/Hunger, Diaries I, No. -373B",
+  "Sachs/Hunger, Diaries I, Nr. -373 B",
+  "Sachs/Hunger, Diaries I, Nr. -373.B",
+  "Sachs/Hunger, Diaries I, Nr. -373B",
+  "Sachs/Hunger, Diaries I, n-373 B",
+  "Sachs/Hunger, Diaries I, n-373.B",
+  "Sachs/Hunger, Diaries I, n-373B",
+  "Sachs/Hunger, Diaries I, no. -373 B",
+  "Sachs/Hunger, Diaries I, no. -373.B",
+  "Sachs/Hunger, Diaries I, no. -373B",
+  "Sachs/Hunger, Diaries No. -373 B",
+  "Sachs/Hunger, Diaries No. -373.B",
+  "Sachs/Hunger, Diaries No. -373B",
+  "Sachs/Hunger, Diaries Nr. -373 B",
+  "Sachs/Hunger, Diaries Nr. -373.B",
+  "Sachs/Hunger, Diaries Nr. -373B",
+  "Sachs/Hunger, Diaries n-373 B",
+  "Sachs/Hunger, Diaries n-373.B",
+  "Sachs/Hunger, Diaries n-373B",
+  "Sachs/Hunger, Diaries no. -373 B",
+  "Sachs/Hunger, Diaries no. -373.B",
+  "Sachs/Hunger, Diaries no. -373B",
+  "Sachs/Hunger, Diaries, -373 B",
+  "Sachs/Hunger, Diaries, -373.B",
+  "Sachs/Hunger, Diaries, -373B",
+  "Sachs/Hunger, Diaries, No. -373 B",
+  "Sachs/Hunger, Diaries, No. -373.B",
+  "Sachs/Hunger, Diaries, No. -373B",
+  "Sachs/Hunger, Diaries, Nr. -373 B",
+  "Sachs/Hunger, Diaries, Nr. -373.B",
+  "Sachs/Hunger, Diaries, Nr. -373B",
+  "Sachs/Hunger, Diaries, n-373 B",
+  "Sachs/Hunger, Diaries, n-373.B",
+  "Sachs/Hunger, Diaries, n-373B",
+  "Sachs/Hunger, Diaries, no. -373 B",
+  "Sachs/Hunger, Diaries, no. -373.B",
+  "Sachs/Hunger, Diaries, no. -373B"
+ ],
+ "museum": "THE_BRITISH_MUSEUM",
+ "width": {
+  "value": 5.0
+ },
+ "length": {
+  "value": 8.2
+ },
+ "thickness": {
+  "value": 3.0
+ },
+ "joins": [],
+ "record": [
+  {
+   "user": "Sachs/Hunger",
+   "type": "Transliteration",
+   "date": "2025-11-02T00:54:23.740411"
+  },
+  {
+   "user": "Jiménez",
+   "type": "Revision",
+   "date": "2026-06-30T09:55:36.761207"
+  }
+ ],
+ "folios": [
+  {
+   "name": "JS",
+   "number": "II 679b"
+  }
+ ],
+ "signs": "ABZ297 ABZ381 ABZ308 ABZ78 ABZ431 ABZ597 ABZ461 ABZ1 ABZ1\nX 12 17 ABZ411 ABZ545\nX ABZ449 ABZ427 ABZ470 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ1 ABZ449 ABZ101 ABZ486 ABZ597 ABZ112 ABZ570 ABZ318 ABZ427 17 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411\nABZ74 ABZ74 ABZ449 ABZ480 ABZ74 ABZ318 ABZ427 18 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ1 ABZ449 ABZ376 ABZ532 ABZ306 ABZ532 ABZ597 ABZ560\nX ABZ427 22 22 ABZ112 ABZ579 ABZ13 ABZ586 ABZ427 23 ABZ337 ABZ427 24 ABZ1 ABZ393\nABZ411 ABZ411 ABZ411 ABZ1 ABZ449 ABZ78 ABZ431 ABZ597 ABZ461 ABZ1 ABZ1 ABZ480 ABZ573 ABZ318 ABZ427 25 ABZ1 ABZ393 ABZ297 ABZ381\nABZ148 ABZ411 ABZ411 ABZ449 25 ABZ480 ABZ211 ABZ55 ABZ170 ABZ411 ABZ411 ABZ366 X ABZ144 ABZ480\nABZ306 ABZ393 ABZ597 ABZ49 ABZ74 ABZ318 ABZ148 27 ABZ461 28 ABZ297 ABZ381 ABZ1 ABZ433 ABZ1 ABZ545\nABZ15 ABZ565 BARIG ABZ383 ABZ480 ABZ480 ABZ480 ABZ62 ABZ1 ABZ69 ABZ52 BARIG BAN₂ ABZ15 ABZ112\nABZ1 ABZ69 ABZ52 ABZ1 ABZ393 28 ABZ297 ABZ381 ABZ1 ABZ10 ABZ124 ABZ545 ABZ13\nABZ52 ABZ56 ABZ411 ABZ411 ABZ411 ABZ411 ABZ473 ABZ70 ABZ579 ABZ406v2 ABZ411 ABZ411 ABZ411 ABZ75 ABZ449\nN ABZ318 ABZ427 ABZ598b ABZ107 ABZ411 ABZ411 ABZ411 ABZ308 ABZ376 ABZ306 ABZ597 ABZ403 ABZ76 ABZ427 11 ABZ107 ABZ411 ABZ411 ABZ411\nABZ376 ABZ449 ABZ597 ABZ115 ABZ536 ABZ233 ABZ570 ABZ318 11\nX X X ABZ376 ABZ381 ABZ1 ABZ411 ABZ15 ABZ108 ABZ86\nX X X X ABZ427 14 ABZ598 ABZ532 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411\nABZ75 ABZ167 ABZ427 ABZ470 ABZ598 ABZ427\nABZ148 18 ABZ1 ABZ69 ABZ1 ABZ433 ABZ1 ABZ10 ABZ124 ABZ545\nN ABZ318 ABZ427 22 ABZ1 ABZ393\nABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ306 X\nABZ10 ABZ124 ABZ573 ABZ318 ABZ427 ABZ411 ABZ411 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411\nABZ297 ABZ381 ABZ1 ABZ433 ABZ1 ABZ559 ABZ545 27 18 ABZ366\nX ABZ142 ABZ75 ABZ545 ABZ376 ABZ381 ABZ1\nX ABZ342 ABZ570 ABZ342 ABZ73 X X\nABZ52 ABZ367 ABZ411 ABZ411 ABZ411 ABZ1 ABZ112 ABZ579 ABZ449 ABZ470 ABZ473 ABZ70 ABZ75 ABZ60\nABZ112 ABZ206 ABZ427 ABZ480 ABZ480 ABZ480 ABZ411 ABZ411 ABZ411 ABZ308 ABZ376 ABZ381 ABZ570 N\nABZ427 ABZ598b ABZ115 ABZ427 ABZ411 ABZ411 ABZ411 ABZ1 ABZ449 ABZ376 ABZ449 ABZ597 ABZ367 ABZ324 ABZ74 ABZ74\nABZ376 ABZ337 ABZ597 ABZ115 ABZ537 ABZ570 ABZ74 ABZ318 ABZ427 9 X\nABZ318 ABZ481 ABZ427 12 ABZ107 ABZ411 ABZ411 ABZ411 ABZ1 ABZ449 X\nABZ427 14 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ1 ABZ449 ABZ78 ABZ431 ABZ597 ABZ461 ABZ1 ABZ1 ABZ572\nABZ427 18 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ1 ABZ449 ABZ115 ABZ10 ABZ124\n21 ABZ545 ABZ411 ABZ411 ABZ1 ABZ112 ABZ579 ABZ545 ABZ427\nABZ107 ABZ1 ABZ69 ABZ308 ABZ376 ABZ381 ABZ598 ABZ112\nABZ297 ABZ381 ABZ1 ABZ545 ABZ1 ABZ537 ABZ449\nABZ1 ABZ367 ABZ483 ABZ10 ABZ15 ABZ411 ABZ57\nABZ597 ABZ133 ABZ343 ABZ13 ABZ470 X\nX ABZ15 ABZ565 ABZ1 ABZ115 ABZ52 BARIG BAN₂ X\nABZ142 ABZ75 ABZ545 ABZ376 ABZ381 ABZ1 ABZ537 ABZ1 ABZ69 ABZ1 ABZ115 ABZ52 ABZ1 ABZ537\nABZ318 ABZ586 ABZ429 ABZ1 ABZ366 ABZ597 ABZ13 ABZ312 ABZ533\nABZ532 ABZ554 ABZ342 ABZ449 ABZ381 ABZ13 ABZ318 ABZ58 ABZ440 ABZ597 ABZ1 ABZ308 ABZ461\nABZ330 ABZ393 ABZ231 ABZ151 ABZ597\nABZ61 X ABZ279",
+ "notes": {
+  "text": "",
+  "parts": []
+ },
+ "references": [
+  {
+   "id": "RN808a",
+   "type": "COPY",
+   "pages": "no. 601",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "RN808a",
+    "type": "book",
+    "title": "Late Babylonian Astronomical and Related Texts",
+    "title-short": "LBAT",
+    "author": [
+     {
+      "family": "Pinches",
+      "given": "Theophilus G."
+     },
+     {
+      "family": "Strassmaier",
+      "given": "Johann"
+     }
+    ],
+    "editor": [
+     {
+      "family": "Sachs",
+      "given": "Abraham"
+     },
+     {
+      "family": "Schaumberger",
+      "given": "Johann"
+     }
+    ],
+    "collection-title": "Brown University Studies",
+    "container-title-short": "LBAT",
+    "publisher": "Brown University Press",
+    "publisher-place": "Providence, RI",
+    "issued": {
+     "date-parts": [
+      [
+       1955
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "RN808",
+   "type": "EDITION",
+   "pages": "104-107 No. -373.B",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "RN808",
+    "author": [
+     {
+      "family": "Sachs",
+      "given": "Abraham"
+     },
+     {
+      "family": "Hunger",
+      "given": "Hermann"
+     }
+    ],
+    "title": "Astronomical Diaries and Related Texts From Babylonia. Volume I. Diaries From 652 B.C. to 262 B.C.",
+    "publisher": "Österreichische Akademie der Wissenschaften",
+    "publisher-place": "Wien",
+    "type": "book",
+    "collection-title": "Astronomical Diaries and Related Texts from Babylonia",
+    "container-title-short": "ADART",
+    "collection-number": "1",
+    "citation-label": "RN808",
+    "issued": {
+     "date-parts": [
+      [
+       1988
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "RN808",
+   "type": "PHOTO",
+   "pages": "Pl. 15",
+   "notes": "No. -373.B",
+   "linesCited": [],
+   "document": {
+    "id": "RN808",
+    "author": [
+     {
+      "family": "Sachs",
+      "given": "Abraham"
+     },
+     {
+      "family": "Hunger",
+      "given": "Hermann"
+     }
+    ],
+    "title": "Astronomical Diaries and Related Texts From Babylonia. Volume I. Diaries From 652 B.C. to 262 B.C.",
+    "publisher": "Österreichische Akademie der Wissenschaften",
+    "publisher-place": "Wien",
+    "type": "book",
+    "collection-title": "Astronomical Diaries and Related Texts from Babylonia",
+    "container-title-short": "ADART",
+    "collection-number": "1",
+    "citation-label": "RN808",
+    "issued": {
+     "date-parts": [
+      [
+       1988
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "RN3551",
+   "type": "DISCUSSION",
+   "pages": "264",
+   "notes": "Astronomical Diary. LBAT 601; Sachs and Hunger, ADART I, no. -373 B.",
+   "linesCited": [],
+   "document": {
+    "id": "RN3551",
+    "author": [
+     {
+      "family": "Leichty",
+      "given": "Erle"
+     },
+     {
+      "family": "Finkel",
+      "given": "Irving L."
+     },
+     {
+      "family": "Walker",
+      "given": "Christopher B.F."
+     }
+    ],
+    "title": "Catalogue of the Babylonian Tablets in the British Museum. Volumes IV-V",
+    "publisher": "Zaphon",
+    "publisher-place": "Münster",
+    "collection-title": "Dubsar",
+    "container-title-short": "Dubsar",
+    "collection-number": "10",
+    "title-short": "Catalogue of the Babylonian Tablets in the British Museum",
+    "volume": "4-5",
+    "type": "book",
+    "issued": {
+     "date-parts": [
+      [
+       2019
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "everling2013materials",
+   "type": "DISCUSSION",
+   "pages": "",
+   "notes": "Achaemenid Period II (486-331 B.C.) > Artaxerxes II, year 31. - (374/373 B.C.): Pinches, LBAT 601. (\\[Art2\\].\\[31\\].o.o, o)",
+   "linesCited": [],
+   "document": {
+    "id": "everling2013materials",
+    "author": [
+     {
+      "family": "Everling",
+      "given": "J."
+     }
+    ],
+    "publisher-place": "Pécs",
+    "issued": {
+     "date-parts": [
+      [
+       2000
+      ],
+      [
+       2013
+      ]
+     ]
+    },
+    "URL": "https://btk.pte.hu/sites/btk.pte.hu/files/tortenettudomanyi-intezet/SEAL/sea-l_3_jeverling_materials_vol1.pdf",
+    "collection-number": "3",
+    "collection-title": "Specimina Electronica Antiquitatis – Libri",
+    "title": "Materials for the Study of First Millennium B.C. Babylonian Texts. Volume 1. Chronological List of Babylonian Texts from the First Millennium B.C. Babylonia",
+    "type": "book"
+   }
+  },
+  {
+   "id": "vanderspek2025babylonian",
+   "type": "EDITION",
+   "pages": "§2 185-188",
+   "notes": "Diary -373B \\[Bibliography: ADART 1:104–7 and plate 15; LBAT 601; Van der Spek 1998a, 251–52.\\]",
+   "linesCited": [],
+   "document": {
+    "id": "vanderspek2025babylonian",
+    "author": [
+     {
+      "family": "Spek",
+      "given": "R. J.",
+      "non-dropping-particle": "van der"
+     },
+     {
+      "family": "Finkel",
+      "given": "Irving L."
+     },
+     {
+      "family": "Pirngruber",
+      "given": "Reinhard"
+     },
+     {
+      "family": "Stevens",
+      "given": "Kathryn"
+     }
+    ],
+    "publisher-place": "Atlanta, GA",
+    "issued": {
+     "date-parts": [
+      [
+       2025
+      ]
+     ]
+    },
+    "genre": "Book",
+    "publisher": "SBL Press",
+    "ISBN": "9781628375879 (paperback); 9781628375886 (hardback); 9781628375893 (eBook)",
+    "title": "Babylonian Chronographic Texts from the Hellenistic Period",
+    "type": "book",
+    "URL": "https://cart.sbl-site.org/books/061560P"
+   }
+  },
+  {
+   "id": "tuplin2019logging",
+   "type": "DISCUSSION",
+   "pages": "81",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "tuplin2019logging",
+    "type": "chapter",
+    "title": "Logging History in Achaemenid, Hellenistic and Parthian Babylonia: Historical Entries in Dated Astronomical Diaries",
+    "author": [
+     {
+      "family": "Tuplin",
+      "given": "Christopher"
+     }
+    ],
+    "editor": [
+     {
+      "family": "Haubold",
+      "given": "Johannes"
+     },
+     {
+      "family": "Steele",
+      "given": "John"
+     },
+     {
+      "family": "Stevens",
+      "given": "Kathryn"
+     }
+    ],
+    "container-title": "Keeping Watch in Babylon. The Astronomical Diaries in Context",
+    "collection-title": "Culture and History of the Ancient Near East",
+    "collection-number": "100",
+    "publisher": "Brill",
+    "publisher-place": "Leiden/Boston",
+    "issued": {
+     "date-parts": [
+      [
+       2019
+      ]
+     ]
+    },
+    "page": "79–119",
+    "DOI": "10.1163/9789004397767_005"
+   }
+  }
+ ],
+ "uncuratedReferences": [
+  {
+   "document": "Clancier 2009 Les bibliothèques en Babylonie dans le deuxième moitié du 1er millénaire av. J.-C AOAT 363",
+   "pages": [
+    213
+   ],
+   "searchTerm": null
+  },
+  {
+   "document": "Sachs & Hunger 1988 Astronomical Diaries and Related Texts from Babylonia. Volume I. Diaries from 652 B.C. to 262 B.C AstrDiar 1",
+   "pages": [
+    52
+   ],
+   "searchTerm": null
+  }
+ ],
+ "genres": [
+  {
+   "category": [
+    "CANONICAL",
+    "Technical",
+    "Astronomy",
+    "Astronomical Diaries"
+   ],
+   "uncertain": false
+  }
+ ],
+ "introduction": {
+  "text": "Created by Reinhard Pirngruber for the @url{https://oracc.museum.upenn.edu/adsd/}{Astronomical Diaries Digital Project} (2018–2022) and released under a @url{https://creativecommons.org/licenses/by-sa/3.0/}{CC BY-SA 3.0 License} (2007–2017). ADsD is an outcome of the research grant (P 30311) @url{https://doi.org/10.55776/P30311}{Astronomical Diaries Digital}, sponsored by the Austria Science Funds (FWF), carried out at the Austrian Academy of Sciences (Division: Austrian Centre for Digital Humanities) and led by Reinhard Pirngruber. Thanks are expressed to Reinhard Pirngruber for permission to use the edition here.",
+  "parts": [
+   {
+    "text": "Created by Reinhard Pirngruber for the ",
+    "type": "StringPart"
+   },
+   {
+    "url": "https://oracc.museum.upenn.edu/adsd/",
+    "text": "Astronomical Diaries Digital Project",
+    "type": "UrlPart"
+   },
+   {
+    "text": " (2018–2022) and released under a ",
+    "type": "StringPart"
+   },
+   {
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "text": "CC BY-SA 3.0 License",
+    "type": "UrlPart"
+   },
+   {
+    "text": " (2007–2017). ADsD is an outcome of the research grant (P 30311) ",
+    "type": "StringPart"
+   },
+   {
+    "url": "https://doi.org/10.55776/P30311",
+    "text": "Astronomical Diaries Digital",
+    "type": "UrlPart"
+   },
+   {
+    "text": ", sponsored by the Austria Science Funds (FWF), carried out at the Austrian Academy of Sciences (Division: Austrian Centre for Digital Humanities) and led by Reinhard Pirngruber. Thanks are expressed to Reinhard Pirngruber for permission to use the edition here.",
+    "type": "StringPart"
+   }
+  ]
+ },
+ "script": {
+  "period": "Persian",
+  "periodModifier": "Late",
+  "uncertain": false,
+  "sortKey": 17
+ },
+ "externalNumbers": {
+  "cdliNumber": "P364749",
+  "bmIdNumber": "W_Sp-II-285"
+ },
+ "projects": [
+  "RECC"
+ ],
+ "date": {
+  "year": {
+   "value": "31",
+   "isBroken": true,
+   "isUncertain": false
+  },
+  "month": {
+   "value": "",
+   "isBroken": false,
+   "isUncertain": false,
+   "isIntercalary": false
+  },
+  "day": {
+   "value": "",
+   "isBroken": false,
+   "isUncertain": false
+  },
+  "king": {
+   "orderGlobal": 178.0
+  },
+  "isAssyrianDate": false,
+  "isSeleucidEra": false
+ },
+ "datesInText": [],
+ "archaeology": {
+  "excavationNumber": null,
+  "site": null,
+  "isRegularExcavation": false,
+  "date": null,
+  "findspotId": null,
+  "findspot": null,
+  "isFindspotUncertain": null,
+  "siteId": null
+ },
+ "dossiers": [],
+ "namedEntities": [],
+ "realia": [],
+ "atf": "@obverse\n1'. [... GU₄.U]D e SA₄-ša₂-A[BSIN ...]\n#tr.en: [... Mercu]ry was above α V[irginis ...]\n2'. [...] x 12 17.10 ŠU₂ [...]\n#tr.en: [...] ... The 12th, moonset to sunrise: 17° 10'. [...]\n3'. [...] x IGI GE₆# 1[5] ina# ZALAG₂# sin# ina IGI ŠUR-GIGIR-ša₂-SI 2 K[UŠ₃ GE₆ 17 ina ZALAG₂ sin ...]\n#tr.en: [...] ... became visible. Night of the 15th, last part of the night, the moon was 2 cubits in front of β Tauri. [... Night of the 17th, last part of the night, the moon was]\n4'. [MAŠ.MAŠ]-IGI 1 ½ KUŠ₃ GE₆ 18 ina ZALAG₂ sin ina IGI MUL₂{me}-ar₂-M[E-ša₂-ALLA ...]\n#tr.en: 1 1/2 cubits [...] of α Geminorum. Night of the 18th, last part of the night, the moon was [...] in front of the rear stars [of Cancer ...]\n5'. [x] GE₆ 22 22* DIR AN ZA GE₆ 23 MURUB₄ [... GE₆ 24 ina ZALAG₂]\n#tr.en: [...] Night of the 22nd (and) 22nd, clouds were in the sky. Night of the 23rd, middle part of the night, [... Night of the 24th, last part of the night,]\n6'. [sin i]na IGI SA₄-ša₂-ABSIN 1 ⅚ KUŠ₃ GE₆ 25 ina ZALAG₂ G[U₄.UD? ...]\n#tr.en: [the moon was] 1 5/6 cubits in front of α Virginis. Night of the 25th, last part of the night, ... [...]\n7'. [i]n 20 IGI 25 1 UŠ la-am šamaš₂ KUR x# [... GENNA]\n#tr.en: (ideal) first appearance around the 20th. The 25th, 1° before sunrise, [... Saturn was]\n8'. [ar₂ RI]N₂-ša₂-ULU₃ ½ KUŠ₃ in 27 ki 28 GU₄.UD [ina NIM ina ... ŠU₂ ...]\n#tr.en: 1/2 cubit [behind] α Librae. Around the 27th or 28th, Mercury’s [last appearance in the east in ...]\n9'. [Z]U₂.LUM 2(BARIG) PI 3 qa ina TIL ITU 1(BARIG) 4(BAN₂) ka-s[i ...]\n#tr.en: dates, 2 pān 3 qa, at the end of the month, 1 pān 4 sūt; mustard, [...]\n10'. [ina TIL] ITU ina RIN₂ 28 GU₄.UD <ina NIM> ina GIR₂.TAB ŠU₂ AN [...]\n#tr.en: [at the end] of the month in Libra; the 28th, Mercury’s last appearance  <in the east> in Scorpius; Mars [...]\n$ single ruling\n11'. [({itu})API]N 30 10.40 na a-kam₂ sin NU IGI [...]\n#tr.en: [Month] VIII, (the 1st of which was identical with) the 30th (of the preceding month); sunset to moonset: 10° 40'; mist, I did not see the moon. [...]\n12'. [n] KUŠ₃ GE₆ 6 USAN sin e MUL₂-ar₂-ša₂-S[UHUR-MAŠ₂ ... GE₆ 11 USAN sin ...]\n#tr.en: [nn] cubits. Night of the 6th, first part of the night, the moon was [...] above δ Capricorni [... Night of the 11th, first part of the night, the moon was]\n13'. [MUL₂]-IGI-ša₂-SAG-HUN.GA₂ 2 KUŠ₃ 11 [...]\n#tr.en: 2 cubits [...] of β Arietis. The 11th, [...]\n14'. [x x] x MUL₂.BABBAR ina UGU ṭur-r[i? ...]\n#tr.en: [...] Jupiter was on top of the “band”? [...]\n15'. [x x x] x GE₆ 14 8 ME ina ZALAG₂ sin [...]\n#tr.en: [...] ...  Night of the 14th, moonrise to sunset: 8°; last part of the night, the moon was [...]\n16'. [...] NU TUH GE₆ 15 8 GE₆ [...]\n#tr.en: [... rain but the sandal] was not removed. Night of the 15th, sunset to moonrise: 8°. [...]\n17'. [...] in 18 dele-bat ina NIM ina G[IR₂.TAB ŠU₂ ...]\n#tr.en: [...] around the 18th, Venus’ [last appearance] in the east in Scor[pius ...]\n18'. [... n] KUŠ₃ GE₆ 22 ina [ZALAG₂ ...]\n#tr.en: [...] cubits. Night of the 22nd, last [part of the night, ...]\n@reverse\n1'. [...] ina ZALAG₂ sin ar₂ x# [...]\n#tr.en: [...] last part of the night, the moon was behind ... [...]\n2'. [...] GIR₂.TAB ⅚ KUŠ₃ GE₆ 20 ina ZALAG₂# s[in ...]\n#tr.en: [...] Scorpius 5/6 cubit. Night of the 20th, last part of the night, the m[oon was ...]\n3'. [... GU₄].UD ina NIM ina GU ŠU₂ 27 18# [KUR? ...]\n#tr.en: [... Mer]cury’s last appearance in the east in Aquarius. The 27th, [moonrise to sunrise:] 18°? [...]\n4'. [...] x i-nu-šu₂ MUL₂.BABBAR# ina [...]\n#tr.en: [...] ... At that time, Jupiter was in [...]\n5'. [...] x ma 2 ma? ti? x x [...]\n#tr.en: [...] ... [...]\n$ single ruling\n6'. [{itu}ŠE ...] sin ina DIR IGI 15.40 na NU [PAP ...]\n#tr.en: [Month XII, ...] the moon became visible in a cloud; sunset to moonset: 15° 40'; I did not [watch ...]\n7'. [...] SI GIN GE₆ 3 sin e MUL₂.BABBAR 2 [n ...]\n#tr.en: [...] the north wind blew. Night of the 3rd, the moon was 2 [...] above Jupiter [...]\n8'. [... GE₆ 6 S]AG GE₆ sin ina IGI MUL₂-IGI-ša₂-še-pit-MAŠ.MAŠ [...]\n#tr.en: [... Night of the 6th, be]ginning of the night, the moon was [...] in front of η Geminorum [...]\n9'. [... MUL₂]-MURUB₄-ša₂-SAG.LU 2 ½ KUŠ₃ GE₆ 9 x [...]\n#tr.en: [...] 2 1/2 cubits [...] of the middle star of the head of Aries. Night of the 9th, ... [...]\n10'. [...] KUŠ₃ LAL GE₆ 12 USAN sin ina IGI x [...]\n#tr.en: [...] back [nn] cubits. Night of the 12th, first part of the night, the moon was in front of ... [...]\n11'. [... GE₆ 1]4? ina ZALAG₂ sin ina IGI SA₄-ša₂-ABSIN ⅔# [...]\n#tr.en: [... Night of the 1]4th?, last part of the night, the moon was 2/3 [cubit] in front of α Virginis [...]\n12'. [... GE₆ 1]8 ina ZALAG₂ sin ina IGI SAG-GIR₂.TAB [...]\n#tr.en: [... Night of the 1]8th, last part of the night, the moon was in front of the head of Scorpius [...]\n13'. [...] 21 ŠU₂ šamaš₂ ina DIR ŠU₂ GE₆# [...]\n#tr.en: [...] The 21st, overcast; the sun set in a cloud. Night [...]\n14'. [... USA]N dele-bat e MUL₂.BABBAR 8 [SI ...]\n#tr.en: [...] ... Venus was 8 [fingers] above Jupiter [...]\n15'. [...] GU₄.UD ina ŠU₂ ina LU IGI [...]\n#tr.en: [...] Mercury’s first appearance in the west in Aries [...]\n16'. [...] ina še-ri₃ GIR₂ GU₃ U MAH [...]\n#tr.en: [...] in the morning, lightning, much thunder [...]\n17'. [...] ša₂ KA₂.GAL {d}15 x# [...]\n#tr.en: [...] of the gate of Ištar ... [...]\n18'. [...] x ZU₂.LUM ina SAG ITU 1(BARIG) 5(BAN₂) x [...]\n#tr.en: [...] ...  dates, at the beginning of the month, 1 pān 5 sūt ... [...]\n19'. [... i-nu]-šu₂ MUL₂.BABBAR ina LU dele-bat ina SAG ITU [ina LU ...]\n#tr.en: [... At that] time, Jupiter was in Aries; Venus in the beginning of the month [in Aries ...]\n@top\n1. [... U₂.G]UG ina KUR GAR-an UN{meš#} [...]\n#tr.en: [... f]amine occurred in the land. People [sold their children? ...]\n2. [...] ME mim-ma ši-pir DINGIR-u₂-tu GIM ša₂ ina E{ki?#} [...]\n#tr.en: [...] ... all divine rites like those in Babylon [...]\n3. [...] {lu₂}ERIN₂-ni LUGAL ša₂ [...]\n#tr.en: [...] the troops of the king who [...]\n4. [...] MU# x#.KAM# [...]\n#tr.en: [...] year ... [...]",
+ "hasPhoto": true
+}

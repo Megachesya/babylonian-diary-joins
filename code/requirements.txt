@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: MIT | Copyright (c) 2026 Megachesya
+# Python 3.12
+numpy==2.5.5
+numba==0.68.1
+llvmlite==0.50.0
+pyswisseph==2.10.3.2
+pyerfa==2.0.1.5

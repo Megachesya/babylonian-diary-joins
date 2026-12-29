@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite this package, the editions (ADART) and the electronic Babylonian Library."
+title: "Twenty-five proposed joins between fragments of the Babylonian astronomical diaries: line tables, montages, programs and checks"
+type: dataset
+authors:
+  - name: "Megachesya"
+    affiliation: "Independent researcher"
+version: "0.9 (draft)"
+date-released: 2026-12-29
+repository-code: "https://github.com/Megachesya/babylonian-diary-joins"
+url: "https://github.com/Megachesya/babylonian-diary-joins"
+license: CC-BY-NC-SA-4.0
+keywords:
+  - "Babylonian astronomical diaries"
+  - "cuneiform"
+  - "joins"
+  - "Babylon"
+  - "British Museum"
+  - "Vorderasiatisches Museum"
+  - "archaeoastronomy"
+abstract: >-
+  Draft, not peer-reviewed. Proposals made from photographs and transliterations; nobody has placed the
+  pieces together. See README.md for the level of confidence and the limitations.

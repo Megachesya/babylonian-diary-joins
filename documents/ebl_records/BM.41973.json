@@ -1,0 +1,242 @@
+{
+ "museumNumber": {
+  "prefix": "BM",
+  "number": "41973",
+  "suffix": ""
+ },
+ "accession": {
+  "prefix": "1881,0625",
+  "number": "595",
+  "suffix": ""
+ },
+ "publication": "",
+ "acquisitions": [],
+ "description": "Astronomical Diary. LBAT 934.",
+ "cdliImages": [],
+ "collection": "Babylon",
+ "legacyScript": "NB",
+ "traditionalReferences": [
+  "ADART 4 399",
+  "ADART 4, 399",
+  "LBAT 934",
+  "LBAT No. 934",
+  "LBAT no. 934",
+  "LBAT, 934",
+  "LBAT, No. 934",
+  "LBAT, no. 934",
+  "Pinches, LBAT 934",
+  "Pinches, LBAT No. 934",
+  "Pinches, LBAT no. 934",
+  "Pinches, LBAT, 934",
+  "Pinches, LBAT, No. 934",
+  "Pinches, LBAT, no. 934"
+ ],
+ "museum": "THE_BRITISH_MUSEUM",
+ "width": {},
+ "length": {},
+ "thickness": {},
+ "joins": [],
+ "record": [
+  {
+   "user": "Hunger",
+   "type": "Transliteration",
+   "date": "2023-12-29T16:17:30.095442"
+  }
+ ],
+ "folios": [],
+ "signs": "ABZ480 ABZ480 ABZ480 X\nABZ318 ABZ411 ABZ411 ABZ411 ABZ142 ABZ586 ABZ480 ABZ433 ABZ537\n9 ABZ1 ABZ367 ABZ483 ABZ112 ABZ579 ABZ13 ABZ586 ABZ49 ABZ206\nABZ411 ABZ536 ABZ295 13 ABZ598n1 ABZ545 ABZ112 ABZ579 ABZ75 ABZ60\nABZ70 ABZ75 ABZ60 ABZ427 ABZ470 13 ABZ427\n18 ABZ1 ABZ538 ABZ592 ABZ49 ABZ411 ABZ366\nABZ411 ABZ411 ABZ411 ABZ306 ABZ376 ABZ306 ABZ597 ABZ403 ABZ76\nABZ481 28 12 ABZ366\nABZ99 ABZ337 ABZ52 ABZ480\nABZ99 ABZ69 ABZ52\nX X",
+ "notes": {
+  "text": "",
+  "parts": []
+ },
+ "references": [
+  {
+   "id": "RN808a",
+   "type": "COPY",
+   "pages": "no. 934",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "RN808a",
+    "type": "book",
+    "title": "Late Babylonian Astronomical and Related Texts",
+    "title-short": "LBAT",
+    "author": [
+     {
+      "family": "Pinches",
+      "given": "Theophilus G."
+     },
+     {
+      "family": "Strassmaier",
+      "given": "Johann"
+     }
+    ],
+    "editor": [
+     {
+      "family": "Sachs",
+      "given": "Abraham"
+     },
+     {
+      "family": "Schaumberger",
+      "given": "Johann"
+     }
+    ],
+    "collection-title": "Brown University Studies",
+    "container-title-short": "LBAT",
+    "publisher": "Brown University Press",
+    "publisher-place": "Providence, RI",
+    "issued": {
+     "date-parts": [
+      [
+       1955
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "RN3551",
+   "type": "DISCUSSION",
+   "pages": "498",
+   "notes": "Astronomical Diary. LBAT 934.",
+   "linesCited": [],
+   "document": {
+    "id": "RN3551",
+    "author": [
+     {
+      "family": "Leichty",
+      "given": "Erle"
+     },
+     {
+      "family": "Finkel",
+      "given": "Irving L."
+     },
+     {
+      "family": "Walker",
+      "given": "Christopher B.F."
+     }
+    ],
+    "title": "Catalogue of the Babylonian Tablets in the British Museum. Volumes IV-V",
+    "publisher": "Zaphon",
+    "publisher-place": "Münster",
+    "collection-title": "Dubsar",
+    "container-title-short": "Dubsar",
+    "collection-number": "10",
+    "title-short": "Catalogue of the Babylonian Tablets in the British Museum",
+    "volume": "4-5",
+    "type": "book",
+    "issued": {
+     "date-parts": [
+      [
+       2019
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "hunger2022astronomical",
+   "type": "EDITION",
+   "pages": "399",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "hunger2022astronomical",
+    "author": [
+     {
+      "family": "Hunger",
+      "given": "Hermann"
+     }
+    ],
+    "title": "Astronomical Diaries and Related Texts from Babylonia: Volume IV. Undated Diaries and Addenda",
+    "publisher": "Verlag der Österreichischen Akademie der Wissenschaften",
+    "publisher-place": "Wien",
+    "collection-title": "Astronomical Diaries and Related Text from Babylonia",
+    "container-title-short": "ADART",
+    "type": "book",
+    "citation-label": "hunger2022astronomical",
+    "issued": {
+     "date-parts": [
+      [
+       2022
+      ]
+     ]
+    },
+    "collection-number": "4",
+    "DOI": "10.1553/978OEAW90325"
+   }
+  },
+  {
+   "id": "RN698",
+   "type": "DISCUSSION",
+   "pages": "203, 217",
+   "notes": "Astronomical Diary. Hunger, ADART IV, Undated Diaries: p. 399.",
+   "linesCited": [],
+   "document": {
+    "id": "RN698",
+    "author": [
+     {
+      "given": "Joachim",
+      "family": "Oelsner"
+     }
+    ],
+    "title": "Materialien zur babylonischen Gesellschaft und Kultur in hellenistischer Zeit",
+    "publisher": "Eötvös Loránd Tudományegyetem",
+    "publisher-place": "Budapest",
+    "URL": "http://books.google.com/books/about/Materialien_zur_babylonischen_Gesellscha.html?id=Mb1tAAAAMAAJ",
+    "type": "book",
+    "citation-label": "RN698",
+    "issued": {
+     "date-parts": [
+      [
+       1986
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "uncuratedReferences": [],
+ "genres": [
+  {
+   "category": [
+    "CANONICAL",
+    "Technical",
+    "Astronomy",
+    "Astronomical Diaries"
+   ],
+   "uncertain": false
+  }
+ ],
+ "introduction": {
+  "text": "",
+  "parts": []
+ },
+ "script": {
+  "period": "Late Babylonian",
+  "periodModifier": "None",
+  "uncertain": false,
+  "sortKey": 16
+ },
+ "externalNumbers": {
+  "cdliNumber": "P365028",
+  "bmIdNumber": "W_1881-0625-595"
+ },
+ "projects": [],
+ "datesInText": [],
+ "archaeology": {
+  "excavationNumber": null,
+  "site": null,
+  "isRegularExcavation": false,
+  "date": null,
+  "findspotId": null,
+  "findspot": null,
+  "isFindspotUncertain": null,
+  "siteId": null
+ },
+ "dossiers": [],
+ "namedEntities": [],
+ "realia": [],
+ "atf": "@fragment  \n1'. [...] 3?# x# [...]\n#tr.en: […] 3rd? … […]\n2'. [... K]UŠ₃ sin i-ṣa ana N[IM DIB ...]\n#tr.en: [… cu]bits […,] the moon [having passed] a little to the east […]\n3'. [...] 9?# ina še-ri₃ DIR AN ZA ULU₃ G[IN ...]\n#tr.en: […] The 9th?, in the morning, clouds were in the sky, the south wind bl[ew …]\n4'. [...] DUL-hat 13 7 ŠU₂ DIR NU P[AP ...]\n#tr.en: [… rain] DUL. The 13th, moonset to sunrise: 7°; clouds, I did not wa[tch …]\n5'. [...] na NU PAP GE₆ 15 13 G[E₆ ...]\n#tr.en: […] sunrise to moonset: […,] I did not  watch. Night of the 15th, sunset to [moonrise:] 13° […]\n6'. [... 1]8 ina KIN.SIG ULU₃ u KUR [...]\n#tr.en: [… The 1]8th, in the afternoon, the south and east winds […]\n7'. [...] sin ar₂ MUL₂ ar₂ ša₂ S[UHUR? MAŠ₂? ...]\n#tr.en: […] the moon was […] behind δ Ca[pricorni? …]\n8'. [...] LAL 28 12 K[UR ...]\n#tr.en: […] back [to the west?.] The 28th, moonrise to sunrise: 12° […]\n9'. [... E]N MURUB₄ ITU NIGIDA [...]\n#tr.en: [… un]til the middle of the month, 1 pān […]\n10'. [...] EN TIL IT[U ...]\n#tr.en: […] until the end of the month, […]\n11'. [...] x# x# [...]\n#tr.en: […] … […]",
+ "hasPhoto": true
+}

@@ -1,0 +1,13 @@
+tool,version_or_state,used_for,link,licence
+"Claude (Anthropic), Opus 5.6 [model version to be confirmed by the author]",AI system,"search, programs, line-by-line reading, translations, checks, drafts",https://www.anthropic.com,commercial service
+Python,3.12,all programs,https://www.python.org,PSF
+"pyswisseph (Swiss Ephemeris, Moshier model, no ephemeris files needed)",2.10.3.2,"positions of Sun, Moon and planets, rising and setting, crescent",https://pypi.org/project/pyswisseph/,AGPL-3.0 or commercial
+pyerfa (ERFA),2.0.1.5,long-term precession for the stars,https://pypi.org/project/pyerfa/,BSD-3-Clause
+numpy,2.5.5,arrays,https://numpy.org,BSD-3-Clause
+numba / llvmlite,0.68.1 / 0.50.0,fast scoring of all pairs,https://numba.pydata.org,BSD-2-Clause
+"Pillow, SciPy","13.0.0, 1.18.1",montages and line spacing (code/figures),https://python-pillow.org ; https://scipy.org,MIT-CMU ; BSD-3-Clause
+JPL Horizons,web service,check of one position of Mars (join 2),https://ssd.jpl.nasa.gov/horizons/,public service
+"Yale Bright Star Catalogue, 5th revised edition (CDS V/50)",catalogue,positions and proper motions of the reference stars,https://cdsarc.cds.unistra.fr/viz-bin/cat/V/50,public data
+"electronic Babylonian Library, public interface",state of 23-24 December 2026,"texts, photographs, references",https://www.ebl.lmu.de,CC BY-NC-SA 4.0
+"python-docx, LibreOffice",,documents and PDF files,https://python-docx.readthedocs.io ; https://www.libreoffice.org,MIT ; MPL-2.0
+Constants used,"cubit = 2.2 degrees, finger = 1/24 cubit; Babylon 32.55 N, 44.42 E; evening 1.2 h after sunset, morning 1.2 h before sunrise",comparison of written distances with the sky,"code/dating.py, code/sky_table.py",

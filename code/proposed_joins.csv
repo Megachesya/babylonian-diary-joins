@@ -1,0 +1,41 @@
+# SPDX-License-Identifier: MIT | Copyright (c) 2026 Megachesya
+# status: proposed = proposed join (not verified on the clay); rejected = dropped after checking.
+# expected: side of left + side of right (o obverse, r reverse, f side unknown) : line shift s,
+#   meaning line index i of the left piece continues with line index i - s of the right piece.
+# month: first day of the proposed month (Julian, astronomical year), used by the blind sheet; blank = from step b.
+left,right,status,expected,either_order,month
+BM.36622,BM.36684,proposed,oo:8;rr:-4,no,
+BM.40096,BM.35042,proposed,oo:0;rr:0,no,
+VAT.1777,BM.34711,proposed,fo:-7,no,
+BM.45673,BM.46068,proposed,of:5,no,
+BM.46009,BM.34870,proposed,rr:0,no,-378-02-03
+BM.46030,BM.35307,proposed,rf:2,no,-248-02-07
+BM.34093,BM.32775,proposed,rf:12,no,-321-08-29
+BM.35771,BM.34794,proposed,rr:-14,no,-324-07-04
+BM.45645,BM.45798,proposed,oo:1,yes,-122-05-23
+BM.32890,BM.41973,proposed,of:0,no,-96-04-05
+BM.35841,BM.34892,proposed,fr:-3,no,-108-07-15
+BM.46193,BM.40106,proposed,fr:-2,no,-221-01-09
+BM.35645,BM.45927,proposed,oo:-1,no,-284-10-08
+BM.34096,BM.46148,proposed,of:0,no,
+BM.36724,BM.36993,proposed,of:12,no,
+BM.45656,BM.35062,proposed,of:10,no,
+BM.32490,BM.32330,proposed,rr:-4,no,-269-02-28
+BM.46154,BM.45708,proposed,fo:0,no,-125-03-28
+BM.45813,BM.35751,proposed,of:3,no,-123-07-31
+BM.45947,BM.35598,proposed,oo:1,no,-102-04-12
+BM.35331,BM.35344,proposed,rf:-4,no,-192-02-17
+BM.45988,BM.35416,proposed,oo:1,no,-172-04-05
+BM.36616,BM.36883,proposed,oo:0,no,-129-09-06
+BM.35054,BM.35276,proposed,of:0,no,-183-10-31
+BM.42128,BM.41497,proposed,ff:-8,no,
+BM.45650,BM.36091,rejected,of:9,no,-143-08-11
+BM.41638,BM.41519,rejected,oo:-14,no,-221-11-30
+BM.34938,BM.35870,rejected,of:4,no,-197-11-05
+BM.41589,BM.34112,rejected,oo:-6,no,
+BM.42789,BM.46030,rejected,fr:-16,no,-248-02-07
+BM.34105,BM.42015,control-indirect,,yes,
+BM.31583,BM.41123,control-same-edition,,yes,
+BM.34023,BM.34663,control-same-edition,,yes,
+BM.34616,BM.36399,control-same-edition,,yes,
+BM.35766,BM.45770,control-same-edition,,yes,

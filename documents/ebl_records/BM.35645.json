@@ -1,0 +1,247 @@
+{
+ "museumNumber": {
+  "prefix": "BM",
+  "number": "35645",
+  "suffix": ""
+ },
+ "accession": {
+  "prefix": "Sp-III",
+  "number": "157",
+  "suffix": ""
+ },
+ "publication": "",
+ "acquisitions": [],
+ "description": "Astronomical Diary. LBAT 771.",
+ "cdliImages": [],
+ "collection": "Babylon",
+ "legacyScript": "NB",
+ "traditionalReferences": [
+  "ADART 4 246–247",
+  "ADART 4, 246–247",
+  "LBAT 771",
+  "LBAT No. 771",
+  "LBAT no. 771",
+  "LBAT, 771",
+  "LBAT, No. 771",
+  "LBAT, no. 771",
+  "Pinches, LBAT 771",
+  "Pinches, LBAT No. 771",
+  "Pinches, LBAT no. 771",
+  "Pinches, LBAT, 771",
+  "Pinches, LBAT, No. 771",
+  "Pinches, LBAT, no. 771"
+ ],
+ "museum": "THE_BRITISH_MUSEUM",
+ "width": {},
+ "length": {},
+ "thickness": {},
+ "joins": [],
+ "record": [
+  {
+   "user": "Hunger",
+   "type": "Transliteration",
+   "date": "2024-02-21T15:08:12.391346"
+  }
+ ],
+ "folios": [],
+ "signs": "ABZ112 ABZ579 ABZ13 ABZ586 ABZ427\nABZ337 ABZ573 ABZ354 ABZ142 ABZ579 ABZ483\nABZ480 ABZ74 ABZ318 ABZ112 ABZ579 ABZ13\nABZ427 13 ABZ115 ABZ427\n14 14 ABZ70 ABZ374\nABZ297 ABZ381 ABZ1 ABZ545 ABZ1\n17 ABZ112 ABZ579 ABZ13 ABZ586\n19 ABZ1 ABZ538 ABZ592\n22 ABZ112 ABZ579 ABZ13\nABZ427 24 X ABZ1 ABZ393\nX X ABZ78 ABZ431\nX X X ABZ13\nX X ABZ112 ABZ579 ABZ13\nABZ1 ABZ69 ABZ308 ABZ376 X\nABZ393 ABZ597 ABZ49 ABZ411 ABZ411 ABZ112\nABZ427 ABZ411 ABZ411 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ592\nABZ427 24\nX X ABZ545\nX X X X\nX X X ABZ1 ABZ393\nABZ427 29 ABZ115 ABZ427 X\nX ABZ313 ABZ480 ABZ383 ABZ367 ABZ296 X\nABZ297 ABZ381 ABZ1 ABZ433 ABZ1 ABZ1 ABZ395 ABZ532 ABZ449 ABZ13 ABZ1 ABZ376 ABZ376\nABZ52 ABZ579 ABZ74 ABZ318 ABZ481 21 ABZ70\nX X ABZ536 ABZ1 ABZ366 ABZ342 ABZ335 ABZ579 ABZ579",
+ "notes": {
+  "text": "LBAT 771",
+  "parts": [
+   {
+    "text": "LBAT 771",
+    "type": "StringPart"
+   }
+  ]
+ },
+ "references": [
+  {
+   "id": "RN808a",
+   "type": "COPY",
+   "pages": "no. 771",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "RN808a",
+    "type": "book",
+    "title": "Late Babylonian Astronomical and Related Texts",
+    "title-short": "LBAT",
+    "author": [
+     {
+      "family": "Pinches",
+      "given": "Theophilus G."
+     },
+     {
+      "family": "Strassmaier",
+      "given": "Johann"
+     }
+    ],
+    "editor": [
+     {
+      "family": "Sachs",
+      "given": "Abraham"
+     },
+     {
+      "family": "Schaumberger",
+      "given": "Johann"
+     }
+    ],
+    "collection-title": "Brown University Studies",
+    "container-title-short": "LBAT",
+    "publisher": "Brown University Press",
+    "publisher-place": "Providence, RI",
+    "issued": {
+     "date-parts": [
+      [
+       1955
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "RN3551",
+   "type": "DISCUSSION",
+   "pages": "298",
+   "notes": "Astronomical Diary. LBAT 771.",
+   "linesCited": [],
+   "document": {
+    "id": "RN3551",
+    "author": [
+     {
+      "family": "Leichty",
+      "given": "Erle"
+     },
+     {
+      "family": "Finkel",
+      "given": "Irving L."
+     },
+     {
+      "family": "Walker",
+      "given": "Christopher B.F."
+     }
+    ],
+    "title": "Catalogue of the Babylonian Tablets in the British Museum. Volumes IV-V",
+    "publisher": "Zaphon",
+    "publisher-place": "Münster",
+    "collection-title": "Dubsar",
+    "container-title-short": "Dubsar",
+    "collection-number": "10",
+    "title-short": "Catalogue of the Babylonian Tablets in the British Museum",
+    "volume": "4-5",
+    "type": "book",
+    "issued": {
+     "date-parts": [
+      [
+       2019
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "hunger2022astronomical",
+   "type": "EDITION",
+   "pages": "246–247",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "hunger2022astronomical",
+    "author": [
+     {
+      "family": "Hunger",
+      "given": "Hermann"
+     }
+    ],
+    "title": "Astronomical Diaries and Related Texts from Babylonia: Volume IV. Undated Diaries and Addenda",
+    "publisher": "Verlag der Österreichischen Akademie der Wissenschaften",
+    "publisher-place": "Wien",
+    "collection-title": "Astronomical Diaries and Related Text from Babylonia",
+    "container-title-short": "ADART",
+    "type": "book",
+    "citation-label": "hunger2022astronomical",
+    "issued": {
+     "date-parts": [
+      [
+       2022
+      ]
+     ]
+    },
+    "collection-number": "4",
+    "DOI": "10.1553/978OEAW90325"
+   }
+  },
+  {
+   "id": "RN698",
+   "type": "DISCUSSION",
+   "pages": "203, 217",
+   "notes": "Astronomical Diary. Hunger, ADART IV, Undated Diaries: p. 246–247.",
+   "linesCited": [],
+   "document": {
+    "id": "RN698",
+    "author": [
+     {
+      "given": "Joachim",
+      "family": "Oelsner"
+     }
+    ],
+    "title": "Materialien zur babylonischen Gesellschaft und Kultur in hellenistischer Zeit",
+    "publisher": "Eötvös Loránd Tudományegyetem",
+    "publisher-place": "Budapest",
+    "URL": "http://books.google.com/books/about/Materialien_zur_babylonischen_Gesellscha.html?id=Mb1tAAAAMAAJ",
+    "type": "book",
+    "citation-label": "RN698",
+    "issued": {
+     "date-parts": [
+      [
+       1986
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "uncuratedReferences": [],
+ "genres": [
+  {
+   "category": [
+    "CANONICAL",
+    "Technical",
+    "Astronomy",
+    "Astronomical Diaries"
+   ],
+   "uncertain": false
+  }
+ ],
+ "introduction": {
+  "text": "",
+  "parts": []
+ },
+ "script": {
+  "period": "Late Babylonian",
+  "periodModifier": "None",
+  "uncertain": false,
+  "sortKey": 16
+ },
+ "externalNumbers": {
+  "cdliNumber": "P364893",
+  "bmIdNumber": "W_Sp-III-157"
+ },
+ "projects": [],
+ "datesInText": [],
+ "archaeology": {
+  "excavationNumber": null,
+  "site": null,
+  "isRegularExcavation": false,
+  "date": null,
+  "findspotId": null,
+  "findspot": null,
+  "isFindspotUncertain": null,
+  "siteId": null
+ },
+ "dossiers": [],
+ "namedEntities": [],
+ "realia": [],
+ "atf": "@obverse\n1'. [DI]R AN ZA G[E₆? ...]\n#tr.en: [clou]ds were in the sky. Ni[ght? …]\n2'. MURUB₄ ⅚ ŠU{II} H[AB? ...]\n#tr.en: in the middle watch, five-sixths of the di[sk? …]\n3'. 1 ½ KUŠ₃ DIR AN [...]\n#tr.en: 1 ½ cubits […;] clouds […] the sky […]\n4'. GE₆ 13 SAG G[E₆ ...]\n#tr.en: Night of the 13th, beginning of the ni[ght, …]\n5'. 14 14 na mu[š ...]\n#tr.en: The 14th, sunrise to moonset: 14°, measu[red …]\n6'. GU₄.UD ina ŠU₂ ina [...]\n#tr.en: Mercury’s […] in the west in […]\n7'. 17 DI[R] AN Z[A ...]\n#tr.en: The 17th, clouds were in the sky […]\n8'. [1]9 ina KIN.SIG [...]\n#tr.en: [The 1]9th, in the afternoon, […]\n9'. [2]2 DIR AN [...]\n#tr.en: [The 2]2nd, clouds […] the sky […]\n10'. [GE₆ 2]4+[x] ina# ZALAG₂# [...]\n#tr.en: [Night of the 2]4+[xth,] last part of the night, […]\n11'. [x x S]A₄? [...]\n#tr.en: […] α Vir[ginis? …]\n12'. [x x x] AN? [...]\n#tr.en: […] … […]\n@reverse\n1'. [x] x# DIR A[N ...]\n#tr.en: […] clouds […] the sky […]\n2'. dele-bat e MUL₂ x# [...]\n#tr.en: Venus was […] above … […]\n3'. RIN₂# ša₂# ULU₃# 20 S[I? ...]\n#tr.en: 20 fin[gers? …] α Librae […]\n4'. GE₆ 20 ina ZALAG₂ sin# SIG?# [...]\n#tr.en: Night of the 20th, last part of the night, the moon was […] below […]\n5'. GE₆ 24 [...]\n#tr.en: Night of the 24th, […]\n6'. x# [x] ŠU₂?# [...]\n#tr.en: … […] \n7'. [x x] x# x# [...]\n#tr.en: […] … […]\n8'. [x x] x# ina# ZALAG₂# [...]\n#tr.en: […] last part of the night, […]\n@left\n1. [... GE₆] 29 SAG GE₆ x# [...]\n#tr.en: [… Night] of the 29th, beginning of the night, … […]\n2. [...] x# sah 1 PI Š[E]-GIŠ x# [...]\n#tr.en: […] … cress, 1 pān; sesame, … […]\n3. [... GU₄-UD] ina NIM ina {ina} zib{me} IGI AN ina MUL₂-M[UL₂ ...]\n#tr.en: [… Mercury’s] first appearance in the east in Pisces; Mars was in Taur[us …]\n4. [...] ITU A.<KAL> ½ KUŠ₃ LAL 21 na\n#tr.en: […] of the month, the river level receded ½ cubit, 21 was the na (gauge).\n5. [...] x# x#-ku ina KUR ma-da-a-a [...]\n#tr.en: […] … in Media […]",
+ "hasPhoto": true
+}

@@ -1,0 +1,242 @@
+{
+ "museumNumber": {
+  "prefix": "BM",
+  "number": "41497",
+  "suffix": ""
+ },
+ "accession": {
+  "prefix": "1881,0625",
+  "number": "110",
+  "suffix": ""
+ },
+ "publication": "",
+ "acquisitions": [],
+ "description": "Astronomical Diary. LBAT 870.",
+ "cdliImages": [],
+ "collection": "Babylon",
+ "legacyScript": "NB",
+ "traditionalReferences": [
+  "ADART 4 374–375",
+  "ADART 4, 374–375",
+  "LBAT 870",
+  "LBAT No. 870",
+  "LBAT no. 870",
+  "LBAT, 870",
+  "LBAT, No. 870",
+  "LBAT, no. 870",
+  "Pinches, LBAT 870",
+  "Pinches, LBAT No. 870",
+  "Pinches, LBAT no. 870",
+  "Pinches, LBAT, 870",
+  "Pinches, LBAT, No. 870",
+  "Pinches, LBAT, no. 870"
+ ],
+ "museum": "THE_BRITISH_MUSEUM",
+ "width": {},
+ "length": {},
+ "thickness": {},
+ "joins": [],
+ "record": [
+  {
+   "user": "Hunger",
+   "type": "Transliteration",
+   "date": "2024-02-21T15:53:55.692846"
+  }
+ ],
+ "folios": [],
+ "signs": "X\nABZ427 ABZ411 ABZ411 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ592 ABZ115 ABZ579 ABZ570 ABZ74 ABZ318\nABZ427 23 ABZ545 ABZ13 ABZ411 ABZ536 23 ABZ1 ABZ367 ABZ483 ABZ112 ABZ579 ABZ13 ABZ586 ABZ13 ABZ172\nABZ1 ABZ449 ABZ393 ABZ597 ABZ49 ABZ480 ABZ318 26 18 U&U U&U ABZ411 ABZ366 ABZ411 ABZ411 ABZ1 ABZ353\nABZ52 ABZ214 ABZ461 ABZ435 ABZ367 ABZ399 ABZ1 ABZ12 ABZ1 ABZ296 ABZ74 ABZ597 ABZ151 ABZ480 ABZ339 ABZ411 ABZ1 ABZ69 ABZ52 ABZ480 ABZ339 U&U X\nABZ468 ABZ381 ABZ207 ABZ545 ABZ142 ABZ75 ABZ545 ABZ376 ABZ381 ABZ1 ABZ74 ABZ74 ABZ1 ABZ69 ABZ1 ABZ461 ABZ1 ABZ1 ABZ297 ABZ381 ABZ1 ABZ115 ABZ52 ABZ1 ABZ393\nABZ481 33 ABZ70 ABZ470 16 ABZ579 ABZ322 ABZ598 ABZ112 ABZ206 31 ABZ70 ABZ1 ABZ69 ABZ52 ABZ579 ABZ322\n\nABZ427 ABZ480 ABZ545 ABZ545 ABZ399 ABZ396 ABZ480 ABZ112 ABZ579 ABZ13 ABZ537 ABZ1 ABZ538 ABZ592 ABZ13 ABZ411 ABZ319 ABZ142 ABZ427 ABZ570 ABZ545 ABZ1 ABZ393 X\nX ABZ371 ABZ574 ABZ367 NUN&NUN ABZ13 ABZ1 ABZ366 ABZ80 ABZ449 ABZ427 ABZ598a ABZ112 ABZ579 ABZ13 X\nABZ112 ABZ579 ABZ13 ABZ586 ABZ427 ABZ411 ABZ115 ABZ427 ABZ411 ABZ411 ABZ411 ABZ1 ABZ449 ABZ376 ABZ366 ABZ597 ABZ108 ABZ75 ABZ75\nX ABZ480 ABZ318 ABZ1 ABZ393 ABZ112 ABZ579 ABZ13 ABZ586 ABZ427 12 ABZ112 ABZ579 ABZ13 ABZ586 ABZ112 ABZ206\nABZ112 ABZ579 ABZ13 ABZ586 ABZ427 14 ABZ1 ABZ393 ABZ545 ABZ10 ABZ15 ABZ411 ABZ13\nABZ427 16 ABZ411 ABZ427 ABZ112 ABZ579 ABZ13 ABZ586 ABZ411 ABZ411 ABZ411 ABZ87 ABZ458 ABZ483 ABZ483\nABZ367 NUN&NUN ABZ13 ABZ1 ABZ307 ABZ80 ABZ449 ABZ427 18 ABZ115 ABZ427\nABZ74 ABZ86 ABZ427 19 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ306 ABZ151 ABZ411 ABZ411 ABZ112\nABZ367 NUN&NUN ABZ13 ABZ1 ABZ307 ABZ80 ABZ545 ABZ13 ABZ308 ABZ537 ABZ427\nABZ371 ABZ574 ABZ367 NUN&NUN ABZ13 ABZ1 ABZ112 ABZ366 ABZ67 ABZ427 23 ABZ337\nX ABZ545 ABZ10 ABZ10 ABZ10 ABZ13 X X\nX X",
+ "notes": {
+  "text": "",
+  "parts": []
+ },
+ "references": [
+  {
+   "id": "RN808a",
+   "type": "COPY",
+   "pages": "no. 870",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "RN808a",
+    "type": "book",
+    "title": "Late Babylonian Astronomical and Related Texts",
+    "title-short": "LBAT",
+    "author": [
+     {
+      "family": "Pinches",
+      "given": "Theophilus G."
+     },
+     {
+      "family": "Strassmaier",
+      "given": "Johann"
+     }
+    ],
+    "editor": [
+     {
+      "family": "Sachs",
+      "given": "Abraham"
+     },
+     {
+      "family": "Schaumberger",
+      "given": "Johann"
+     }
+    ],
+    "collection-title": "Brown University Studies",
+    "container-title-short": "LBAT",
+    "publisher": "Brown University Press",
+    "publisher-place": "Providence, RI",
+    "issued": {
+     "date-parts": [
+      [
+       1955
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "RN3551",
+   "type": "DISCUSSION",
+   "pages": "482",
+   "notes": "Astronomical Diary. LBAT 870.",
+   "linesCited": [],
+   "document": {
+    "id": "RN3551",
+    "author": [
+     {
+      "family": "Leichty",
+      "given": "Erle"
+     },
+     {
+      "family": "Finkel",
+      "given": "Irving L."
+     },
+     {
+      "family": "Walker",
+      "given": "Christopher B.F."
+     }
+    ],
+    "title": "Catalogue of the Babylonian Tablets in the British Museum. Volumes IV-V",
+    "publisher": "Zaphon",
+    "publisher-place": "Münster",
+    "collection-title": "Dubsar",
+    "container-title-short": "Dubsar",
+    "collection-number": "10",
+    "title-short": "Catalogue of the Babylonian Tablets in the British Museum",
+    "volume": "4-5",
+    "type": "book",
+    "issued": {
+     "date-parts": [
+      [
+       2019
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "hunger2022astronomical",
+   "type": "EDITION",
+   "pages": "374–375",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "hunger2022astronomical",
+    "author": [
+     {
+      "family": "Hunger",
+      "given": "Hermann"
+     }
+    ],
+    "title": "Astronomical Diaries and Related Texts from Babylonia: Volume IV. Undated Diaries and Addenda",
+    "publisher": "Verlag der Österreichischen Akademie der Wissenschaften",
+    "publisher-place": "Wien",
+    "collection-title": "Astronomical Diaries and Related Text from Babylonia",
+    "container-title-short": "ADART",
+    "type": "book",
+    "citation-label": "hunger2022astronomical",
+    "issued": {
+     "date-parts": [
+      [
+       2022
+      ]
+     ]
+    },
+    "collection-number": "4",
+    "DOI": "10.1553/978OEAW90325"
+   }
+  },
+  {
+   "id": "RN698",
+   "type": "DISCUSSION",
+   "pages": "203, 217",
+   "notes": "Astronomical Diary. Hunger, ADART IV, Undated Diaries: p. 374–375.",
+   "linesCited": [],
+   "document": {
+    "id": "RN698",
+    "author": [
+     {
+      "given": "Joachim",
+      "family": "Oelsner"
+     }
+    ],
+    "title": "Materialien zur babylonischen Gesellschaft und Kultur in hellenistischer Zeit",
+    "publisher": "Eötvös Loránd Tudományegyetem",
+    "publisher-place": "Budapest",
+    "URL": "http://books.google.com/books/about/Materialien_zur_babylonischen_Gesellscha.html?id=Mb1tAAAAMAAJ",
+    "type": "book",
+    "citation-label": "RN698",
+    "issued": {
+     "date-parts": [
+      [
+       1986
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "uncuratedReferences": [],
+ "genres": [
+  {
+   "category": [
+    "CANONICAL",
+    "Technical",
+    "Astronomy",
+    "Astronomical Diaries"
+   ],
+   "uncertain": false
+  }
+ ],
+ "introduction": {
+  "text": "",
+  "parts": []
+ },
+ "script": {
+  "period": "Late Babylonian",
+  "periodModifier": "None",
+  "uncertain": false,
+  "sortKey": 16
+ },
+ "externalNumbers": {
+  "cdliNumber": "P364980",
+  "bmIdNumber": "W_1881-0625-110"
+ },
+ "projects": [],
+ "datesInText": [],
+ "archaeology": {
+  "excavationNumber": null,
+  "site": null,
+  "isRegularExcavation": false,
+  "date": null,
+  "findspotId": null,
+  "findspot": null,
+  "isFindspotUncertain": null,
+  "siteId": null
+ },
+ "dossiers": [],
+ "namedEntities": [],
+ "realia": [],
+ "atf": "@fragment  \n1'. [...] x# [...]\n#tr.en: […] … […]\n2'. [...] GE₆ 20 ina ZALAG₂ sin# SIG# SAG# A# 2# ½ KUŠ₃ [...]\n#tr.en: […] Night of the 20th, last part of the night, the moon was 2 ½ cubits below ε Leonis […]\n3'. [... GE₆] 23 ŠU₂ AN DUL 23 ina še-ri₃ DIR AN ZA AN?#-[BAR₇? ...]\n#tr.en: [… Night] of the 23rd, overcast, rain DUL. The 23rd, in the morning, clouds were in the sky; at n[oon? …]\n4'. [...] ina IGI# RIN₂ ša₂ ULU₃ 1 KUŠ₃ 26 18.50 KUR šamaš₂ ina NA₅# [...]\n#tr.en: […] 1 cubit in front of α Librae. The 26th, moonrise to sunrise: 18° 50.'; the sun [rose] in a “box” […]\n5'. [... I]TU BI KI.LAM še-im ina SILA ina {giš}BAN₂ ša₂ LUGAL NIGIDA BANLIMMU ina TIL ITU NIGIDA BANIA x# [...]\n#tr.en: […] That month, the equivalent was: barley, in the street (measured) by the royal sūtu-measure, 1 pān 4 sūt, at the end of the month, 1 pān 5 sūt … […]\n6'. [... KU₃]-BABBAR ep₂-šu₂ i-nu-šu₂ MUL₂.BABBAR ina MAŠ.MAŠ dele-bat ina ABSIN GU₄.UD ina SAG ITU# ina# RIN₂?# [...]\n#tr.en: […] of wrought silver. At that time, Jupiter was in Gemini, Venus in Virgo, Mercury, in the beginning of the month, in Libra? […]\n7'. [...] LAL 33 na 15 16 ILLU 8 SI GIN 31 na ina TIL ITU ILL[U ...]\n#tr.en: […] receded […,] 33 was the na (gauge); the 15th (and) 16th, the river level rose 8 fingers, 31 was the na (gauge); at the end of the month, the river [level …]\n8'. [...]\n#tr.en: […] \n$ blank\n$ single ruling\n9'. [... GE₆] 1 ŠU₂?#-ŠU₂# IM ŠAR₂ 1 DIR AN DIB ina KIN.SIG AN UTAH i GE₆ 2 ŠU₂ ina ZALAG₂ x# [...]\n#tr.en: [… Night] of the 1st, very overcast, gusty wind. The 1st, clouds crossed the sky; in the afternoon, a little rain shower. Night of the 2nd, overcast; last part of the night, … […]\n10'. [...] x# bu-tuq TIR-AN ina KUR GAL₂-ši GE₆ 5 DIR# AN# x# [...]\n#tr.en: […] …, there was a section of a rainbow in the east. Night of the 5th, clouds … the sky […]\n11'. [... DI]R AN ZA GE₆ 10 SAG GE₆ sin ina IGI MUL₂ KUR ša₂ [DUR nu-nu ...]\n#tr.en: [... clou]ds were in the sky. Night of the 10th, beginning of the night, the moon was […] in front of η Pis[cium …]\n12'. [... x]+1 KUŠ₃ ina ZALAG₂ DIR AN ZA GE₆ 12 DIR AN ZA SI?# GIN?# [...]\n#tr.en: [… x]+1 cubit […;] last part of the night, clouds were in the sky. Night of the 12th, clouds were in the sky, the north? wind blew? […]\n13'. [... DI]R AN ZA GE₆ 14 ina ZALAG₂ ŠU₂ GIR₂ GU₃ U AN [...]\n#tr.en: [… clou]ds were in the sky. Night of the 14th, last part of the night, overcast, lightning, thunder, rain […]\n14'. [...] GE₆ 16 10 GE₆ DIR AN ZA sin TUR₃ NIGIN# [...]\n#tr.en: […] Night of the 16th, sunset to moonrise: 10°; clouds were in the sky, the moon was surrounded by a halo […]\n15'. [...] TIR-AN ina MAR GAL₂-ši GE₆ 18 SAG G[E₆ ...]\n#tr.en: […] there was a rainbow in the west. Night of the 18th, beginning of the ni[ght, …]\n16'. [...] BAR? ri GE₆ 19 ina ZALAG₂ sin ar₂ LUGAL 20 SI [...]\n#tr.en: […] … Night of the 19th, last part of the night, the moon was 20 fingers behind α Leonis […]\n17'. [... T]IR-AN ina MAR GAL₂-šu₂ AN-e DIB GE₆# [...]\n#tr.en: […] there was a rainbow in the west; the sky … Night […]\n18'. [... bu]-tuq TIR-AN ina SI? KUR GIB? GE₆ 23 MURUB₄# [...]\n#tr.en: [… a sec]tion of a rainbow stretched? in the … east. Night of the 23rd, middle watch […]\n19'. [...] x# ŠU₂ GIR₂ GIR₂-GIR₂ AN x# x# [...]\n#tr.en: […] …, overcast, lightning flashed continuously, rain … […]\n20'. [...] x# x# [...]\n#tr.en: […] … […]",
+ "hasPhoto": true
+}

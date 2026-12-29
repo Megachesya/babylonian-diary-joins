@@ -1,0 +1,1227 @@
+######## PAIR 1-01
+1. [...] ... clouds were in the sky. The 19th, clouds were in the sky. Night of the 20th, clouds were in […]  ‖  […] The 20th, Mercury’s last appearance in the west in Capricorn; I did not watch. [...]
+     ⟦..] x# DIR AN ZA 19 DIR AN ZA GE₆ 20 DIR [...] ‖ [...] 20 GU₄.UD ina ŠU₂ ina MAŠ₂ ŠU₂ NU# PAP# ⟧
+2. [... in the mor]ning, a little rain shower. Night of the 22nd (and) the 22nd, clouds were in the sky. […]  ‖  […] 23rd, last part of the night, the moon was 1 cubit in front of θ Ophiuchi [...]
+     ⟦[... ina še-r]i₃ UTAH i GE₆ 22 22 DIR AN [...] ‖ [...] ina ZALAG₂ sin ina IGI MUL₂-KUR-ša₂-šil-⟧
+3. [...] first part of the night, Mars was 2 cubits 20 fingers below […]  ‖  […] Around the 26th, Saturn’s acronychal rising. The 26th?, [...]
+     ⟦IG MUL₂-IGI-ša₂-SAG-HUN.GA₂ 2 KUŠ₃ 20 SI [...] ‖ [...] GENNA ana ME E-a 26? [...]⟧
+4. [...] The 27th, moonrise to sunrise: 12° 40'; the sun rose in a “box”. From the 21st to the 27th, the […]  ‖  […] rose 1 cubit. Night of the 28th (and) the 28th, clouds [...]
+     ⟦0 KUR šamaš₂ ina pit₂-nu KUR TA 21 EN 27 [...] ‖ [...] KUŠ₃ GIN GE₆ 28 28 DIR [...]⟧
+5. [...] The 29th, clouds were in the sky, gusty north wind, cold. Night of the 30th (and) the 30th, cold. That month, the equivalent […]  ‖  […] of silver was): barley, 2 pānu 4 sūtu, at the end [of the month ...]
+     ⟦29 DIR AN ZA SI ŠAR₂ ŠED₇ GE₆ 30 30 ŠED₇ [...] ‖ [...] še-im 2(BARIG) 4(BAN₂) ina TIL [ITU ...]⟧
+6. [... wool], 2 minas. At that time, Jupiter was in Virgo; Venus was in Scorpius, at the end of […]  ‖  […] in Sagittarius; Saturn was in Leo; Mars was in Pisces [...]
+     ⟦ ina ABSIN dele-bat ina GIR₂.TAB ina TIL [...] ‖ [...] PA GENNA ina UR.A AN ina KUN{me} [...]⟧  ===ruling on the left  ===ruling on the right
+7. [Month XI ... pa]ssed. Night of the 3rd, rain PISAN DIB, gusty wind. The 3rd, clouds were in the sky. Night of […]  ‖  […] of the night, the moon was [...] in front of η Piscium [...]
+     ⟦D]IB GE₆ 3 AN PISAN DIB IM ŠAR₂ 3 DIR AN [...] ‖ [...] SAG GE₆ sin ina IGI MUL₂-KUR-š[a₂-DUR-SI⟧
+8. [...] ... The 5th, in the morning, rain but the sandal was not removed. Night of the 6th […]  ‖  […] 6th, clouds were in the sky. Night of the 7th, [...]
+     ⟦[...] x# 5# ina# še#-ri₃ AN še-ni NU TUH [...] ‖ [...] 6 DIR AN# ZA# GE₆# 7# [...]⟧
+[SKY of the assumed month] days: 30; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: γCap-3.0/-0.8 | γCap+0.2/-0.9  2: δCap+1.6/-1.2 | δCap+4.7/-1.2  3: βPsc-4.5/-6.5 | βPsc-1.4/-6.6
+4: βPsc+0.9/-6.7 | βPsc+4.0/-6.7  5: βPsc+6.4/-6.8 | ηPsc-8.0/-4.9  6: ηPsc-5.4/-4.9 | ηPsc-2.6/-4.8
+7: ηPsc+0.2/-4.8 | βAri-0.3/-6.0  8: αAri+1.1/-6.6 | αAri+3.8/-6.4  9: ηTau-3.2/-3.5 | ηTau-0.5/-3.3
+10: αTau-1.5/+1.3 | αTau+1.1/+1.5  11: βTau-1.0/-3.1 | ζTau+0.6/+0.6  12: μGem-0.2/+0.3 | γGem+0.6/+3.3
+13: αGem-0.3/-4.1 | βGem+0.8/-2.3  14: ηCnc-0.3/+0.4 | δCnc+0.8/+1.2  15: εLeo-0.3/-2.8 | αLeo-1.9/+1.5
+16: ρLeo-0.5/+1.9 | θLeo-1.0/-2.4  17: βVir-2.9/+1.8 | βVir-0.2/+1.8  18: γVir-2.5/+0.8 | γVir+0.3/+0.8
+19: αVir-2.1/+2.9 | αVir+0.7/+2.8  20: αVir+4.2/+2.7 | αLib-2.6/+1.4  21: αLib+0.6/+1.2 | βLib+1.6/-2.7
+22: βSco-1.8/+0.5 | βSco+1.2/+0.3  23: αSco+1.0/+2.6 | θOph-1.2/+1.1  24: θOph+1.3/+0.9 | θOph+4.4/+0.6
+25: θOph+6.8/+0.4 | θOph+10.0/+0.1  26: βCap-7.1/-3.0 | βCap-3.9/-3.3  27: βCap-1.7/-3.4 | βCap+1.5/-3.7
+28: γCap-4.4/-0.6 | γCap-1.1/-0.9  29: δCap+0.2/-1.0 | δCap+3.4/-1.2  30: δCap+5.6/-1.2 | βPsc-2.7/-6.5
+Merc 1:Cap14° βCap+2.3/-3.0 elong+14; 8:Cap25° γCap-0.8/+0.6 elong+18; 15:Aqr2° δCap+1.7/+1.3 elong+18; 22:Aqr2° δCap+1.6/+2.2 elong+11; 30:Cap24° γCap-1.5/+2.8 elong-6
+Ven 1:Sco14° αSco-0.4/+3.4 elong-47; 8:Sco21° θOph-2.2/+2.1 elong-46; 15:Sco29° θOph+1.3/+2.0 elong-46; 22:Sgr7° θOph+4.9/+1.9 elong-45; 30:Sgr16° θOph+9.0/+1.7 elong-44
+Mars 1:Psc23° ηPsc-4.2/-2.5 elong+83; 8:Psc27° ηPsc-2.2/-2.4 elong+80; 15:Ari1° ηPsc-0.3/-2.4 elong+77; 22:Ari6° ηPsc+1.7/-2.3 elong+74; 30:Ari11° βAri+0.7/-3.7 elong+71
+Jup 1:Vir29° αVir-0.1/+1.5 elong-91; 8:Vir29° αVir+0.1/+1.5 elong-98; 15:Vir30° αVir+0.3/+1.6 elong-105; 22:Vir30° αVir+0.3/+1.6 elong-112; 30:Vir30° αVir+0.3/+1.6 elong-120
+Sat 1:Leo1° αLeo-1.8/+0.2 elong-149; 8:Leo1° αLeo-2.0/+0.2 elong-157; 15:Leo0° αLeo-2.2/+0.2 elong-164; 22:Cnc30° αLeo-2.5/+0.2 elong-172; 30:Cnc29° αLeo-2.7/+0.2 elong+179
+-- following month:
+days: 29; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: βPsc-0.5/-6.5 | βPsc+2.7/-6.7  2: βPsc+4.9/-6.6 | βPsc+8.0/-6.7  3: ηPsc-7.0/-4.8 | ηPsc-3.9/-4.8
+4: ηPsc-1.4/-4.7 | ηPsc+1.6/-4.7  5: βAri+0.9/-5.9 | αAri+2.2/-6.5  6: ηTau-5.1/-3.4 | ηTau-2.3/-3.4
+7: ηTau+0.7/-3.0 | αTau-0.9/+1.4  8: αTau+2.4/+1.8 | βTau-0.7/-3.0  9: ζTau+1.8/+0.9 | μGem-0.3/+0.3
+10: γGem+1.8/+3.5 | αGem-0.7/-4.1  11: βGem+1.9/-2.1 | ηCnc-0.9/+0.3  12: δCnc+1.9/+1.4 | εLeo-1.0/-2.9
+13: αLeo-0.8/+1.6 | ρLeo-1.2/+1.7  14: θLeo+0.1/-2.3 | θLeo+2.6/-2.4  15: βVir+1.1/+1.9 | γVir-2.7/+0.6
+16: γVir+1.6/+0.8 | αVir-2.0/+2.7  17: αVir+2.1/+2.8 | αLib-5.0/+1.3  18: αLib-1.2/+1.3 | βLib-0.5/-2.7
+19: βSco-3.2/+0.6 | βSco-0.6/+0.2  20: αSco-0.3/+2.7 | αSco+2.3/+2.3  21: θOph+0.1/+1.0 | θOph+2.8/+0.5
+22: θOph+5.7/+0.5 | θOph+8.5/+0.0  23: βCap-8.2/-2.9 | βCap-5.4/-3.3  24: βCap-2.8/-3.3 | βCap+0.0/-3.8
+25: βCap+2.5/-3.7 | γCap-2.6/-0.9  26: γCap-0.2/-0.8 | δCap+2.0/-1.2  27: δCap+4.3/-1.1 | βPsc-4.1/-6.6
+28: βPsc-1.8/-6.4 | βPsc+1.3/-6.7  29: βPsc+3.6/-6.5 | βPsc+6.7/-6.7
+Merc 1:Cap23° γCap-2.0/+2.8 elong-8; 8:Cap18° βCap+4.1/-1.0 elong-19; 15:Cap19° γCap-3.3/+1.6 elong-25; 22:Cap24° γCap-0.9/+1.0 elong-27; 29:Aqr2° δCap+1.7/+0.5 elong-27
+Ven 1:Sgr17° θOph+9.6/+1.7 elong-44; 8:Sgr25° βCap-6.1/-1.4 elong-43; 15:Cap3° βCap-2.4/-1.6 elong-41; 22:Cap12° βCap+1.3/-1.8 elong-40; 29:Cap20° γCap-2.9/+1.3 elong-39
+Mars 1:Ari11° αAri-0.6/-4.4 elong+71; 8:Ari16° αAri+1.4/-4.3 elong+68; 15:Ari20° αAri+3.4/-4.3 elong+65; 22:Ari25° ηTau-4.8/-1.5 elong+63; 29:Ari29° ηTau-2.8/-1.4 elong+60
+Jup 1:Vir30° αVir+0.3/+1.6 elong-121; 8:Vir30° αVir+0.2/+1.6 elong-128; 15:Vir29° αVir+0.0/+1.6 elong-136; 22:Vir29° αVir-0.2/+1.6 elong-143; 29:Vir28° αVir-0.5/+1.6 elong-151
+Sat 1:Cnc29° εLeo+1.5/-3.9 elong+178; 8:Cnc29° εLeo+1.2/-3.9 elong+171; 15:Cnc28° εLeo+0.9/-3.9 elong+163; 22:Cnc28° εLeo+0.7/-3.9 elong+156; 29:Cnc27° εLeo+0.5/-3.9 elong+148
+
+######## PAIR 1-02
+1. […] sunset to moonset: […,] it was bright, measured; the north wind blew. The 1st, the north wind […]  ‖  [... Night] of the 6th, beginning of the night, the moon was [...] in front of [...]
+     ⟦[... n]a-su KUR₄ muš SI GIN 1 SI [...] ‖ [... GE₆] 6 SAG GE₆ sin ina IGI [...]⟧
+2. […] low [to the sou]th; the north wind blew; last part of the night, <clouds> were in the sky. The 5th?, […]  ‖  [...] rain? ... Night of the 7th, beginning of the night, the moon was [...] in front of [α] Geminorum [...]
+     ⟦U₃ SIG SI GIN ina ZALAG₂ <DIR> AN ZA 5?# [...] ‖ [...] AN# x# x# GE₆ 7 SAG GE₆ sin ina IGI MAŠ.⟧
+3. [… Night] of the 7th, beginning of the night, clouds were in the sky, light[ning …]  ‖  [... Night of the 8th,] beginning of the night, the moon was 1 cubit behind β Geminorum, the moon being 5 cubits low to the south [...]
+     ⟦[... GE₆] 7 SAG GE₆ DIR AN ZA GI[R₂ ...] ‖ [... GE₆ 8] SAG# GE₆# sin ar₂ MAŠ.MAŠ-ar₂ 1 KU⟧
+4. [… the s]outh wind blew. Night of the 9th, all night, […]  ‖  [...] beginning of the night, very overcast; the moon was surrounded by a halo; all night clouds were in the sky [...]
+     ⟦[... U]LU₃ GIN GE₆ 9 kal GE₆ [...] ‖ [...] SAG GE₆ ŠU₂.ŠU₂ sin TUR₃ NIGIN kal GE₆ D⟧
+5. […] Night of the 10th, beginning of the night, very overcast, … […]  ‖  [... Night of the 10th, beginning of the night, the moon was x]+1/2 cubits [behind ε Leonis], the moon being 6 1/2 cubits low to the south. The 10th, clouds were in the sky, the north wind bl[ew ...]
+     ⟦[... m]eš GE₆ 10 SAG GE₆ ŠU₂.ŠU₂ x# [...] ‖ [... GE₆ 10 SAG GE₆ sin ar₂ SAG-A x]+½# KUŠ₃# ⟧
+6. […] back [to the w]est; thin clouds were in the sky, the moon … […]  ‖  [...] The 11th, clouds were in the sky, the north wind blew. Night of the 12th, beginning of the night, the moon was [...] be[highnd θ Leonis ...]
+     ⟦[... ana Š]U₂ LAL DIR SAL AN ZA sin x# [...] ‖ [...] 11 DIR AN ZA SI GIN GE₆ 12 SAG GE₆ sin a⟧
+7. […] a little […,] the south wind blew. The 12th, in the morn[ing, …]  ‖  [... clou]ds were in the sky. Night of the 13th, beginning of the night, the moon was 3 [cubits] behind β Virginis [...]
+     ⟦[...] i-ṣa ULU₃ GIN 12 ina še-r[i₃ ...] ‖ [... DI]R AN# ZA# GE₆# 13 SAG GE₆ sin ar₂ GIR₃⟧
+8. […,] moonset to sunrise: [x]+1° 30.'; measured (despite) clouds. The 13th, Saturn’s […]  ‖  [...] clouds were in the sky. Night of the 14th, moonrise to sunset: 5° 30'; clouds, I did not watch; beginning of the night, [...]
+     ⟦[... x]+1.30 ŠU₂ DIR muš 13 GENNA# [...] ‖ [...] DIR AN ZA GE₆ 14 5.30 ME DIR NU PAP SAG ⟧
+9. a little [ra]in shower, the south wind blew […]  ‖  [...] measured (despite) mist; lunar eclipse (after) 5 months, ... omitted; at 28°of day [...]
+     ⟦[A]N UTAH i-ṣa ULU₃ GI[N ...] ‖ [...] a#-kam₂# muš# AN#.KU₁₀# sin# 5# AB₂# BAR⟧
+10. The 15th, in the morning, […]  ‖  [...] ... the sun was surrounded by a halo. Night of the 16th, all night very overcast, the sou[th wind blew ...]
+     ⟦15 ina še-ri₃ [...] ‖ [...] x# šamaš₂ TUR₃ NIGIN GE₆ 16 kal GE₆ ŠU₂.⟧
+11. […] … […]  ‖  [...] ... the sun was surrounded by a halo. Night of the 17th, first part of the night, Mars was [...] below [β Tauri ...]
+     ⟦[x] x# [...] ‖ [...] x# šamaš₂ TUR₃ NIGIN GE₆ 17 USAN AN SIG ⟧
+[SKY of the assumed month] days: 30; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: ηPsc-3.8/-2.0 | ηPsc-0.3/-2.5  2: βAri-0.3/-4.0 | αAri+1.5/-5.3  3: ηTau-5.4/-2.6 | ηTau-2.1/-3.1
+4: ηTau+1.3/-3.1 | αTau+0.0/+0.7  5: ζTau-3.4/-0.7 | ζTau-0.4/-1.1  6: ηGem-0.8/-1.7 | γGem-0.6/+0.7
+7: γGem+3.0/+0.8 | αGem+0.5/-7.2  8: θCnc-2.8/-2.1 | θCnc-0.5/-2.3  9: δCnc+1.9/-2.4 | εLeo-1.4/-6.9
+10: αLeo-1.7/-2.4 | αLeo+0.3/-2.6  11: ρLeo+1.2/-2.0 | θLeo-0.1/-6.5  12: βVir-2.3/-1.9 | βVir-0.5/-2.0
+13: γVir-2.8/-2.5 | γVir-1.2/-2.6  14: γVir+2.7/-2.0 | αVir-1.7/+0.1  15: αVir+2.1/+0.7 | αVir+3.7/+0.6
+16: αLib-2.2/+0.0 | αLib-0.5/-0.0  17: βLib+1.3/-3.2 | βSco-3.3/+0.1  18: βSco+0.3/+0.6 | αSco-0.9/+3.1
+19: θOph-2.6/+2.3 | θOph-0.8/+2.2  20: θOph+2.8/+2.6 | θOph+4.7/+2.5  21: θOph+8.2/+2.8 | βCap-9.1/-0.2
+22: βCap-5.7/+0.1 | βCap-3.4/-0.1  23: βCap-0.0/+0.1 | βCap+2.4/-0.1  24: γCap-2.2/+3.3 | δCap-0.4/+2.9
+25: δCap+3.0/+3.0 | βPsc-5.7/-2.5  26: βPsc-2.3/-2.5 | βPsc+0.7/-2.9  27: βPsc+4.1/-2.9 | βPsc+7.3/-3.4
+28: ηPsc-6.7/-1.7 | ηPsc-3.4/-2.3  29: ηPsc+0.1/-2.4 | βAri+0.2/-4.3  30: αAri+2.0/-5.1 | ηTau-4.8/-2.9
+Merc 1:Psc9° βPsc+6.5/-2.6 elong-1; 8:Psc3° βPsc+4.2/-3.3 elong-13; 15:Psc2° βPsc+3.6/-4.1 elong-22; 22:Psc4° βPsc+4.8/-4.8 elong-26; 30:Psc11° βPsc+7.9/-5.2 elong-27
+Ven 1:Cap23° γCap-1.5/+2.0 elong-46; 8:Aqr1° δCap+1.0/+1.6 elong-46; 15:Aqr8° δCap+4.4/+1.3 elong-45; 22:Aqr16° βPsc-3.6/-4.1 elong-45; 30:Aqr24° βPsc+0.5/-4.4 elong-44
+Mars 1:Tau18° αTau+1.3/+3.1 elong+68; 8:Tau22° βTau-2.7/-1.8 elong+65; 15:Tau26° βTau-0.8/-1.8 elong+63; 22:Gem0° ζTau+0.1/+1.7 elong+60; 30:Gem5° ηGem-1.7/+1.1 elong+57
+Jup 1:Aqr25° βPsc+0.5/-4.6 elong-15; 8:Aqr26° βPsc+1.2/-4.6 elong-20; 15:Aqr28° βPsc+2.0/-4.6 elong-25; 22:Aqr30° βPsc+2.7/-4.6 elong-31; 30:Psc1° βPsc+3.5/-4.6 elong-37
+Sat 1:Psc1° βPsc+3.2/-5.0 elong-9; 8:Psc2° βPsc+3.6/-5.0 elong-15; 15:Psc3° βPsc+3.9/-5.0 elong-21; 22:Psc3° βPsc+4.3/-5.0 elong-27; 30:Psc4° βPsc+4.7/-5.0 elong-34
+
+######## PAIR 1-03
+1. Month X, the 1st (of which followed the 30th of the preceding month, sunset to moonset): 27° 30'; clouds, I did not watch. Night of the 1st, […]  ‖  […] part of the night, Saturn was 8 fingers above β Scorpii. Night of the 3rd, first part of the night, Mars was 1 5/6 cubits below η Piscium. Night of the 5th, beginning of the night, the moon
+     ⟦7.30 DIR NU PAP GE₆ 1 ina ZALAG₂ GENNA e [...] ‖ [...] 8 SI GE₆ 3 USAN AN SIG MUL₂-KUR-ša₂-DUR-⟧
+2. stood 1 cubit 8 fingers in front of Mars to the west, 1 cubit in front of η Piscium. Night of […]  ‖  […] of the night, the moon was 5 1/2 cubits below α Arietis, the moon having passed a littleto the east. Night of the 7th, clouds were in the sky;
+     ⟦ŠU₂ GUB ina IGI MUL₂-KUR-ša₂-DUR-nu-nu 1 [...] ‖ [...] SAG GE₆ sin SIG MUL₂-ar₂-ša₂-SAG-HUN 5 ½⟧
+3. beginning of the night, the moon stood 2 cubits in front of Jupiter to the west. The 7th, clouds crossed the sky, rain, PISAN […]  ‖  […] Night of the 8th, clouds crossed the sky, rain, PISAN DIB; beginning of the night, the moon was 1 cubit behind η Tauri. The 8th, clouds crossed the sky,
+     ⟦ABBAR 2 KUŠ₃ ana ŠU₂ GUB 7 DIR AN DIB AN [...] ‖ [...] DIB GE₆ 8 DIR AN DIB AN PISAN DIB SAG GE⟧
+4. rain, PISAN DIB. Night of the 10th, beginning of the night, the moon was 1 cubit below ζ Tauri. Night of the […]  ‖  […] 11th, beginning of the night, the moon was 5/6 cubit behind μ Geminorum. Night of the 12th, clouds crossed the sky, cloudburst, PISAN DIB;
+     ⟦sin SIG ŠUR-GIGIR-ša₂-ULU₃ 1 KUŠ₃ GE₆ 11 [...] ‖ [...] SAG GE₆ sin ar₂ MUL₂-ar₂-ša₂-še-pit₂-MAŠ⟧
+5. beginning of the night, the moon was 1 1/2 cubits in front of β Geminorum. Night of the 13th, clouds were in the sky. Night of the 14th, moonrise […]  ‖  […] 12°, measured; beginning of the night, the moon was 2 1/2 cubits in front of ε Leonis. The 14th, moonset to sunrise: 3° 40'. Night of the 15th, sunset to moonrise: 2° 20';
+     ⟦Š.MAŠ-ar₂ 1 ½ KUŠ₃ GE₆ 13# DIR AN ZA GE₆ [...] ‖ [...] ME muš SAG GE₆ sin ina IGI SAG-A 2 ½ KUŠ⟧
+6. beginning of the night, the moon was 1 cubit below α Leonis, the moon being 1/2 cubit back to the west; first part […]  ‖  […] night, Mars was 4 1/2 cubits below β Arietis. The 15th, sunrise to moonset: 8° 40', measured. Night of the 16th, the moon was surrounded by a halo;
+     ⟦ sin SIG LUGAL 1 KUŠ₃ sin ½ KUŠ₃ ana ŠU₂ [...] ‖ [...] AN SIG MUL₂-IGI-ša₂-SAG-HUN 4 ½ KUŠ₃ 15 ⟧
+7. last part of the night, the moon was 4 cubits below θ Leonis. Night of the 17th, clouds […]  ‖  […] the sky. The 17th, gusty south storm. Night of the 18th, very overcast. The 18th, strong gusty south storm, rain DUL,
+     ⟦₂ sin SIG GIŠ.KUN-A 4 KUŠ₃ GE₆ 17 DIR AN [...] ‖ [...] me-hu-u₂ ULU₃ ŠAR₂ GE₆ 18 ŠU₂.ŠU₂ 18 me-⟧
+8. it thundered once. The 18th, Venus’ last appearance in the west in Aquarius. Night of the 19th, clouds were in the sky; […]  ‖  […] the night, the moon was 2 5/6 cubits behind α Virginis. The 19th, Venus’ first appearance in the east in Aquarius; clouds, I did not watch.
+     ⟦dele-bat ina ŠU₂ [ina] GU ŠU₂ GE₆ 19 DIR [...] ‖ [...] ZALAG₂ sin ar₂ SA₄-ša₂-ABSIN 2 ⅚ KUŠ₃ 19⟧
+9. Night of the 20th, clouds were in the sky. Night of the 21st, clouds crossed the sky. Night of the 22nd, clouds were in the sky; […]  ‖  […] last part of the night, the moon was 3 1/2 cubits above α Scorpii, the moon having passed 1/2 cubit to the east; last part of the night, Mercury was [...] below β Capricorni.
+     ⟦A GE₆# 21# [DI]R AN DIB GE₆ 22 DIR AN ZA [...] ‖ [...] ina [ZAL]AG₂ sin e SI₄ 3 ½ KUŠ₃ sin ½ KU⟧
+10. [... Night] of the 23rd, clouds were in the sky, gusty wind; last part of the night, the moon […]  ‖  […] cubits behind θ Ophiuchi. Night of the 25th, clouds were in the sky. Night of the 26th, clouds crossed the sky.
+     ⟦... GE₆] 23 DIR AN ZA IM ŠAR₂ ina ZALAG₂ [...] ‖ [...] 1 ⅚ KUŠ₃ GE₆ 25 DIR AN ZA GE₆ 26 DIR AN ⟧
+[SKY of the assumed month] days: 29; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: δCap+4.3/+1.5 | βPsc-3.6/-3.9  2: βPsc-1.1/-4.2 | βPsc+2.3/-4.5  3: βPsc+4.7/-4.7 | βPsc+8.0/-5.0
+4: ηPsc-6.9/-3.4 | ηPsc-3.9/-3.7  5: ηPsc-1.3/-3.9 | ηPsc+1.6/-4.1  6: αAri-0.7/-6.4 | αAri+2.0/-6.6
+7: ηTau-5.4/-3.9 | ηTau-2.8/-4.1  8: ηTau+0.1/-4.1 | αTau-1.9/+0.1  9: αTau+1.2/+0.0 | αTau+3.5/-0.0
+10: ζTau-0.1/-1.4 | ηGem-1.8/-2.0  11: γGem-1.0/+0.7 | γGem+1.2/+0.7  12: αGem-0.4/-6.8 | βGem+0.3/-5.2
+13: θCnc-1.6/-1.5 | θCnc+0.6/-1.4  14: δCnc+3.1/-1.5 | εLeo-0.2/-5.8  15: αLeo-0.5/-1.2 | ρLeo-1.3/-1.0
+16: θLeo-0.5/-4.9 | θLeo+1.8/-4.8  17: βVir-0.3/-0.2 | βVir+2.1/-0.1  18: γVir-0.3/-0.7 | γVir+2.2/-0.6
+19: αVir-0.0/+2.0 | αVir+2.6/+2.1  20: αLib-3.3/+1.3 | αLib-0.6/+1.4  21: βLib+1.1/-2.0 | βSco-2.2/+1.4
+22: βSco+1.2/+1.6 | αSco+1.3/+4.0  23: θOph-0.8/+2.9 | θOph+2.5/+2.8  24: θOph+5.6/+2.9 | θOph+8.9/+2.7
+25: βCap-7.5/-0.2 | βCap-4.1/-0.5  26: βCap-1.3/-0.5 | βCap+2.2/-0.9  27: γCap-3.1/+2.3 | γCap+0.4/+1.9
+28: δCap+2.2/+1.8 | δCap+5.6/+1.3  29: βPsc-3.3/-3.9 | βPsc+0.1/-4.3
+Merc 1:Cap2° βCap-3.6/-0.6 elong-15; 8:Cap0° βCap-4.0/-1.1 elong-23; 15:Cap4° βCap-2.1/-1.7 elong-26; 22:Cap11° βCap+1.1/-2.2 elong-26; 29:Cap20° γCap-2.9/+0.6 elong-25
+Ven 1:Aqr12° βPsc-5.5/-2.3 elong+26; 8:Aqr10° δCap+5.1/+3.6 elong+16; 15:Aqr6° δCap+3.4/+4.3 elong+6; 22:Aqr2° δCap+1.3/+4.7 elong-6; 29:Cap28° δCap-0.3/+4.7 elong-16
+Mars 1:Ari0° ηPsc-0.9/-2.4 elong+74; 8:Ari5° ηPsc+1.1/-2.3 elong+71; 15:Ari9° βAri-0.1/-3.7 elong+69; 22:Ari13° αAri+0.3/-4.4 elong+66; 29:Ari18° αAri+2.3/-4.3 elong+63
+Jup 1:Ari28° ηTau-3.5/-2.2 elong+101; 8:Ari28° ηTau-3.3/-2.2 elong+95; 15:Ari29° ηTau-3.0/-2.2 elong+88; 22:Ari29° ηTau-2.7/-2.2 elong+82; 29:Tau0° ηTau-2.3/-2.2 elong+76
+Sat 1:Sco10° βSco+0.5/+0.4 elong-67; 8:Sco10° βSco+0.7/+0.5 elong-73; 15:Sco10° βSco+0.9/+0.5 elong-80; 22:Sco11° βSco+1.0/+0.5 elong-87; 29:Sco11° βSco+1.1/+0.5 elong-94
+
+######## PAIR 1-04
+1. […] … […]  ‖  [Month XII, (the 1st of which was identical with) the 30th (of the preceding month) ...] ... Night of the 3rd, the moon was in front of [...]
+     ⟦[...] x# x# [...] ‖ [ŠE 30 ...] ... GE₆# 3# sin# ina# IGI# [...]⟧
+2. […] 2 ½ cubits behind η Tauri. Ni[ght …]  ‖  [... cr]ossed?, gusty north and west winds blew; Mercury’s last appearance in the east in Pisces; I did not watch. Night of the 5th, [...]
+     ⟦[...] x# ar₂# MUL₂.MUL₂ 2 ½ KUŠ₃ G[E₆ ...] ‖ [... D]IB SI u MAR ŠAR₂{me} GIN{me} GU₄.UD ina⟧
+3. […] much thunder, cloudburst, PISAN DIB. Night of the 6th, […]  ‖  [... Ni]ght of the 7th, beginning of the night, the moon was 1 cubit 4 fingers below β Geminorum. Night of the 8th, beginning of the ni[ght, the moon was ... Cancri ...]
+     ⟦[... G]U₃ U MAH AN rad PISAN DIB GE₆ 6 [...] ‖ [... G]E₆ 7 SAG GE₆ sin SIG MAŠ.MAŠ-ar₂ 1 KUŠ₃⟧
+4. […] having passed 8 fingers to the east. Night of the 10th, beginning of the night, the moon was […]  ‖  [... Night of the 10th, beginning of the night, the moon was] 2 cubits [... ρ] Leonis. Night of the 11th, beginning of the night, the moon was [...] behind θ Leonis [...]
+     ⟦..] 8# SI ana NIM DIB GE₆ 10 SAG GE₆ sin [...] ‖ [... GE₆ 10 SAG GE₆ sin x MUL₂-TUR]-ša₂-4-KUŠ₃⟧
+5. [… r]ain DUL. Night of the 13th, very overcast. The 13th, […]  ‖  [...] a strong south wind blew. Night of the 14th, moonrise to sunset: 4°; I did not watch; very overcast, strong gusty south wind. The 14th, [...]
+     ⟦[... A]N DUL GE₆ 13 ŠU₂.ŠU₂ 13 [...] ‖ [... UL]U₃ KALAG GIN GE₆ 14 4 ME NU PAP ŠU₂.ŠU⟧
+6. […] 1 cubit […] Night of the 16th, […]  ‖  [... Ni]ght of the 17th, last part of the night, the moon was 2 above α Scorpii. Night of the 18th, last part of the night, the moon was [...] behind θ O[phiuchi ...]
+     ⟦[...] 1 KUŠ₃ GE₆ 16 [...] ‖ [... G]E₆ 17 ina ZALAG₂ sin e SI₄ 2 KUŠ₃ GE₆ 1⟧
+[SKY of the assumed month] days: 29; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: βPsc+7.0/-6.4 | ηPsc-6.9/-4.7  2: ηPsc-4.1/-4.4 | ηPsc-0.7/-4.4  3: βAri-1.1/-5.4 | αAri+0.6/-6.1
+4: αAri+3.7/-5.6 | ηTau-3.3/-2.8  5: ηTau-0.1/-2.3 | αTau-1.4/+2.0  6: αTau+2.0/+2.5 | βTau-0.9/-2.4
+7: ζTau+1.7/+1.7 | μGem-0.3/+1.0  8: γGem+1.7/+4.3 | αGem-0.8/-3.5  9: βGem+1.6/-1.4 | ηCnc-1.3/+0.8
+10: δCnc+1.3/+1.9 | εLeo-1.9/-2.6  11: αLeo-1.9/+2.0 | αLeo+0.3/+1.7  12: ρLeo+1.5/+2.2 | θLeo+0.4/-2.4
+13: βVir-1.4/+1.9 | βVir+0.6/+1.6  14: γVir-1.6/+0.7 | γVir+0.4/+0.3  15: αVir-1.7/+2.6 | αVir+0.2/+2.2
+16: αVir+4.1/+2.3 | αLib-3.6/+0.7  17: αLib+0.1/+0.7 | βLib+0.1/-3.4  18: βSco-2.6/-0.1 | δSco-0.4/+0.9
+19: αSco-0.2/+2.0 | αSco+1.8/+1.5  20: θOph-0.2/+0.3 | θOph+2.0/-0.2  21: θOph+5.1/-0.2 | θOph+7.4/-0.6
+22: βCap-9.0/-3.5 | βCap-6.5/-3.9  23: βCap-3.6/-3.9 | βCap-1.0/-4.3  24: βCap+1.9/-4.2 | γCap-3.4/-1.3
+25: γCap-0.6/-1.1 | δCap+1.5/-1.6  26: δCap+4.4/-1.3 | βPsc-4.0/-6.8  27: βPsc-1.2/-6.5 | βPsc+2.0/-6.7
+28: βPsc+4.9/-6.4 | βPsc+8.2/-6.6  29: ηPsc-6.2/-4.4 | ηPsc-2.9/-4.5
+Merc 1:Cap27° γCap+0.2/+1.7 elong-24; 8:Aqr1° δCap+1.2/+1.0 elong-27; 15:Aqr8° δCap+4.3/+0.5 elong-28; 22:Aqr16° βPsc-3.2/-5.0 elong-26; 29:Aqr26° βPsc+1.5/-5.2 elong-23
+Ven 1:Cap6° βCap-1.3/-1.3 elong-45; 8:Cap14° βCap+2.3/-1.5 elong-44; 15:Cap22° γCap-2.1/+1.5 elong-43; 22:Cap30° δCap+0.7/+1.2 elong-42; 29:Aqr8° δCap+4.4/+1.0 elong-41
+Mars 1:Cap27° γCap+0.1/+0.6 elong-25; 8:Aqr2° δCap+1.7/+0.5 elong-26; 15:Aqr8° δCap+4.2/+0.5 elong-28; 22:Aqr13° βPsc-4.7/-4.7 elong-29; 29:Aqr19° βPsc-2.3/-4.7 elong-30
+Jup 1:Lib16° αLib-2.1/+0.4 elong-126; 8:Lib15° αLib-2.2/+0.5 elong-133; 15:Lib15° αLib-2.4/+0.5 elong-140; 22:Lib14° αLib-2.7/+0.5 elong-148; 29:Lib14° αLib-3.0/+0.5 elong-155
+Sat 1:Cap4° βCap-2.5/-2.0 elong-48; 8:Cap4° βCap-2.2/-2.0 elong-54; 15:Cap5° βCap-2.0/-2.0 elong-60; 22:Cap5° βCap-1.7/-2.0 elong-67; 29:Cap6° βCap-1.5/-2.0 elong-73
+
+######## PAIR 1-05
+1. ... [...]  ‖  […] cubits high to the north. Night of the 13th, beginning of the ni[ght, the moon was …] in front of [α/β] Librae […]
+     ⟦x# [...] ‖ [...] KUŠ₃# ana# SI# NIM# GE₆ 13 SAG G[E₆ sin]⟧
+2. in the afternoon, very overcast [...]  ‖  [… clou]ds, I did not watch; clouds were in the sky, the north wind blew. Night of the 15th, sunset to moonrise: 10°; mist, […]
+     ⟦ina KIN.SIG ŠU₂.ŠU₂ [...] ‖ [... DI]R NU PAP DIR AN ZA SI GIN GE₆ 15 10 UŠ⟧
+3. the north wind blew. Night of the 16th, [...]  ‖  […] first appearance […] Night of the 17th, when β Herculis culminated, the moon was […] below S[aturn? …]
+     ⟦SI GIN GE₆ 16 [...] ‖ [...] IGI GE₆ 17 {mul₂}ša₂-maš-ša₂-a-tu₄ ziq-p⟧
+4. Night of the 18th, beginning of the night, clouds [...]  ‖  [… Night] of the 19th, first part of the night, Venus was 1 cubit above ζ Tauri; I did not [see] ζ Tauri […]
+     ⟦GE₆ 18 SAG GE₆ DIR [...] ‖ [... GE₆] 19 USAN dele-bat e šur GIGIR ša₂ ULU⟧
+5. Night of the 20th?, all night very overcast, rain sho[wer ...]  ‖  [… in the mor]ning and the afternoon, rain shower, the south wind blew. The 23rd, all day, very overcast, the north wind blew […]
+     ⟦GE₆ 20?# kal# GE₆ ŠU₂.ŠU₂ AN UT[AH ...] ‖ [... ina še]-ri₃ u KIN.SIG AN UTAH ULU₃ GIN 23⟧
+6. 8 fingers below η Tauri; clouds were in the sky [...]  ‖  [… Night of the 2]6th, last part of the night, the moon was 6 ½ cubits below β Arietis, the moon being ½ cubit […]
+     ⟦SIG MUL₂#.MUL₂# 8 U DIR AN ZA [...] ‖ [... GE₆ 2]6 ina ZALAG₂ sin SIG MUL₂ IGI ša₂ S⟧
+7. clouds were in the sky. The 24th, clouds were in the sky, the nor[th wind ...]  ‖  […] 1 cubit [… η] Geminorum; I did not see η Geminorum. The 27th, very overcast, the south wind [blew …]
+     ⟦DIR AN ZA 24 DIR AN ZA S[I ...] ‖ [... MUL₂ IGI] ša₂ še-pit₂ MAŠ.MAŠ 1 KUŠ₃ MUL₂⟧
+8. all day very overcast, the north wind blew; in the afternoon, the north wind [...]  ‖  […] 4 sūt, until the end of the month 1 pān 4 sūt 3 ½ qa; dates, from the 1st un[til …]
+     ⟦kal ME ŠU₂.ŠU₂ SI GIN ina KIN.SIG SI [...] ‖ [...] BANLIMMU EN TIL ITU NIGIDA BANLIMMU 3 ½ ⟧
+9. a little rain shower, the north wind blew; in the afternoon, the nor[th wind ...]  ‖  […] qa, until the end of the month, 1 sūt 3 qa; wool, 1 ½ minas for […]
+     ⟦AN UTAH i-ṣa SI GIN ina KIN.SIG S[I ...] ‖ [...] qa# EN TIL ITU BAN₂ 3 qa SIG₂{ha₂} 1 ½ m⟧
+10. Jupiter was in Sagittarius; Venus, until the middle of the month, was in Aries; ar[ound? ...; the river level]  ‖  [… Satur]n? was in Sagittarius, Mars was in Leo. That month, the river level, the 1st, <…> 4 fingers; from the 2nd […]
+     ⟦na PA dele-bat EN MURUB₄ ITU ina HUN i[n? ...] ‖ [... GENN]A? ina PA AN ina A ITU BI ILLU 1 <..⟧
+11. rose [nn] fingers, 24 was the na (gauge); from the 9th to the 14th, it remained constant [...]  ‖  […] not seen, toward the Elamite enemy … […]
+     ⟦[N S]I GIN 24 na TA 9 EN 14 GU[B-uz ...] ‖ [...] NU IGI u₂? ana tar-ṣa {lu₂}KUR₂ NIM-MA{k⟧
+12. [the gen]eral of Babylonia who <is above> the four generals [...]  ‖  […] was placed. That month, the 29th day, a sheep […]
+     ⟦RI{ki} <<MEŠ>> ša₂ 4 {lu₂}GAL ER[IN₂{meš} ...] ‖ [...] GAR-in ITU BI U₄ 29-KAM UDU.NITA₂ [...]⟧  ===ruling on the left  ===ruling on the right
+13. [Month XII2 ...] sunset to moonset: 19°; it was bright, earthshine [...]  ‖  […] … […]
+     ⟦[DIR.ŠE ...] 19 na-su KUR₄ a-pir# [...] ‖ [...] x# [x x] x# x# x# x# [...]⟧
+[SKY of the assumed month] days: 29; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: αTau-0.1/+0.6 | αTau+2.4/+0.5  2: ζTau-1.5/-0.5 | ζTau+1.0/-0.6  3: ηGem-0.0/-0.7 | γGem-0.2/+1.9
+4: γGem+2.8/+2.4 | αGem-0.0/-5.4  5: βGem+1.7/-3.3 | θCnc-1.7/+0.1  6: δCnc+0.3/+0.2 | δCnc+2.4/+0.1
+7: εLeo+0.4/-3.7 | αLeo-1.8/+0.4  8: ρLeo-1.0/+1.1 | ρLeo+0.9/+1.0  9: θLeo+1.7/-2.9 | βVir-2.5/+1.1
+10: βVir+1.7/+1.5 | γVir-2.7/+0.3  11: γVir+1.8/+0.7 | αVir-2.5/+2.7  12: αVir+2.2/+3.1 | αVir+3.9/+2.8
+13: αLib-0.8/+1.9 | αLib+1.0/+1.6  14: βSco-2.2/+1.4 | βSco-0.4/+1.0  15: αSco+1.7/+3.6 | θOph-1.8/+2.0
+16: θOph+3.3/+1.9 | θOph+5.1/+1.5  17: βCap-9.3/-1.6 | βCap-7.5/-2.0  18: βCap-2.7/-2.1 | βCap-0.8/-2.6
+19: γCap-4.3/+0.5 | γCap-2.3/+0.1  20: δCap+1.2/-0.1 | δCap+3.2/-0.5  21: βPsc-4.1/-5.7 | βPsc-2.0/-6.1
+22: βPsc+1.8/-6.1 | βPsc+4.0/-6.4  23: βPsc+7.7/-6.3 | ηPsc-7.5/-4.9  24: ηPsc-4.0/-4.8 | ηPsc-1.7/-5.0
+25: ηPsc+1.6/-4.8 | βAri+0.7/-6.5  26: αAri+2.3/-6.9 | ηTau-5.5/-4.3  27: ηTau-2.4/-4.0 | ηTau-0.0/-4.1
+28: αTau-1.4/+0.5 | αTau+1.0/+0.4  29: ζTau-2.8/-0.6 | ζTau-0.5/-0.7
+Merc 1:Tau14° αTau-0.6/+3.7 elong+20; 8:Tau16° αTau+0.2/+3.3 elong+15; 15:Tau14° αTau-0.6/+2.5 elong+7; 22:Tau10° αTau-2.4/+1.6 elong-4; 29:Tau7° ηTau+0.9/-3.3 elong-13
+Ven 1:Tau7° ηTau+0.8/-1.8 elong+13; 8:Tau16° αTau+0.2/+2.6 elong+15; 15:Tau24° βTau-1.7/-2.2 elong+17; 22:Gem3° ζTau+1.2/+1.4 elong+19; 29:Gem11° μGem+0.3/+0.9 elong+21
+Mars 1:Leo18° θLeo-0.2/-3.3 elong+115; 8:Leo20° θLeo+0.5/-3.4 elong+109; 15:Leo22° θLeo+1.4/-3.6 elong+105; 22:Leo24° βVir-3.6/+0.4 elong+100; 29:Leo27° βVir-2.4/+0.3 elong+96
+Jup 1:Aqr13° βPsc-4.8/-4.5 elong-70; 8:Aqr14° βPsc-4.3/-4.5 elong-76; 15:Aqr15° βPsc-4.0/-4.6 elong-82; 22:Aqr16° βPsc-3.6/-4.6 elong-88; 29:Aqr17° βPsc-3.3/-4.6 elong-94
+Sat 1:Sgr22° βCap-7.9/-1.7 elong-122; 8:Sgr22° βCap-8.0/-1.7 elong-129; 15:Sgr22° βCap-8.1/-1.7 elong-135; 22:Sgr21° βCap-8.2/-1.7 elong-143; 29:Sgr21° βCap-8.4/-1.7 elong-150
+-- following month:
+days: 30; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: ηGem-1.4/-0.8 | μGem+0.1/-0.9  2: γGem+1.4/+2.3 | αGem-1.4/-5.4  3: βGem+0.2/-3.4 | θCnc-3.1/-0.0
+4: θCnc+0.1/+0.5 | δCnc+0.9/+0.0  5: εLeo-1.2/-3.8 | εLeo+0.8/-3.8  6: αLeo+0.1/+0.8 | ρLeo-0.8/+0.9
+7: θLeo-0.3/-3.0 | θLeo+1.6/-3.0  8: βVir-0.5/+1.5 | βVir+1.4/+1.4  9: γVir-0.7/+0.7 | γVir+1.1/+0.5
+10: αVir-0.5/+3.0 | αVir+1.2/+2.9  11: αLib-3.7/+1.9 | αLib-2.0/+1.7  12: βLib+1.0/-1.9 | βLib+2.7/-2.2
+13: βSco+1.6/+1.2 | αSco+0.2/+3.4  14: θOph+0.3/+2.0 | θOph+1.8/+1.7  15: θOph+7.2/+1.5 | θOph+8.8/+1.1
+16: βCap-5.3/-2.0 | βCap-3.7/-2.4  17: βCap+1.5/-2.7 | βCap+3.1/-3.0  18: γCap+0.1/+0.0 | δCap+0.9/-0.4
+19: δCap+5.7/-0.6 | βPsc-4.1/-6.0  20: βPsc+0.4/-6.1 | βPsc+2.2/-6.4  21: βPsc+6.4/-6.4 | βPsc+8.2/-6.7
+22: ηPsc-5.1/-4.9 | ηPsc-3.2/-5.1  23: ηPsc+0.5/-5.0 | βAri-0.7/-6.5  24: αAri+1.2/-7.1 | αAri+3.2/-7.2
+25: ηTau-3.5/-4.2 | ηTau-1.4/-4.2  26: αTau-2.5/+0.4 | αTau-0.4/+0.3  27: αTau+2.8/+0.7 | ζTau-1.8/-0.7
+28: ζTau+1.3/-0.4 | ηGem-0.4/-0.9  29: γGem+0.2/+2.1 | γGem+2.4/+2.2  30: αGem+0.4/-5.1 | βGem+1.2/-3.5
+Merc 1:Tau7° ηTau+0.8/-3.4 elong-14; 8:Tau8° ηTau+1.3/-3.5 elong-20; 15:Tau13° αTau-1.0/+1.0 elong-22; 22:Tau20° αTau+2.7/+1.5 elong-21; 30:Gem3° ζTau+1.7/+0.8 elong-16
+Ven 1:Gem12° μGem+0.9/+0.9 elong+21; 8:Gem21° αGem-2.1/-3.9 elong+23; 15:Gem29° βGem+0.3/-2.3 elong+25; 22:Cnc8° ηCnc-1.3/+0.1 elong+27; 30:Cnc18° δCnc+1.6/+0.8 elong+29
+Mars 1:Leo27° βVir-2.2/+0.3 elong+96; 8:Vir0° βVir-0.9/+0.2 elong+92; 15:Vir3° βVir+0.6/+0.1 elong+89; 22:Vir7° βVir+2.1/+0.1 elong+85; 30:Vir11° γVir-2.2/-1.1 elong+82
+Jup 1:Aqr17° βPsc-3.3/-4.6 elong-95; 8:Aqr17° βPsc-3.1/-4.6 elong-101; 15:Aqr17° βPsc-3.0/-4.6 elong-107; 22:Aqr18° βPsc-2.9/-4.6 elong-114; 30:Aqr18° βPsc-2.9/-4.7 elong-121
+Sat 1:Sgr21° βCap-8.4/-1.7 elong-151; 8:Sgr20° βCap-8.6/-1.7 elong-158; 15:Sgr20° βCap-8.8/-1.7 elong-165; 22:Sgr19° βCap-9.1/-1.7 elong-172; 30:Sgr19° βCap-9.3/-1.7 elong+180
+
+######## PAIR 1-06
+1. [...] ... [...]  ‖  [… Night of the x]+1st, beginning of the night, the moon was 1 [cubit?] below η Tauri […]
+     ⟦[...] x# [...] ‖ [... x]+1 SAG GE₆ sin SIG MUL₂-MUL₂?# 1# [...]⟧
+2. [... fr]om the 6th, when I watched I did not [see it ...]  ‖  […] 2 cubits […] γ Geminorum. Night of the 9th, beg[inning of the night, …]
+     ⟦[... T]A 6 ki PAP NU [IGI ...] ‖ [... MAŠ]-MAŠ ša₂ SIPA 2 KUŠ₃ GE₆ 9 S[AG GE₆ .⟧
+3. [...] 2 1/2 cubits [...] Virginis, in front of ... [...]  ‖  […] 1 ½ [cubits …] ρ Leonis […]
+     ⟦[... A]BSIN 2 ½ KUŠ₃ ina IGI x [...] ‖ [... M]UL₂ TUR ša₂ 4 KUŠ₃ ar₂ LUGAL 1 ½ [KUŠ₃ ⟧
+4. [...] moonset to sunrise: x° 10'; clouds, I did not watch; all day cl[ouds ...]  ‖  […] The 13th, sunrise to moonset: 8°, measured. Night of the 10+[xth, …]
+     ⟦[...] x#.10 ŠU₂ DIR NU PAP kal ME D[IR ...] ‖ [...] 13 8 na muš GE₆ 10+[x ...]⟧
+5. [... all] day very overcast. Night of the 16th, clouds crossed the sky; last part of the night, the moon [...]  ‖  [… bl]ew. Night of the 17th, last part of the night, the moon was […]
+     ⟦ŠU₂.ŠU₂ GE₆ 16 DIR AN DIB ina ZALAG₂ sin [...] ‖ [... G]IN GE₆ 17 ina ZALAG₂ sin [...]⟧
+6. [...] ... crossed?; in the afternoon, rain, PISAN DIB. Night of the 18th, clouds [...]  ‖  […] 2 […] θ Ophiuchi […]
+     ⟦ DIB ina KIN.SIG AN PISAN DIB GE₆ 18 DIR [...] ‖ [... MUL₂ KU]R ša₂ KIR₄ šil PA 2 [...]⟧
+7. [...] Night of the 19th, clouds were in the sky; last part of the night, the moon was [...] below θ Ophi[uchi ...]  ‖  [… Night] of the 23rd, last part of the night, the moon was […]
+     ⟦AG₂ sin SIG MUL₂-KUR-ša₂-KIR₄-šil-[PA N N ...] ‖ [... GE₆] 23 ina ZALAG₂ sin [...]⟧
+8. [...] clouds were in the sky. Night of the 2[4th,] last part of the night, the moon was [...] behind δ Capricorni [...]  ‖  […] Night of the 25th, last part of the [night, …]
+     ⟦E₆ 2[4] ina ZALAG₂ sin ar₂ SUHUR-ar₂ [N N ...] ‖ [...] GE₆ 25 ina ZA[LAG₂ ...]⟧
+9. [...] ... The 28th, moonrise to sunrise: 11°; [...,] I did not watch. That month, the equivalent [...]  ‖  […] moonrise to sunrise: 17°, measured […]
+     ⟦..] x 28 11 KUR [x] NU PAP ITU BI KI.LAM [...] ‖ [...] 17 KUR mu[š ...]⟧
+10. [...] 4 sūtu; wool, 4 1/2 minas. At that time, Jupi[ter ...]  ‖  […] 3 mi[nas …]
+     ⟦₂{hi.a} 4 ½ M[A.NA] i-nu-šu₂ MUL₂.B[ABBAR ...] ‖ [...] 3 ma?-[na ...]⟧
+11. [... Mars was in Aqua]rius, until the end of the month, [...] That [month,] the river le[vel ...]  ‖  […] That month, […]
+     ⟦AN ina G]U EN TIL ITU [... ITU] BI# ILL[U ...] ‖ [...] ITU BI [...]⟧
+12. [...] ... [...]  ‖  […] which in […]
+     ⟦[...] x# [...] ‖ [...]{meš} ša₂ ina [...]⟧
+[SKY of the assumed month] days: 29; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: βPsc+7.0/-6.4 | ηPsc-6.9/-4.7  2: ηPsc-4.1/-4.4 | ηPsc-0.7/-4.4  3: βAri-1.1/-5.4 | αAri+0.6/-6.1
+4: αAri+3.7/-5.6 | ηTau-3.3/-2.8  5: ηTau-0.1/-2.3 | αTau-1.4/+2.0  6: αTau+2.0/+2.5 | βTau-0.9/-2.4
+7: ζTau+1.7/+1.7 | μGem-0.3/+1.0  8: γGem+1.7/+4.3 | αGem-0.8/-3.5  9: βGem+1.6/-1.4 | ηCnc-1.3/+0.8
+10: δCnc+1.3/+1.9 | εLeo-1.9/-2.6  11: αLeo-1.9/+2.0 | αLeo+0.3/+1.7  12: ρLeo+1.5/+2.2 | θLeo+0.4/-2.4
+13: βVir-1.4/+1.9 | βVir+0.6/+1.6  14: γVir-1.6/+0.7 | γVir+0.4/+0.3  15: αVir-1.7/+2.6 | αVir+0.2/+2.2
+16: αVir+4.1/+2.3 | αLib-3.6/+0.7  17: αLib+0.1/+0.7 | βLib+0.1/-3.4  18: βSco-2.6/-0.1 | δSco-0.4/+0.9
+19: αSco-0.2/+2.0 | αSco+1.8/+1.5  20: θOph-0.2/+0.3 | θOph+2.0/-0.2  21: θOph+5.1/-0.2 | θOph+7.4/-0.6
+22: βCap-9.0/-3.5 | βCap-6.5/-3.9  23: βCap-3.6/-3.9 | βCap-1.0/-4.3  24: βCap+1.9/-4.2 | γCap-3.4/-1.3
+25: γCap-0.6/-1.1 | δCap+1.5/-1.6  26: δCap+4.4/-1.3 | βPsc-4.0/-6.8  27: βPsc-1.2/-6.5 | βPsc+2.0/-6.7
+28: βPsc+4.9/-6.4 | βPsc+8.2/-6.6  29: ηPsc-6.2/-4.4 | ηPsc-2.9/-4.5
+Merc 1:Cap27° γCap+0.2/+1.7 elong-24; 8:Aqr1° δCap+1.2/+1.0 elong-27; 15:Aqr8° δCap+4.3/+0.5 elong-28; 22:Aqr16° βPsc-3.2/-5.0 elong-26; 29:Aqr26° βPsc+1.5/-5.2 elong-23
+Ven 1:Cap6° βCap-1.3/-1.3 elong-45; 8:Cap14° βCap+2.3/-1.5 elong-44; 15:Cap22° γCap-2.1/+1.5 elong-43; 22:Cap30° δCap+0.7/+1.2 elong-42; 29:Aqr8° δCap+4.4/+1.0 elong-41
+Mars 1:Cap27° γCap+0.1/+0.6 elong-25; 8:Aqr2° δCap+1.7/+0.5 elong-26; 15:Aqr8° δCap+4.2/+0.5 elong-28; 22:Aqr13° βPsc-4.7/-4.7 elong-29; 29:Aqr19° βPsc-2.3/-4.7 elong-30
+Jup 1:Lib16° αLib-2.1/+0.4 elong-126; 8:Lib15° αLib-2.2/+0.5 elong-133; 15:Lib15° αLib-2.4/+0.5 elong-140; 22:Lib14° αLib-2.7/+0.5 elong-148; 29:Lib14° αLib-3.0/+0.5 elong-155
+Sat 1:Cap4° βCap-2.5/-2.0 elong-48; 8:Cap4° βCap-2.2/-2.0 elong-54; 15:Cap5° βCap-2.0/-2.0 elong-60; 22:Cap5° βCap-1.7/-2.0 elong-67; 29:Cap6° βCap-1.5/-2.0 elong-73
+
+######## PAIR 1-07
+1. […]… lightning? … […]  ‖  [... Mercury was] 1/2 [cubit ... ρ Leo]nis [...] gusty north wind, haze crossed the sky. Night of the 16th, clouds were in the sky.
+     ⟦[...] x# NIM.GIR₂?# x# x# [...] ‖ [... GU₄.UD x MUL₂-TUR-ša₂-4]-KUŠ₃#-ar₂#-LUGAL⟧
+2. […] the moon was 1+[x …] in front of η Piscium […]  ‖  [...] clouds and haze crossed the sky, gusty wind. Night of the 17th, [... cro]ssed [the sky], gusty wind. The 17th, clouds were in the sky. Night of the 18th and the 18th, [...]
+     ⟦] sin ina IGI MUL₂ KUR ša₂ DUR nu-nu 1+[x ...] ‖ [...] DIR u hi-li AN DIB IM ŠAR₂ GE₆ 17 x# [..⟧
+3. [… Ni]ght of the 19th, last part of the night, the moon was 1 cubit behind η Tauri. Ni[ght …]  ‖  [... Night of the 2]0th, last part of the night, the moon was 1 cubit 20 fingers behind α Tauri. Night of the 21st, last part of the night, [the moon was ...] the north wind blew steadily. Night of the 22nd, first [part of the night, Mars? was]
+     ⟦ ina ZALAG₂ sin ar₂ MUL₂.MUL₂ 1 KUŠ₃ G[E₆ ...] ‖ [... GE₆ 2]0 ina ZALAG₂ sin ar₂ is-le₁₀ 1 KUŠ₃⟧
+4. […] 8 fingers below α Librae; last part of the night, the moon was […] behind […]  ‖  [... below α Librae?; last part of the night, the moon was] 1 cubit [behind m] Geminorum, it stood 6 fingers in front of Jupiter to the west, 1 finger [... Night] of the 23rd, last part of the night, the moon was [...] behind [a] Geminorum.
+     ⟦N₂ ša₂ ULU₃ 8 SI ina ZALAG₂ sin ar₂ MUL₂ [...] ‖ [RIN₂-ša₂-ULU₃ N N GE₆ 22 ina ZALAG₂ sin ar₂ M⟧
+5. [… Night] of the 24th, last part of the night, the moon was […] in front of [γ/δ] Cancri […]  ‖  [Night of the 24th, last part of the night, the moon was] 2 cubits [in front of γ Can]cri. Night of the 25th, last part of the night, the moon was 2 cubits in front of ε Leonis. The 25th?, [...]
+     ⟦ina ZALAG₂ sin ina IGI MUL₂ ar₂ ša₂ AL[LA ...] ‖ [GE₆ 24 ina ZALAG₂ sin ina IGI MUL₂-IGI-ša₂-AL⟧
+6. [… Night of the 2]7th, first part of the night, Mars was […] below [α/β] Librae […]  ‖  [... Mars was] 4 1/2 cubits [below β Librae]. The 27th, moonrise to sunrise: 29° (expected, but) I did not watch. The moon stood 3 cubits in front of Mercury to the west [...]
+     ⟦[... GE₆ 2]7 USAN AN SIG RIN₂ ša₂ [...] ‖ [AN SIG RIN₂-ša₂-SI] 4 ½ KUŠ₃ 27 29 KUR NU PAP⟧
+7. [… fr]om the 6th until the 11th, 1 pān […]  ‖  [...] until the 16th, 1 pānu 3 qa; from the 17th to the 21st, 1 pānu 1 qa; from the 22nd t[o ...]
+     ⟦[... T]A 6 EN 11 1 PI [...] ‖ [...] x# EN 16 1 PI 3 qa TA 17 EN 21 1 PI 1 qa⟧
+8. […] … […]  ‖  [... for 1 shekel] of refined silver. At that time, Jupiter and Saturn were in Gemini; on the 28th, Ve[nus’ last appearance] in the west in Virgo; ...]
+     ⟦[...] x# x# [...] ‖ [... 1 GIN₂] KU₃.BABBAR qa-lu-u₂ i-nu-šu₂ MUL₂⟧
+[SKY of the assumed month] days: 29; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: αLeo+1.1/+1.5 | ρLeo+0.5/+1.7  2: θLeo+1.0/-2.5 | βVir-2.7/+1.7  3: βVir+1.1/+1.7 | γVir-2.9/+0.7
+4: γVir+1.0/+0.7 | γVir+3.2/+0.7  5: αVir+1.2/+2.8 | αVir+3.3/+2.7  6: αLib-2.0/+1.4 | αLib-0.0/+1.3
+7: βLib+2.5/-2.7 | βSco-1.9/+0.6  8: αSco-0.2/+2.8 | αSco+1.6/+2.6  9: θOph+1.1/+1.0 | θOph+2.8/+0.8
+10: θOph+7.8/+0.4 | θOph+9.3/+0.3  11: βCap-5.0/-3.1 | βCap-3.6/-3.2  12: βCap+1.5/-3.7 | βCap+2.9/-3.7
+13: γCap-0.1/-0.9 | δCap+0.5/-1.0  14: δCap+5.4/-1.3 | βPsc-4.7/-6.5  15: βPsc+0.2/-6.7 | βPsc+1.5/-6.7
+16: βPsc+6.1/-6.8 | βPsc+7.5/-6.7  17: ηPsc-5.4/-5.0 | ηPsc-4.0/-4.9  18: ηPsc+0.2/-4.9 | ηPsc+1.7/-4.8
+19: αAri+0.9/-6.8 | αAri+2.4/-6.7  20: ηTau-3.9/-3.7 | ηTau-2.2/-3.6  21: ηTau+1.5/-3.4 | αTau-1.2/+1.1
+22: αTau+2.3/+1.3 | ζTau-2.6/+0.1  23: ζTau+0.9/+0.4 | ηGem-1.1/+0.0  24: γGem-0.3/+2.9 | γGem+1.9/+3.2
+25: αGem+0.1/-4.3 | βGem+0.9/-2.5  26: ηCnc-1.1/+0.0 | γCnc+0.2/-0.4  27: δCnc+3.1/+1.1 | εLeo+0.1/-3.0
+28: αLeo-0.7/+1.3 | ρLeo-1.1/+1.7  29: θLeo-0.8/-2.6 | θLeo+1.8/-2.4
+Merc 1:Leo12° ρLeo+0.1/-0.3 elong+27; 8:Leo18° θLeo-0.2/-5.3 elong+27; 15:Leo22° θLeo+1.3/-5.9 elong+23; 22:Leo21° θLeo+0.9/-6.3 elong+16; 29:Leo15° ρLeo+1.7/-2.0 elong+4
+Ven 1:Vir0° βVir-0.6/-0.2 elong+46; 8:Vir7° βVir+2.3/-0.6 elong+46; 15:Vir13° γVir-1.2/-2.0 elong+45; 22:Vir19° γVir+1.4/-2.5 elong+44; 29:Vir24° αVir-2.5/-0.7 elong+42
+Mars 1:Vir17° γVir+0.8/-1.1 elong+63; 8:Vir22° γVir+2.8/-1.2 elong+60; 15:Vir26° αVir-1.3/+1.0 elong+58; 22:Lib1° αVir+0.8/+0.9 elong+56; 29:Lib5° αVir+2.9/+0.9 elong+54
+Jup 1:Gem7° ηGem-0.9/+0.3 elong-38; 8:Gem8° ηGem-0.3/+0.3 elong-43; 15:Gem9° ηGem+0.3/+0.3 elong-49; 22:Gem11° μGem+0.1/+0.2 elong-54; 29:Gem12° μGem+0.6/+0.3 elong-60
+Sat 1:Gem15° γGem+0.5/+2.7 elong-29; 8:Gem16° γGem+0.9/+2.7 elong-35; 15:Gem17° γGem+1.3/+2.7 elong-41; 22:Gem18° γGem+1.6/+2.7 elong-47; 29:Gem19° γGem+1.9/+2.7 elong-53
+
+######## PAIR 1-08
+1. [Night] of the 20th, last part of the night, the moon was ... 6 fingers above Mars. Night of the 21st, last part of the […]  ‖  […] moon was 1 1/2 cubits above α Librae, the moon having passed a little to the east. The 21st, Sirius’ acronychal rising.
+     ⟦₂ sin e AN x# 6 SI GE₆ 21 ina ZALAG₂ sin [...] ‖ [...] 1 ½ KUŠ₃ i sin ana NIM DIB 21# KAK#.[BA]⟧
+2. ... clouds were in the sky. Night of the 22nd, last part of the night, […]  ‖  […] was 2 cubits in front of β Scorpii, it stood [x]+1/2 cubits in front of Saturn
+     ⟦[x x x x] DIR AN ZA GE₆ 22 ina [...] ‖ [...] ina IGI MUL₂-e-ša₂-SAG-GIR₂.TAB 2 KUŠ₃ i⟧
+3. to the west, the moon being 1 1/2 cubits high to the north; clouds were in the sky. The 22nd, all day […]  ‖  […] sky. Night of the 23rd, last part of the night, the moon was 2 1/2 cubits above α Scorpii,
+     ⟦U₂ GUB sin 1 ½ KUŠ₃ ana SI NIM DIR AN ZA [...] ‖ [...] AN ZA GE₆ 23 ina ZALAG₂ sin e SI₄ 2 ½ KU⟧
+4. the moon having passed 1/2 cubit to the east. The 23rd, clouds were in the sky. Night of the 24th, last […]  ‖  […] the night, the moon was 1 cubit behind θ Ophiuchi. The 24th, all day clouds crossed the sky.
+     ⟦n ½ KUŠ₃ ana NIM DIB 23 DIR AN ZA GE₆ 24 [...] ‖ [...] sin ar₂ šil-PA 1 KUŠ₃ 24 kal U₄ DIR AN [⟧
+5. ... clouds were in the sky. The 27th, moonrise to sunrise: 17°, measured; […]  ‖  […] 1 1/2 cubits behind Mercury to the east ... Mercury
+     ⟦AN x# x# x# DIR AN ZA 27 17 KUR muš sin [...] ‖ [...] ½ KUŠ₃ ana NIM GUB [x x x] GU₄.UD⟧
+6. [...] around the 24th, Mercury’s first appearance in the east in […]  ‖  […] The 27th, in the afternoon, clouds crossed the sky, rain shower
+     ⟦[x x x] in 24 GU₄.UD ina NIM [...] ‖ [...] MAŠ₂ IGI 27 ina# KIN#.SIG# DIR# AN DIB A⟧
+7. [... all?] day clouds crossed the sky, slow rain so that the sandal was removed. […]  ‖  […] The 29th, clouds were in the sky. The 30th, clouds were in the sky.
+     ⟦l?] U₄# DIR AN DIB AN ne₂-hi {kuš}E.SIR₂ [...] ‖ [...] TUH 29 DIR AN ZA# 30 DIR [AN] ZA#⟧
+8. That month, the equivalent (for 1 shekel of silver was): barley, in the beginning of the month 2 pānu, in the […]  ‖  […] the month 2 pānu 1 sūtu, at the end of the month 2 pānu 2 sūtu; dates, 1 kurru
+     ⟦I# KI.LAM ŠE ina SAG ITU 2(BARIG) PI ina [...] ‖ [...] 2(BARIG) 1(BAN₂) ina TIL ITU 2(BARIG) 2(⟧
+[SKY of the assumed month] days: 30; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: βCap+1.0/-3.1 | γCap-3.8/+0.0  2: γCap-1.6/-0.3 | δCap+0.8/-0.5  3: δCap+3.0/-0.8 | δCap+6.1/-0.8
+4: βPsc-3.0/-6.3 | βPsc+0.1/-6.3  5: βPsc+2.6/-6.5 | βPsc+5.6/-6.5  6: βPsc+8.3/-6.7 | ηPsc-6.1/-4.9
+7: ηPsc-3.2/-5.1 | ηPsc-0.3/-4.9  8: βAri-0.4/-6.4 | αAri+0.8/-7.0  9: αAri+4.2/-6.9 | ηTau-3.2/-4.0
+10: ηTau+0.4/-3.9 | αTau-1.3/+0.7  11: αTau+2.6/+0.9 | ζTau-1.5/-0.3  12: ηGem-1.3/-0.6 | μGem+0.5/-0.3
+13: αGem-2.1/-5.0 | βGem-1.0/-3.2  14: ηCnc-2.0/-0.5 | ηCnc+0.6/-0.2  15: εLeo-2.0/-3.6 | εLeo+0.6/-3.3
+16: αLeo+0.7/+1.1 | ρLeo+0.3/+1.5  17: θLeo+1.2/-2.7 | βVir-2.2/+1.6  18: βVir+1.6/+1.7 | γVir-1.9/+0.8
+19: γVir+1.6/+0.8 | αVir-1.7/+3.1  20: αVir+1.6/+3.0 | αVir+4.3/+3.0  21: αLib-2.3/+1.8 | αLib+0.5/+1.7
+22: βLib+1.4/-2.1 | βSco-1.9/+1.1  23: βSco+0.7/+1.0 | αSco+0.6/+3.3  24: θOph-2.2/+1.9 | θOph+0.8/+1.6
+25: θOph+3.2/+1.5 | θOph+6.2/+1.2  26: θOph+8.5/+1.0 | βCap-7.8/-2.2  27: βCap-5.6/-2.4 | βCap-2.4/-2.7
+28: βCap-0.3/-2.9 | βCap+2.9/-3.2  29: γCap-3.0/-0.1 | γCap+0.3/-0.4  30: δCap+1.6/-0.6 | δCap+4.9/-0.8
+Merc 1:Cap12° βCap+1.4/-2.8 elong+19; 8:Cap18° γCap-3.9/+1.2 elong+18; 15:Cap17° βCap+3.3/-1.1 elong+8; 22:Cap8° βCap-0.7/-0.5 elong-7; 30:Cap3° βCap-2.8/-0.9 elong-20
+Ven 1:Aqr9° δCap+4.8/+0.2 elong+46; 8:Aqr17° βPsc-3.1/-4.7 elong+46; 15:Aqr25° βPsc+0.4/-4.5 elong+47; 22:Psc2° βPsc+3.7/-4.2 elong+47; 30:Psc10° βPsc+7.3/-3.9 elong+47
+Mars 1:Lib1° αVir+1.0/+1.8 elong-83; 8:Lib5° αVir+2.6/+1.8 elong-86; 15:Lib8° αVir+4.1/+1.9 elong-90; 22:Lib11° αLib-4.1/+0.7 elong-94; 30:Lib15° αLib-2.5/+0.8 elong-99
+Jup 1:Ari16° αAri+1.6/-5.1 elong+113; 8:Ari17° αAri+1.7/-5.1 elong+106; 15:Ari17° αAri+1.8/-5.1 elong+99; 22:Ari17° αAri+2.0/-5.1 elong+92; 30:Ari18° αAri+2.4/-5.0 elong+85
+Sat 1:Sco8° βSco+0.0/+0.4 elong-45; 8:Sco9° βSco+0.3/+0.4 elong-52; 15:Sco10° βSco+0.6/+0.4 elong-58; 22:Sco10° βSco+0.8/+0.4 elong-65; 30:Sco11° βSco+1.0/+0.4 elong-73
+
+######## PAIR 1-09
+1. [... Night of the 3rd, the moon was] 2 1/2 cubits in front of α Virginis; all ni ~~ the sky, the north wind blew, ZI IR; last part of the night, Mars was 4? fingers above μ Geminorum. The 3rd, clouds were in the sky, the north wind blew, much ZI I[R ...]  ‖  [... (the moon)] stood [...] to the east?, [it stood] 2 cubits behind Mars [to the east ...]
+     ⟦Š 4?# SI 3 DIR AN ZA SI GIN ma-diš ZI I[R ...] ‖ [...] x# NIM?# GUB# ar₂ AN 2 KUŠ₃ [ana NIM GUB⟧
+2. [... Night of the 4th, (beginning of the night,) the moon] stood 2 cubits 8 fing ~~ he 5th, beginning of the night, the moon was 1/2 cubit above α Librae, the moon being 4 fingers back to the west, it stood 1 cubit behind Saturn to the east; clouds [...]  ‖  [...] in the morning, clouds crossed the sky, rain DUL, the west wind blew. Night of the 6th, beginning of the night, the m[oon ...] ... [...]
+     ⟦ŠU₂ LAL ar₂ GENNA 1 KUŠ₃ ana NIM GUB DIR [...] ‖ [...] ina še-ri₃ DIR AN DIB AN DUL-hat MAR GIN⟧
+3. [...] covered [the sky]; much ZI IR; in the afternoon, very overcast. Night of t ~~ east; last part of the night, Mars was 3 cubits above γ Geminorum. The 7th, clouds were in the sky, the north wind [blew. Night] of the 8th, beg[inning? of the night ...]  ‖  [... Night of the 8th, beginn]ing of the night, the moon was 1 1/2 cubits in front of ρ Leonis, the moon being 2 cubits low to the south; first part of the night, Mars wa ~~ m. Night of the 9th, beginning of the night, the moon was [...] below [θ Leonis]
+     ⟦ KUŠ₃ 7 DIR AN ZA# SI# [GIN GE₆?] 8 S[AG? ...] ‖ [... GE₆ 8 SA]G GE₆ sin ina IGI MUL₂-TUR-ša₂-4⟧
+4. [... clou]ds and mist covered the sky, much ZI IR. Night of the 9th, ... [... Z]I IR. Night of the 10th, clouds were in the sky; in the morning watch, very overcast [...]  ‖  [... Night of the 10th, ... last part of the night, Venus] was 1/2 cubit above Saturn. The 10th, in the morning, clouds were in the sky, the south wind blew; in the after ~~ 1 cubit below γ Virginis, the moon having passed 1/2 cubit to the east ... [...]
+     ⟦Z]I IR GE₆ 10 DIR AN ZA U₄.ZAL ŠU₂.ŠU₂?# [...] ‖ [... GE₆ 10 ... ina ZALAG₂ dele-bat] e# GENNA ⟧
+5. [...] ... all day ZI IR. Night of the 12th, beginn[ing of the night, the moon was] 2/3? cubit [... γ] Capricorni [...]  ‖  [... Night of the 12th, beginning of the night, the moo]n was 1/2 cubit behind α Virginis. Night of the 13th, beginning of the night, the moon was 4 cubits in front of α  ~~ the 14th, moonrise to sunset: 2°; I did not watch; last part of the night, [...]
+     ⟦₆ sin x MUL₂-IGI-ša₂-SUH]UR-MAŠ₂ ⅔? KUŠ₃ [...] ‖ [... GE₆ 12 SAG GE₆ si]n ar₂ SA₄-ša₂-ABSIN ½ K⟧
+6. [...] thin clouds were in the sky, the north wind blew ... [...]  ‖  [... Night of the 1]5th, sunset to moonrise: 13°; clouds, I did not watch; all night very overcast. The 15th, all day clouds were in the sky, the west wind blew; in the a ~~ ry in the east in Aries: from the 12th on, when I watched I did not see it [...]
+     ⟦[...] DIR SAL AN ZA SI# GIN# x# [...] ‖ [... GE₆ 1]5 13 GE₆ DIR NU PAP kal GE₆ ŠU₂.ŠU₂⟧
+[SKY of the assumed month] days: 29; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: ηTau-1.3/-2.9 | αTau-2.5/+0.9  2: αTau+1.1/+0.8 | ζTau-2.6/-1.0  3: ζTau+1.0/-1.0 | ηGem-0.0/-2.0
+4: γGem+1.1/+0.8 | αGem-1.3/-7.2  5: βGem+1.0/-5.5 | θCnc-2.1/-2.3  6: δCnc+0.3/-2.5 | δCnc+2.6/-2.7
+7: εLeo+1.0/-6.7 | αLeo-1.2/-2.6  8: ρLeo-0.2/-2.1 | ρLeo+1.7/-2.2  9: βVir-3.7/-2.0 | βVir-1.9/-2.1
+10: βVir+2.0/-1.6 | γVir-2.7/-2.7  11: γVir+1.3/-2.2 | αVir-3.3/-0.0  12: αVir+0.7/+0.5 | αVir+2.1/+0.5
+13: αLib-3.6/-0.1 | αLib-2.1/-0.2  14: βLib-0.1/-3.3 | βLib+1.3/-3.4  15: βSco-1.0/+0.5 | βSco+0.4/+0.4
+16: αSco+1.4/+3.4 | θOph-2.4/+2.1  17: θOph+1.5/+2.5 | θOph+3.0/+2.4  18: θOph+6.9/+2.8 | θOph+8.5/+2.6
+19: βCap-7.0/+0.0 | βCap-5.3/-0.2  20: βCap-1.4/+0.1 | βCap+0.4/-0.1  21: βCap+4.2/-0.0 | γCap-1.8/+3.0
+22: δCap+1.2/+3.0 | δCap+3.4/+2.7  23: βPsc-4.3/-2.4 | βPsc-1.9/-2.8  24: βPsc+1.8/-2.8 | βPsc+4.4/-3.2
+25: βPsc+8.2/-3.3 | ηPsc-6.5/-2.0  26: ηPsc-2.7/-2.1 | ηPsc+0.2/-2.6  27: βAri+0.7/-4.2 | αAri+2.1/-5.4
+28: ηTau-4.3/-2.7 | ηTau-1.2/-3.2  29: αTau-1.8/+1.0 | αTau+1.2/+0.6
+Merc 1:Psc12° ηPsc-8.9/-3.5 elong-27; 8:Psc21° ηPsc-4.9/-3.6 elong-25; 15:Ari1° ηPsc-0.1/-3.5 elong-21; 22:Ari13° αAri+0.5/-5.3 elong-16; 29:Ari27° ηTau-3.3/-2.1 elong-9
+Ven 1:Aqr26° βPsc+1.0/-4.4 elong-43; 8:Psc3° βPsc+4.6/-4.6 elong-42; 15:Psc11° βPsc+8.2/-4.7 elong-41; 22:Psc20° ηPsc-5.5/-3.1 elong-40; 29:Psc28° ηPsc-1.8/-3.2 elong-38
+Mars 1:Gem6° ηGem-1.4/+1.1 elong+57; 8:Gem10° μGem-0.4/+1.1 elong+54; 15:Gem14° γGem-0.2/+3.8 elong+51; 22:Gem18° γGem+1.7/+3.8 elong+49; 29:Gem22° αGem-1.4/-3.9 elong+46
+Jup 1:Psc2° βPsc+3.6/-4.6 elong-37; 8:Psc3° βPsc+4.2/-4.6 elong-43; 15:Psc5° βPsc+4.9/-4.7 elong-48; 22:Psc6° βPsc+5.5/-4.7 elong-53; 29:Psc7° βPsc+6.1/-4.7 elong-59
+Sat 1:Psc4° βPsc+4.8/-5.0 elong-35; 8:Psc5° βPsc+5.1/-5.0 elong-41; 15:Psc6° βPsc+5.4/-5.0 elong-47; 22:Psc6° βPsc+5.7/-5.0 elong-53; 29:Psc7° βPsc+6.0/-5.0 elong-59
+
+######## PAIR 1-10
+1. [...] ... 5 cubits, the moon being 4 fingers back to the west ... [...]  ‖  […] … 2° onset, maximal phase [and clearing?]
+     ⟦[...] x# 5 KUŠ₃ sin 4 U ana ŠU₂ LAL id [...] ‖ [...] x# 2 GAR IR₂ [x x]⟧
+2. [...] the moon being 1 1/2 cubits low to the south. The 19th, the north wind blew. Night of the 20th, last part of the night, [...]  ‖  [… stood there?.] In Aquarius it became eclipsed. The 14th, sunrise to moonset: 7°, measured.
+     ⟦ana ULU₃ SIG 19 SI GIN GE₆ 20 ina ZALAG₂ [...] ‖ [...]{meš} ina GU KAN₅# 14 7 na muš?#⟧
+3. [... cu]bits, the moon being 1/2 cubit back to the west. The 21st, gusty north wind. Night [...]  ‖  […] a little […] rose. Night of the 18th, last part of the night, the moon
+     ⟦Š₃ sin ½ KUŠ₃ ana ŠU₂ LAL 21 SI ŠAR₂ GE₆ [...] ‖ [...] i-ṣa ZI-a GE₆ 18 ina ZALAG₂ sin⟧
+4. [... x]+1/2 cubits, the moon being 4 1/2 cubits low to the south. The 24th, the north wind blew [...]  ‖  [… Ve]nus was 1 ½ cubits above α Virginis.
+     ⟦KUŠ₃ sin 4 ½ KUŠ₃ ana ULU₃ SIG 24 SI GIN [...] ‖ [... dele]-bat e SA₄ ša₂ ABSIN 1 ½ KUŠ₃⟧
+5. [...] 4 1/2 qa, until the middle of the month, 5 sūtu 2 1/2 qa; from the 21+[xth, ...]  ‖  […] being […] back to the west. The 22nd, gusty north wind. Night of the 23rd, last part of the night, the moon
+     ⟦ qa EN MURUB₄ ITU 5(BAN₂) 2 ½ qa TA 21+[x ...] ‖ [... ana] ŠU₂ LAL 22 SI ŠAR₂ GE₆ 23 ina ZALAG₂⟧
+6. [...] ...; on the 23rd, Venus reached Libra; around the 10th, Mercury’s [first appearance in the west in Virgo ...]  ‖  […] The 25th, the north wind blew. Night of the 26th, last part of the night, the moon
+     ⟦₂ KUR in 10 GU₄.UD ina [ŠU₂ ina ABSIN IGI ...] ‖ [...] 25 SI GIN GE₆ 26 ina ZALAG₂ sin⟧
+7. [...] came, and plundering as before [...]  ‖  [… x]+1 pān 1 sūt 3 qa; sesame, until the middle of the month,
+     ⟦ x# GIN{meš}-nim-ma hu-ub-tu₄ GIM IGI-u₂ [...] ‖ [... x]+NIGIDA BAN₂ 3 qa ŠE-GIŠ-I₃ EN MURUB₄ I⟧
+8. [...] against ... each other ... [...]  ‖  […] …
+     ⟦[...] ina muh-hi A x u a-ha-meš TA? [...] ‖ [...] x# x# x#⟧
+[SKY of the assumed month] days: 29; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: βVir+1.3/-0.0 | γVir-2.2/-0.7  2: γVir+1.7/-0.5 | αVir-1.8/+2.0  3: αVir+2.2/+2.2 | αVir+4.6/+2.5
+4: αLib-1.2/+1.4 | βLib-0.9/-2.1  5: βSco-3.2/+1.4 | βSco-1.2/+1.5  6: αSco-0.2/+4.0 | αSco+1.6/+4.1
+7: θOph+0.3/+2.8 | θOph+2.0/+2.9  8: θOph+6.0/+2.7 | θOph+7.5/+2.7  9: βCap-7.9/-0.5 | βCap-6.4/-0.4
+10: βCap-2.4/-0.8 | βCap-1.0/-0.7  11: βCap+3.1/-1.2 | γCap-3.7/+2.1  12: δCap-0.4/+1.6 | δCap+0.9/+1.6
+13: δCap+5.0/+1.1 | βPsc-5.2/-4.0  14: βPsc-1.0/-4.5 | βPsc+0.2/-4.5  15: βPsc+4.4/-5.0 | βPsc+5.7/-5.0
+16: ηPsc-7.5/-3.8 | ηPsc-6.2/-3.7  17: ηPsc-2.0/-4.2 | ηPsc-0.6/-4.1  18: βAri+0.3/-6.0 | αAri+0.2/-6.6
+19: αAri+4.4/-7.0 | ηTau-4.2/-4.1  20: ηTau-0.0/-4.4 | αTau-2.6/+0.0  21: αTau+1.4/-0.2 | αTau+3.4/-0.0
+22: ζTau+0.7/-1.6 | ηGem-1.1/-2.0  23: γGem+0.4/+0.7 | γGem+2.8/+0.9  24: βGem+0.1/-5.2 | θCnc-2.8/-1.5
+25: δCnc-0.2/-1.8 | δCnc+2.6/-1.4  26: εLeo+1.0/-5.6 | αLeo-0.3/-1.0  27: ρLeo+0.6/-0.7 | θLeo+0.4/-4.6
+28: βVir-1.9/-0.3 | βVir+1.2/+0.1  29: γVir-1.3/-0.8 | γVir+1.7/-0.3
+Merc 1:Leo25° βVir-3.4/+0.1 elong+15; 8:Vir6° βVir+1.7/-0.2 elong+20; 15:Vir16° γVir+0.1/-1.7 elong+23; 22:Vir25° αVir-1.9/+0.1 elong+25; 29:Lib2° αVir+1.5/-0.3 elong+26
+Ven 1:Vir2° βVir+0.1/+0.3 elong+23; 8:Vir11° γVir-2.2/-0.8 elong+25; 15:Vir19° γVir+1.7/-0.9 elong+27; 22:Vir28° αVir-0.5/+1.2 elong+28; 29:Lib7° αVir+3.4/+1.0 elong+30
+Mars 1:Vir6° βVir+1.6/+0.1 elong+26; 8:Vir10° γVir-2.5/-1.0 elong+24; 15:Vir15° γVir-0.5/-1.0 elong+22; 22:Vir19° γVir+1.7/-1.0 elong+20; 29:Vir24° αVir-2.3/+1.2 elong+18
+Jup 1:Tau23° βTau-2.2/-2.8 elong-76; 8:Tau24° βTau-1.8/-2.8 elong-82; 15:Tau25° βTau-1.5/-2.8 elong-88; 22:Tau25° βTau-1.2/-2.8 elong-95; 29:Tau25° βTau-1.1/-2.8 elong-101
+Sat 1:Ari6° ηPsc+1.8/-3.6 elong-123; 8:Ari6° ηPsc+1.7/-3.6 elong-130; 15:Ari6° ηPsc+1.6/-3.6 elong-137; 22:Ari5° ηPsc+1.4/-3.7 elong-144; 29:Ari5° ηPsc+1.2/-3.7 elong-152
+
+######## PAIR 1-11
+1. […] first part of the night, Venus was 1½ cubits above η Geminorum […]  ‖  [… Ni]ght of the 11th, the moon was […] in front of γ? [Virginis …] Night of the 12th?, first part of the night?, […]
+     ⟦ e MUL₂ IGI ša₂ še-pit₂ MAŠ.MAŠ 1 ½ K[UŠ₃ ...] ‖ [... G]E₆ 11 sin ina IGI DELE?# ša₂?# [IGI? AB⟧
+2. […] 3 cubits […] α Virginis. Night of the 14th, the moon was […] in front of α Lib[rae …]  ‖  […] … ½ cubit […,] the moon being ½ cubit to … [… The 14th,] moonset to sunrise: 4°, measured (despite) clouds. Night of the 1[5th,] … […]
+     ⟦ 3 KUŠ₃ GE₆ 14 sin ina IGI RIN₂ ša₂ U[LU₃ ...] ‖ [...] x# ½ KUŠ₃ sin ½ K[UŠ₃] ana# x# x# [x x 1⟧
+3. [… Venus was] 4 cubits [above] γ Geminorum; last part of the night, the moon was […] in front of δ [Scorpii …]  ‖  […] 6? fingers […] Scorpii … [… The 15th,] sunrise to moonset: 4°. Night of the 16th, sunset to moonrise: 16° 30.'; … […]
+     ⟦sin ina IGI MUL₂ MURUB₄ ša₂ SA[G GIR₂.TAB ...] ‖ [...] ša₂ GIR₂.TAB 6? SI x# x# x# x# [x 15] 4 ⟧
+4. [… Night of the 17th,] last part of the night, the moon was 3½ cubits behind θ Ophiuchi […]  ‖  […] all day, clouds crossed the sky … clouds crossed the sky, gusty south wind; in the afternoon, rain shower.
+     ⟦in ar₂ MUL₂ KUR ša₂ KIR₄ šil PA 3 ½ KUŠ₃ [...] ‖ [...] kal ME DIR AN?# DIB?# x# x# x# x# x# DIR⟧
+5. [… Mars was] 2½ cubits below α Geminorum; last part of the night, the moon was […] behind β Caprico[rni …]  ‖  […] … The 20th, in the afternoon, … Night of the 21st, last part of the night, the moon was 2 cubits behind δ Capricorni. The 21st, clouds crossed the sky.
+     ⟦ IGI 2 ½ KUŠ₃ ina ZALAG₂ sin ar₂ SI M[AŠ₂ ...] ‖ [...] x# 20 ina KIN.SIG x# x# x# x# x# x# x# G⟧
+6. [… The 2]1st, clouds crossed the sky, gusty wind. Night of the 22nd (and) the 22nd, … […]  ‖  […] the north wind blew. Night of the 20+[xth,] … cubits? …; last part of the night, the moon was 2 cubits in front of Jupiter.
+     ⟦[... 2]1 DIR AN DIB IM ŠAR₂ GE₆ 22 22 x# [...] ‖ [...] SI GIN GE₆ 20+[x] x# x# x# x# x# x# x# x⟧
+7. […] … low to the south. Around the 24th, Mercury’s [last appearance] in the ea[st, omitted …]  ‖  […] Night [… the moon was] ½ cubit …, the moon being 1? [cubit] low to the south.
+     ⟦LU₃ SIG in 24 GU₄.UD ina N[IM ŠU₂-šu₂ DIB ...] ‖ [...] GE₆ [...] x# x# x# ½ KUŠ₃ sin 1? [KUŠ₃] ⟧
+8. [… Night of the 26th, last part of the night, the moon was] 4 cubits below α Arietis, the moon being ½ [cubit to …]  ‖  [… Ni]ght of the 27th, first? part of the night, … […] moonrise to sunrise: […,] measured. Night of the 28th, first part of the night, Venus
+     ⟦L₂ ar₂ ša₂ SAG HUN 4 KUŠ₃ sin ½ [KUŠ₃ ana ...] ‖ [... G]E₆ 27 USAN?# x# [...] KUR?# muš?# GE₆ 2⟧
+9. […] at noon, locusts attacked […]  ‖  […] That [mon]th, the equi[valent was: …] 4 sūt?; dates, 1 kur 3 pān;
+     ⟦[...] AN.BAR₇ BURU₅{ha₂} ZI-a [...] ‖ [... IT]U BI KI.[LAM ...] BANLIMMU?# ZU₂ AŠ GU⟧
+10. […] … 2 sūt; sesame, … 1 sūt?; wool, […]  ‖  […] … [… Venus, in the beginn]ing of the month, was in Taurus, until the 28th, in Gemini;
+     ⟦] x# BANMIN ŠE.GIŠ.I₃ x# BAN₂? SIG₂{ha₂} [...] ‖ [...] x# x# x# [... dele-bat ina SA]G ITU ina ⟧
+11. […] the xth, Mercury’s first appearance in the east, omitted; around [the 24th, …]  ‖  [… Mercury’s] last appearance [in the ea]st, omitted […] the river level, the 1st (and) 2nd, rose 4 fingers;
+     ⟦[...] x# GU₄.UD ina NIM IGI DIB in [24 ...] ‖ [... GU₄.UD ina N]IM ŠU₂-šu₂ DIB [...] ILLU 1 ⟧
+12. […] the 12th, (the river level) receded ⅔ cubit, total: 12 was the na (gauge) […]  ‖  […] rose … cubits; total: 2 was the na (gauge) […] 5 was the na (gauge).
+     ⟦[...] 12 ⅔ KUŠ₃ LAL PAP 12 na [...] ‖ [...] x# KUŠ₃ GIN PAP 2 na [...] 5 na⟧  ===ruling on the left  ===ruling on the right
+13. […] … clouds were in the sky. Night of the 2nd, first [part of the night, …]  ‖  […] The 1st, clouds were in the sky. The 2nd, in the morning, […] in the afternoon, a little rain shower.
+     ⟦[...] x# DIR AN ZA GE₆ 2 U[SAN ...] ‖ [...] 1 DIR AN ZA 2 ina še-ri₃ [...] ina KIN.S⟧
+[SKY of the assumed month] days: 29; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: ηTau+0.2/-1.0 | αTau-1.6/+3.3  2: αTau+1.5/+3.8 | βTau-1.7/-1.2  3: ζTau+0.3/+2.8 | ηGem-1.2/+2.0
+4: μGem+1.1/+2.4 | γGem+1.7/+5.0  5: αGem-0.3/-2.3 | βGem+0.5/-1.0  6: ηCnc-1.7/+1.7 | γCnc-0.5/+0.7
+7: δCnc+2.3/+2.3 | εLeo-1.1/-2.3  8: αLeo-1.8/+2.1 | αLeo+0.1/+1.7  9: ρLeo+0.8/+2.0 | θLeo-0.5/-2.7
+10: βVir-2.7/+1.5 | βVir-1.0/+1.0  11: γVir-3.2/+0.0 | γVir-1.5/-0.4  12: γVir+2.7/-0.5 | αVir-1.7/+1.3
+13: αVir+2.7/+1.2 | αVir+4.4/+0.8  14: αLib-0.7/-0.5 | αLib+0.9/-1.0  15: δSco-2.3/-0.0 | δSco-0.6/-0.5
+16: αSco+1.0/+0.6 | αSco+2.7/+0.2  17: θOph+2.2/-1.1 | θOph+4.0/-1.5  18: θOph+8.8/-1.5 | βCap-8.7/-4.8
+19: βCap-4.0/-4.6 | βCap-2.0/-4.9  20: βCap+2.5/-4.7 | γCap-3.4/-1.7  21: δCap+0.1/-1.4 | δCap+2.3/-1.6
+22: δCap+6.4/-1.2 | βPsc-2.7/-6.5  23: βPsc+1.2/-6.0 | βPsc+3.6/-6.2  24: βPsc+7.3/-5.6 | ηPsc-7.6/-4.0
+25: ηPsc-4.0/-3.4 | ηPsc-1.5/-3.4  26: βAri-1.3/-4.3 | αAri-0.4/-5.0  27: αAri+2.9/-4.5 | ηTau-4.7/-1.7
+28: ηTau-1.5/-1.2 | ηTau+1.0/-1.2  29: αTau-0.3/+3.6 | αTau+2.2/+3.5
+Merc 1:Psc23° ηPsc-4.1/-3.5 elong-25; 8:Psc29° ηPsc-1.4/-3.7 elong-26; 15:Ari7° βAri-0.9/-5.2 elong-25; 22:Ari17° αAri+2.1/-5.6 elong-21; 29:Ari29° ηTau-2.5/-2.4 elong-15
+Ven 1:Tau28° βTau+0.1/-1.5 elong+40; 8:Gem6° ηGem-1.2/+1.6 elong+42; 15:Gem14° γGem-0.2/+4.3 elong+43; 22:Gem22° αGem-1.8/-3.3 elong+44; 29:Gem29° βGem+0.1/-1.7 elong+44
+Mars 1:Gem13° μGem+1.3/+1.1 elong+56; 8:Gem17° γGem+1.4/+3.8 elong+53; 15:Gem22° αGem-1.8/-3.9 elong+50; 22:Gem26° αGem+0.1/-3.9 elong+48; 29:Cnc0° βGem+0.6/-2.3 elong+45
+Jup 1:Psc16° ηPsc-7.1/-2.9 elong-31; 8:Psc18° ηPsc-6.4/-2.9 elong-37; 15:Psc19° ηPsc-5.7/-2.9 elong-42; 22:Psc21° ηPsc-5.1/-3.0 elong-47; 29:Psc22° ηPsc-4.4/-3.0 elong-52
+Sat 1:Leo5° αLeo-0.2/+0.4 elong+107; 8:Leo5° αLeo-0.2/+0.4 elong+100; 15:Leo5° αLeo-0.1/+0.4 elong+94; 22:Leo5° αLeo-0.0/+0.4 elong+87; 29:Leo5° αLeo+0.1/+0.4 elong+81
+-- following month:
+days: 30; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: βTau-0.5/-0.9 | ζTau+1.0/+2.5  2: ηGem+0.1/+2.3 | γGem-0.0/+4.9  3: αGem-2.0/-2.5 | αGem+0.3/-2.6
+4: βGem+2.0/-0.8 | ηCnc-1.2/+1.4  5: δCnc+0.5/+2.2 | δCnc+2.6/+2.0  6: εLeo+0.5/-2.2 | αLeo-1.7/+1.7
+7: ρLeo-1.1/+2.0 | ρLeo+0.8/+1.7  8: θLeo+1.2/-2.6 | βVir-3.0/+1.1  9: βVir+0.8/+1.1 | βVir+2.6/+0.8
+10: γVir+0.4/-0.4 | γVir+2.0/-0.7  11: αVir+0.2/+1.3 | αVir+1.8/+1.0  12: αLib-3.3/-0.4 | αLib-1.8/-0.7
+13: βLib+1.0/-4.7 | δSco-3.4/-0.2  14: δSco+1.6/-0.5 | αSco-0.2/+0.4  15: θOph-0.3/-1.0 | θOph+1.2/-1.3
+16: θOph+6.4/-1.4 | θOph+8.0/-1.7  17: βCap-6.1/-4.6 | βCap-4.5/-4.8  18: βCap+0.6/-4.7 | βCap+2.3/-4.9
+19: γCap-0.7/-1.4 | δCap+0.3/-1.6  20: δCap+5.0/-1.3 | βPsc-4.6/-6.5  21: βPsc-0.0/-6.1 | βPsc+1.9/-6.2
+22: βPsc+6.2/-5.7 | βPsc+8.2/-5.8  23: ηPsc-5.1/-3.5 | ηPsc-3.0/-3.5  24: ηPsc+0.8/-3.0 | βAri-0.3/-4.4
+25: αAri+1.7/-4.6 | αAri+3.9/-4.6  26: ηTau-2.7/-1.3 | ηTau-0.5/-1.3  27: αTau-1.6/+3.4 | αTau+0.7/+3.5
+28: βTau-1.8/-1.1 | βTau+0.5/-1.1  29: ηGem-1.3/+2.1 | μGem+0.2/+2.1  30: γGem+1.6/+5.0 | αGem-1.2/-2.7
+Merc 1:Tau1° ηTau-1.6/-2.3 elong-14; 8:Tau15° αTau+0.5/+2.5 elong-7; 15:Gem1° ζTau+0.3/+1.6 elong+2; 22:Gem16° γGem+0.5/+4.0 elong+10; 30:Cnc1° βGem+0.9/-2.1 elong+18
+Ven 1:Cnc0° βGem+0.5/-1.7 elong+44; 8:Cnc7° ηCnc-1.6/+0.6 elong+45; 15:Cnc14° δCnc+0.1/+1.2 elong+45; 22:Cnc21° δCnc+3.1/+1.0 elong+45; 30:Cnc28° εLeo+0.9/-3.6 elong+45
+Mars 1:Cnc1° βGem+0.8/-2.3 elong+45; 8:Cnc5° ηCnc-2.6/-0.0 elong+43; 15:Cnc9° ηCnc-0.7/-0.0 elong+40; 22:Cnc13° δCnc-0.2/+0.6 elong+38; 30:Cnc18° δCnc+2.0/+0.6 elong+35
+Jup 1:Psc22° ηPsc-4.4/-3.0 elong-53; 8:Psc24° ηPsc-3.8/-3.0 elong-59; 15:Psc25° ηPsc-3.2/-3.0 elong-64; 22:Psc26° ηPsc-2.7/-3.0 elong-70; 30:Psc27° ηPsc-2.2/-3.0 elong-76
+Sat 1:Leo6° αLeo+0.1/+0.4 elong+80; 8:Leo6° αLeo+0.3/+0.4 elong+74; 15:Leo6° αLeo+0.5/+0.4 elong+67; 22:Leo7° αLeo+0.8/+0.4 elong+61; 30:Leo8° αLeo+1.1/+0.4 elong+54
+
+######## PAIR 1-12
+1. [...] were in the sky, cold. Night of the 26th, beginning of the night, clouds were in the sky; last part of the night, the moon was 2 cubits in front of β Capricorni, the moon being 2 1/2 cubits [low] to the south [...]  ‖  [...] Night of the 20+[xth] ... [...]
+     ⟦I-MA]Š₂ 2 KUŠ₃ sin 2 ½ KUŠ₃ ana ULU₃ [SIG ...] ‖ [...] GE₆ 20+[x] [x x x] [...]⟧
+2. [...] last part of the night, clouds were in the sky. The 27th, cold, the west wind blew. Night of the 28th, clou[ds ... The 2]8th, moonrise to sunrise: 9° 40'; clouds, I did not [watch ...]  ‖  [... Night of the 27th, last part of the night, the moon ...] stood 1 cubit 8 fingers behind Mercury to the east. The 28th, moonrise to sunrise: [x°] 50', measured.
+     ⟦GE₆ 28 DI[R AN x 2]8 9.40 KUR DIR NU [PAP ...] ‖ [... GE₆ 27 ina ZALAG₂ sin ...] ar₂ GU₄.UD 1 K⟧
+3. [... Venus'] first appearance in the west in Aquarius; it was bright (and) high, sunset to setting of Venus: 18°; [(ideal) first appearance] on the 2[8th ...] in mi[st? ...]  ‖  [...] of the month, 2 pānu, at the end of the month, 2 pānu 2 sūtu; dates, 3 pānu 2 sūtu
+     ⟦M-a 18 na-su in 2[8 IGI ...] ina a-k[am₂? ...] ‖ [...] ITU 2(BARIG) PI ina TIL ITU 2(BARIG) 2(B⟧
+4. [...] of the month, 2 kurru; old mustard, 2 kurru 2 pānu 3 sūtu; cress, 1 pānu? [...]  ‖  [... Venus'] first appearance [in the east in] Capricorn; around the 10th, Mercury’s first appearance in the east in Capricorn; Saturn was in Sagittarius;
+     ⟦) GUR 2(BARIG) 3(BAN₂) sah-le₁₀ 1(BARIG) [...] ‖ [... dele-bat ina NIM ina MA]Š₂ IGI in 10 GU₄.⟧
+5. [... sunset to setting of Ve]nus: [18°]; (ideal) first appearance on the 28th; Mercury was in Capricorn; on the 8th, [...]  ‖  [...]
+     ⟦18 na-s]u in 28 IGI GU₄.UD ina MAŠ₂ in 8 [...] ‖ [...] ($___$)⟧  ===ruling on the left  ===ruling on the right
+6. [Month XI, the 1st (of which followed the 30th of the preceding month), ... Night] of the 4th, beginning of the night, the moon was [...] in front of β Arietis [...]  ‖  [Month XI, ... Night of the 4th, beginn]ing of the night, the moon was 1 1/2 cubits behind α Arietis.
+     ⟦GE₆ sin ina IGI MUL₂-IGI-ša₂-SAG-HUN [N N ...] ‖ [ZIZ₂ ... GE₆ 4 SA]G GE₆ sin ar₂ MUL₂-ar₂-ša₂-⟧
+7. [...] much? [...] lightning flashed, the south wind blew, rain show[er ...]  ‖  [... Night of the 6th, beg]inning of the night, the moon was 3 cubits above α Tauri.
+     ⟦MAH?# NIM.GIR₂ NIM.GIR₂ ULU₃ GIN AN UTA[H ...] ‖ [... GE₆ 6 S]AG GE₆ sin e is-le₁₀ 3 KUŠ₃⟧
+8. [... clouds] were in the sky, the south wind blew. Night of the 8th, beginning [of the night, ...]  ‖  [... clou]ds were in the sky. Night of the 9th, beginning of the night, the moon was
+     ⟦[... DIR] AN ZA ULU₃ GIN GE₆ 8 SAG [GE₆ ...] ‖ [... DI]R AN ZA GE₆ 9 SAG GE₆ sin⟧
+9. [...] ... [...]  ‖  [...] very overcast. The 10th, very overcast. Night of the 11th, beginning of the night, the moon was
+     ⟦[...] ... [...] ‖ [...] ŠU₂.ŠU₂ 10 ŠU₂.ŠU₂ GE₆ 11 SAG GE₆ sin⟧
+[SKY of the assumed month] days: 30; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: δCap+1.8/+2.7 | δCap+5.2/+2.8  2: βPsc-4.0/-2.2 | βPsc-0.6/-2.2  3: βPsc+1.7/-2.0 | βPsc+5.1/-2.1
+4: βPsc+7.6/-1.9 | ηPsc-6.5/-0.4  5: ηPsc-3.8/-0.3 | ηPsc-0.6/-0.5  6: βAri-1.0/-1.9 | αAri+0.5/-2.9
+7: αAri+3.6/-2.9 | ηTau-3.6/-0.5  8: ηTau-0.3/-0.5 | αTau-1.8/+3.4  9: αTau+1.8/+3.2 | βTau-1.2/-2.1
+10: ζTau+1.6/+1.2 | ηGem+0.3/+0.2  11: γGem+1.8/+2.7 | αGem-0.7/-5.4  12: βGem+2.0/-4.0 | θCnc-1.0/-1.0
+13: δCnc+1.9/-1.6 | εLeo-1.0/-6.3  14: αLeo-1.0/-2.2 | ρLeo-1.5/-2.3  15: θLeo-0.4/-6.7 | θLeo+2.0/-6.9
+16: βVir+0.1/-2.7 | βVir+2.4/-2.9  17: γVir+0.1/-3.8 | γVir+2.4/-3.9  18: αVir+0.1/-1.4 | αVir+2.4/-1.5
+19: αLib-3.7/-2.3 | αLib-1.3/-2.4  20: βLib+0.0/-5.7 | δSco-3.5/-1.0  21: δSco-0.5/-0.5 | αSco-1.2/+0.6
+22: αSco+1.6/+1.1 | θOph-1.0/-0.2  23: θOph+1.7/+0.3 | θOph+4.4/+0.3  24: θOph+7.0/+0.8 | θOph+9.7/+0.8
+25: βCap-7.1/-1.7 | βCap-4.2/-1.6  26: βCap-1.8/-1.2 | βCap+1.2/-1.2  27: βCap+3.6/-0.8 | γCap-1.3/+2.4
+28: δCap+0.3/+2.7 | δCap+3.5/+2.6  29: βPsc-5.5/-2.2 | βPsc-2.2/-2.3  30: βPsc+0.2/-2.0 | βPsc+3.6/-2.2
+Merc 1:Cap26° γCap-0.6/+2.6 elong+3; 8:Cap18° βCap+3.7/-0.6 elong-11; 15:Cap15° βCap+2.5/-1.1 elong-21; 22:Cap17° βCap+3.7/-1.7 elong-26; 30:Cap24° γCap-1.1/+0.9 elong-27
+Ven 1:Cap25° γCap-0.8/+4.1 elong+3; 8:Cap21° γCap-2.9/+4.5 elong-8; 15:Cap18° βCap+3.7/+1.3 elong-19; 22:Cap16° βCap+3.2/+1.1 elong-27; 30:Cap17° βCap+3.6/+0.7 elong-34
+Mars 1:Ari8° βAri-0.6/-3.7 elong+76; 8:Ari12° αAri-0.3/-4.3 elong+73; 15:Ari17° αAri+1.7/-4.3 elong+70; 22:Ari21° αAri+3.7/-4.3 elong+68; 30:Ari26° ηTau-4.2/-1.4 elong+65
+Jup 1:Cap14° βCap+2.0/-2.4 elong-9; 8:Cap15° βCap+2.7/-2.4 elong-14; 15:Cap17° βCap+3.5/-2.4 elong-20; 22:Cap18° γCap-3.8/+0.9 elong-25; 30:Cap20° γCap-3.0/+0.9 elong-31
+Sat 1:Sgr6° θOph+4.2/+1.4 elong-46; 8:Sgr6° θOph+4.5/+1.4 elong-53; 15:Sgr7° θOph+4.7/+1.4 elong-59; 22:Sgr8° θOph+5.0/+1.4 elong-66; 30:Sgr8° θOph+5.2/+1.4 elong-73
+-- following month:
+days: 30; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: βPsc+6.1/-2.0 | ηPsc-7.9/-0.4  2: ηPsc-5.3/-0.3 | ηPsc-2.0/-0.6  3: ηPsc+0.8/-0.4 | βAri+0.8/-2.3
+4: αAri+2.1/-2.9 | ηTau-4.9/-0.5  5: ηTau-1.8/-0.5 | ηTau+1.3/-1.0  6: αTau+0.1/+3.3 | βTau-2.7/-2.1
+7: ζTau-0.2/+1.3 | ηGem-1.4/+0.2  8: γGem-0.2/+2.8 | γGem+2.5/+2.3  9: βGem-0.2/-3.9 | θCnc-3.2/-1.0
+10: δCnc-0.5/-1.4 | δCnc+1.9/-1.9  11: εLeo+0.7/-6.2 | αLeo-1.2/-2.4  12: ρLeo+0.2/-2.2 | θLeo-0.8/-6.9
+13: βVir-2.5/-2.6 | βVir-0.4/-2.9  14: γVir-2.4/-3.7 | γVir-0.3/-3.9  15: αVir-2.2/-1.4 | αVir-0.2/-1.6
+16: αVir+3.8/-1.1 | αLib-3.8/-2.4  17: αLib+0.0/-2.0 | βLib+0.1/-5.8  18: δSco-2.2/-0.5 | δSco-0.2/-0.6
+19: αSco+0.0/+1.1 | αSco+2.1/+1.0  20: θOph+0.2/+0.3 | θOph+2.3/+0.2  21: θOph+5.5/+0.8 | θOph+7.8/+0.7
+22: βCap-8.6/-1.7 | βCap-6.2/-1.7  23: βCap-3.3/-1.2 | βCap-0.8/-1.3  24: βCap+2.1/-0.8 | γCap-3.3/+2.3
+25: γCap-0.5/+2.8 | δCap+1.4/+2.6  26: δCap+4.2/+3.0 | βPsc-4.3/-2.3  27: βPsc-1.5/-2.0 | βPsc+1.5/-2.2
+28: βPsc+4.3/-1.9 | βPsc+7.4/-2.2  29: ηPsc-7.1/-0.2 | ηPsc-3.9/-0.6  30: ηPsc-0.9/-0.4 | βAri-1.0/-2.3
+Merc 1:Cap25° γCap-0.6/+0.8 elong-27; 8:Aqr4° δCap+2.5/+0.3 elong-26; 15:Aqr14° βPsc-4.4/-5.1 elong-23; 22:Aqr25° βPsc+0.7/-5.2 elong-18; 30:Psc9° βPsc+7.2/-5.1 elong-12
+Ven 1:Cap17° βCap+3.7/+0.7 elong-35; 8:Cap20° γCap-3.0/+3.5 elong-39; 15:Cap24° γCap-1.2/+3.1 elong-42; 22:Cap29° δCap+0.3/+2.6 elong-44; 30:Aqr6° δCap+3.3/+2.1 elong-45
+Mars 1:Ari27° ηTau-3.9/-1.4 elong+64; 8:Tau1° ηTau-2.0/-1.4 elong+62; 15:Tau5° ηTau+0.0/-1.4 elong+59; 22:Tau10° ηTau+2.0/-1.4 elong+57; 30:Tau15° αTau-0.1/+3.0 elong+54
+Jup 1:Cap20° γCap-2.9/+0.9 elong-32; 8:Cap22° γCap-2.2/+0.9 elong-37; 15:Cap23° γCap-1.6/+0.8 elong-43; 22:Cap25° γCap-0.9/+0.8 elong-48; 30:Cap26° γCap-0.2/+0.8 elong-55
+Sat 1:Sgr8° θOph+5.2/+1.4 elong-74; 8:Sgr8° θOph+5.4/+1.4 elong-81; 15:Sgr9° θOph+5.5/+1.4 elong-88; 22:Sgr9° θOph+5.6/+1.4 elong-94; 30:Sgr9° θOph+5.7/+1.4 elong-102
+
+######## PAIR 1-13
+1. [... Night of the 24th, last part of the night, the moon was ... ε Leonis, the moon being ...] low [to the south.] Night of the 25th, last part of the night, the moon was 1 cubit in front of ρ Leonis, the m[oon ...]  ‖  […] … 19th? … [from] its first to its last appearance not […]
+     ⟦MUL₂-TUR-ša₂-4-KUŠ₃-ar₂-LUGAL 1 KUŠ₃ si[n ...] ‖ [...] x# 19?# x# [TA] IGI-šu₂ EN ŠU₂-šu₂ N[U .⟧  ===ruling on the right
+2. [... Night of the 27th, ...] crossed?; last part of the night, Venus was 4 fingers below α Leonis. The 27th, moonrise to sunrise: 10º 20'; dense mist, when I watched I did not see it [...]  ‖  [… Night of the x]+1st, the moon was 1 ½ cubits above α Librae. Night of the 3rd, the m[oon …]
+     ⟦ 27 10.20 KUR a-kam₂ KALAG ki PAP NU IGI [...] ‖ [... GE₆ x]+1 sin e RIN₂ ša₂ ULU₃ 1 ½ KUŠ₃ GE₆⟧
+3. [...] the 3rd, Mercury’s first appearance in the west in Virgo; around the 18th, Mercury’s last appearance in the west in Virgo; from its first appearance [...]  ‖  […] 2 fingers above α Leonis. Night of the 5th, the moon was […] in front of θ Ophi[uchi …]
+     ⟦ GU₄.UD ina ŠU₂ ina ABSIN ŠU₂ TA IGI-[šu₂ ...] ‖ [...] e LUGAL 2 U GE₆ 5 sin ina IGI MUL₂ KUR [⟧  ===ruling on the left
+4. [Month VI, (the 1st of which was identical with) the 30th (of the preceding month) ...] measured (despite) mist. The 1st, Jupiter’s first appearance in Virgo, rising of Jupiter to sunrise: 12º 30'; [(ideal) first appearance] on the 28th of month V [...]  ‖  […] (the moon) stood 2 ½ cubits behind Mars to the east, the moon being 1 ½ cubits […]
+     ⟦a ABSIN IGI 12.30 na-su in 28 ša₂ N[E IGI ...] ‖ [...] ar₂ AN 2 ½ KUŠ₃ ana NIM GUB sin 1 ½ KUŠ₃⟧
+5. [... Mars ...] became stationary [in ...] Aquarius. Night of the 4th, beginning of the night, the moon was 1 cubit in front of α Scorpii, the moon being 4 cubits [high to the north ...]  ‖  […] The 15th, […] 3° […] Night of the 10+xth, last part of the night, the moon was […] below … […]
+     ⟦ina IGI SI₄ 1 KUŠ₃ sin 4 KUŠ₃ ana [SI NIM ...] ‖ [...] 15 3.x# [x] GE₆# 10+x# ina ZALAG₂ sin SI⟧
+[SKY of the assumed month] days: 29; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: γVir+0.2/-1.7 | γVir+2.6/-1.3  2: αVir-0.3/+1.1 | αVir+2.0/+1.4  3: αLib-4.5/+0.4 | αLib-2.3/+0.7
+4: αLib+0.9/+0.8 | βLib+1.1/-2.6  5: βSco-1.9/+0.9 | βSco+0.1/+1.2  6: αSco+0.6/+3.7 | θOph-2.8/+2.7
+7: θOph+0.7/+2.7 | θOph+2.6/+2.9  8: θOph+6.3/+2.8 | θOph+8.0/+2.9  9: βCap-7.4/-0.1 | βCap-5.7/-0.0
+10: βCap-1.6/-0.3 | βCap+0.0/-0.2  11: βCap+4.3/-0.5 | γCap-2.1/+2.8  12: δCap+1.7/+2.3 | δCap+3.3/+2.4
+13: βPsc-3.5/-3.3 | βPsc-1.9/-3.3  14: βPsc+3.0/-3.9 | βPsc+4.6/-3.8  15: ηPsc-7.8/-2.7 | ηPsc-6.1/-2.7
+16: ηPsc-1.2/-3.3 | ηPsc+0.6/-3.3  17: αAri+0.5/-6.0 | αAri+2.4/-6.0  18: ηTau-3.0/-3.7 | ηTau-1.0/-3.7
+19: αTau-0.9/+0.2 | αTau+1.2/+0.3  20: ζTau-1.3/-1.5 | ζTau+1.0/-1.4  21: μGem+0.3/-2.3 | γGem+0.9/+0.6
+22: αGem-0.3/-7.2 | βGem+0.7/-5.4  23: θCnc-1.2/-2.1 | δCnc-0.0/-2.3  24: εLeo-2.0/-6.6 | εLeo+0.6/-6.3
+25: αLeo-0.3/-2.1 | ρLeo-0.6/-1.6  26: θLeo-0.6/-5.9 | θLeo+2.1/-5.5  27: βVir-0.9/-1.3 | βVir+1.7/-0.9
+28: γVir-1.6/-1.8 | γVir+1.1/-1.4  29: αVir-2.1/+0.9 | αVir+0.5/+1.3
+Merc 1:Vir9° βVir+3.3/-0.2 elong+19; 8:Vir19° γVir+1.6/-1.7 elong+22; 15:Vir28° αVir-0.3/+0.1 elong+25; 22:Lib6° αVir+3.2/-0.3 elong+26; 29:Lib12° αLib-3.9/-1.7 elong+24
+Ven 1:Cnc5° θCnc-2.4/-0.4 elong-45; 8:Cnc13° δCnc-0.2/-0.6 elong-44; 15:Cnc21° δCnc+3.3/-0.4 elong-43; 22:Cnc29° αLeo-2.7/-0.4 elong-42; 29:Leo7° αLeo+1.0/-0.2 elong-40
+Mars 1:Aqr24° βPsc-0.1/-7.1 elong-176; 8:Aqr22° βPsc-0.9/-7.0 elong+175; 15:Aqr20° βPsc-1.7/-6.9 elong+166; 22:Aqr19° βPsc-2.3/-6.7 elong+158; 29:Aqr18° βPsc-2.7/-6.4 elong+151
+Jup 1:Vir1° βVir-0.6/+0.2 elong+11; 8:Vir2° βVir+0.1/+0.2 elong+5; 15:Vir4° βVir+0.8/+0.2 elong+0; 22:Vir5° βVir+1.5/+0.2 elong-5; 29:Vir7° βVir+2.2/+0.2 elong-11
+Sat 1:Leo10° ρLeo-0.6/+0.5 elong-10; 8:Leo11° ρLeo-0.2/+0.5 elong-16; 15:Leo12° ρLeo+0.2/+0.5 elong-22; 22:Leo13° ρLeo+0.6/+0.5 elong-28; 29:Leo14° ρLeo+0.9/+0.5 elong-34
+-- following month:
+days: 30; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: αVir+3.3/+1.4 | αLib-3.8/+0.7  2: αLib-0.9/+0.7 | βLib-0.3/-2.6  3: βLib+2.6/-2.6 | βSco-1.3/+1.1
+4: βSco+1.7/+1.1 | αSco+1.0/+3.9  5: θOph-1.2/+2.6 | θOph+1.1/+2.9  6: θOph+4.2/+2.7 | θOph+6.4/+3.0
+7: βCap-9.6/-0.1 | βCap-7.5/+0.1  8: βCap-4.0/-0.2 | βCap-1.9/-0.0  9: βCap+1.8/-0.4 | βCap+3.8/-0.3
+10: γCap-0.3/+2.6 | δCap+0.9/+2.6  11: δCap+5.0/+2.1 | βPsc-4.5/-3.0  12: βPsc-0.1/-3.6 | βPsc+1.8/-3.5
+13: βPsc+6.4/-4.2 | ηPsc-9.0/-2.4  14: ηPsc-4.2/-3.0 | ηPsc-2.3/-3.0  15: βAri-0.7/-5.1 | αAri-0.3/-5.7
+16: αAri+4.5/-6.3 | ηTau-3.6/-3.5  17: ηTau+1.2/-4.0 | αTau-1.1/+0.4  18: αTau+3.5/+0.0 | ζTau-1.1/-1.3
+19: ηGem-0.7/-2.2 | γGem-0.9/+0.7  20: γGem+3.2/+0.5 | βGem-1.0/-5.4  21: θCnc-2.6/-2.2 | θCnc-0.2/-1.8
+22: δCnc+2.1/-2.3 | εLeo-0.8/-6.3  23: αLeo-1.7/-2.2 | αLeo+1.0/-1.8  24: ρLeo+1.2/-1.6 | θLeo+0.7/-5.5
+25: βVir-2.4/-1.4 | βVir+0.4/-0.9  26: βVir+3.2/-0.9 | γVir-0.3/-1.5  27: γVir+2.4/-1.4 | αVir-0.9/+1.2
+28: αVir+1.8/+1.3 | αVir+4.6/+1.7  29: αLib-2.5/+0.6 | αLib+0.3/+1.0  30: βLib+0.9/-2.7 | βSco-2.5/+1.1
+Merc 1:Lib12° αLib-3.7/-1.8 elong+24; 8:Lib13° αLib-3.3/-1.8 elong+18; 15:Lib7° αVir+3.8/-0.1 elong+5; 22:Vir29° αVir-0.0/+1.0 elong-10; 30:Vir29° αVir+0.0/+1.8 elong-18
+Ven 1:Leo8° ρLeo-1.4/+0.0 elong-40; 8:Leo16° θLeo-0.8/-4.2 elong-39; 15:Leo25° βVir-3.1/+0.1 elong-38; 22:Vir3° βVir+0.8/+0.2 elong-36; 30:Vir13° γVir-1.0/-0.7 elong-34
+Mars 1:Aqr18° βPsc-2.7/-6.4 elong+149; 8:Aqr18° βPsc-2.7/-6.2 elong+142; 15:Aqr18° βPsc-2.5/-5.9 elong+136; 22:Aqr20° βPsc-1.9/-5.7 elong+130; 30:Aqr22° βPsc-1.0/-5.4 elong+124
+Jup 1:Vir7° βVir+2.3/+0.2 elong-11; 8:Vir8° βVir+3.0/+0.2 elong-17; 15:Vir10° γVir-2.6/-0.8 elong-22; 22:Vir11° γVir-1.9/-0.8 elong-28; 30:Vir13° γVir-1.2/-0.8 elong-34
+Sat 1:Leo14° ρLeo+1.0/+0.5 elong-35; 8:Leo15° ρLeo+1.3/+0.5 elong-41; 15:Leo15° ρLeo+1.7/+0.5 elong-47; 22:Leo16° ρLeo+2.0/+0.6 elong-53; 30:Leo17° θLeo-0.9/-3.8 elong-61
+
+######## PAIR 1-14
+1. dense fog. Night of the 26th, last part of the night, the moon was [x]+1/2 cubit ~~ ack to the west. Night of the 27th, last part of the night, the moon was 2 cubits behind α Scorpii. The 27th, Mercury’s [last appearance] in the east in [Sagittarius ...]  ‖  […] … Night? of the 5th?, […]
+     ⟦sin ½ KUŠ₃ ana ŠU₂ LAL GE₆ 27 [...] ‖ [...] x# x# x# x# x# GE₆?# 5?# [...]⟧
+2. the sun was surrounded by a halo. The 27th?, moonrise to sunrise: 12° 50'; cloud ~~ lightning flashed, thunder, thick rain, PISAN DIB. Night of the 29th (and) the 29th, very overcast. That month, the equivalent (for 1 shekel of silver was): barley, [...]  ‖  [… the co]ld became severe. Night of the 7th, clouds crossed the sky […]
+     ⟦GIR₂ GIR₂ GU₃ U AN kab-bar PISAN DI[B ...] ‖ [... ŠE]D₇ šir GE₆ 7 DIR AN DIB [...]⟧
+3. mustard?, 1 kurru? 2 pānu 4 sūtu; cress, 2 pānu; sesame, 1 pānu; wool, 4 minas. At that time, Jupiter was in Aquarius; around the 22nd, Venus’ first appearance in the west in the beginning of Sagittarius; ar[ound ...]  ‖  […] The 10th, very overcast. Night of the 11th, beginning of the night, the moon was […] behind […]
+     ⟦ MA.NA i-nu-šu₂ MUL₂.BABBAR ina GU i[n 22 ...] ‖ [...] 10 ŠU₂.ŠU₂ GE₆ 11 SAG GE₆ sin ar₂ [...]⟧  ===ruling on the left
+4. Month IX, the 1st (of which followed the 30th of the preceding month), sunset to moonset: 16° 10'; clouds, I did not watch; very overcast. Night of the 2nd, the moon [...]  ‖  [… the moon was] 3 cubits […,] the moon having passed ½ cubit to the east. The 12th, […]
+     ⟦ 1 16.10 na DIR NU PAP ŠU₂.ŠU₂ GE₆ 2 sin [...] ‖ [...] 3 KUŠ₃ sin ½ KUŠ₃ ana NIM DIB 12 [...]⟧
+5. stood to the east. Night of the 5th, very overcast. Night of the 6th (and) the 6th, very overcast [... Night of the 8th, beginning of the night, the moon was] 5 cubits [below]  ‖  […] was surrounded by a halo. The 13th, clouds were in the sky; the sun [was surrounded] by a halo […]
+     ⟦U₂ GE₆ 6 6 ŠU₂.ŠU₂ [... GE₆ 8 SAG GE₆ sin SIG] ‖ [...] TUR₃ NIGIN 13 DIR AN ZA šamaš₂ TU[R₃ NIG⟧
+6. α Arietis, the moon being 1/2 cubit back to the west. Night of the 9th, [... Night of the 11th, beginning of the night, the moon was]  ‖  [… NIght of the 1]5th?, sunset to moonrise: 2° 20.'; last part of the night, the moon was […] below α Leonis […]
+     ⟦Š₃ ana ŠU₂ LAL GE₆ 9# [... GE₆ 11 SAG GE₆ sin] ‖ [... GE₆ 1]5?# 2.20 GE₆ ina ZALAG₂ sin SIG LUG⟧
+[SKY of the assumed month] days: 30; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: θOph+1.4/+2.5 | θOph+4.6/+2.6  2: θOph+7.1/+2.2 | βCap-9.1/-0.6  3: βCap-6.5/-1.0 | βCap-3.4/-1.0
+4: βCap-0.7/-1.4 | βCap+2.4/-1.4  5: γCap-2.7/+1.4 | γCap+0.3/+1.3  6: δCap+2.6/+0.8 | δCap+5.5/+0.7
+7: βPsc-2.6/-4.9 | βPsc+0.2/-4.9  8: βPsc+3.7/-5.5 | βPsc+6.5/-5.4  9: ηPsc-7.1/-4.2 | ηPsc-4.4/-4.1
+10: ηPsc-0.5/-4.6 | βAri-1.1/-5.9  11: αAri+1.4/-7.0 | αAri+3.9/-6.8  12: ηTau-2.0/-4.4 | ηTau+0.5/-4.1
+13: αTau+0.4/-0.0 | αTau+2.8/+0.2  14: ζTau+0.3/-1.3 | ηGem-1.3/-1.6  15: γGem+0.3/+1.1 | γGem+2.6/+1.4
+16: βGem+0.1/-4.6 | θCnc-3.1/-0.9  17: γCnc-0.1/-2.6 | δCnc+1.7/-0.8  18: εLeo-0.1/-5.0 | αLeo-2.0/-0.5
+19: ρLeo-1.5/-0.2 | ρLeo+0.9/+0.2  20: θLeo+0.9/-4.1 | βVir-2.7/+0.4  21: βVir+0.3/+0.5 | βVir+2.9/+0.8
+22: γVir-0.6/-0.2 | γVir+2.1/+0.2  23: αVir-1.3/+2.4 | αVir+1.4/+2.7  24: αVir+4.0/+2.6 | αLib-2.8/+1.8
+25: αLib-0.3/+1.7 | βLib+0.8/-1.8  26: βSco-3.1/+1.5 | βSco+0.0/+1.6  27: αSco-0.6/+4.0 | θOph-2.6/+2.8
+28: θOph-0.3/+2.6 | θOph+3.0/+2.6  29: θOph+5.4/+2.4 | θOph+8.8/+2.3  30: βCap-8.2/-0.9 | βCap-4.7/-1.0
+Merc 1:Lib25° βLib+0.4/-2.9 elong-20; 8:Sco4° βSco-1.9/+0.2 elong-19; 15:Sco14° αSco-0.3/+2.4 elong-16; 22:Sco24° θOph-0.8/+0.7 elong-13; 30:Sgr6° θOph+4.8/+0.3 elong-9
+Ven 1:Sco20° αSco+2.4/+2.0 elong+5; 8:Sco29° θOph+1.1/+0.6 elong+6; 15:Sgr8° θOph+5.1/+0.5 elong+8; 22:Sgr17° θOph+9.1/+0.4 elong+10; 30:Sgr27° βCap-5.7/-2.6 elong+12
+Mars 1:Leo25° βVir-3.0/+0.6 elong-81; 8:Leo28° βVir-1.5/+0.7 elong-84; 15:Vir2° βVir-0.1/+0.7 elong-88; 22:Vir5° βVir+1.3/+0.8 elong-92; 30:Vir8° βVir+2.8/+0.9 elong-97
+Jup 1:Aqr6° δCap+3.3/+0.5 elong+80; 8:Aqr7° δCap+3.7/+0.5 elong+74; 15:Aqr8° δCap+4.2/+0.5 elong+68; 22:Aqr9° δCap+4.7/+0.5 elong+62; 30:Aqr10° δCap+5.4/+0.5 elong+55
+Sat 1:Lib14° αLib-2.8/+0.8 elong-31; 8:Lib15° αLib-2.5/+0.8 elong-38; 15:Lib16° αLib-2.1/+0.8 elong-44; 22:Lib16° αLib-1.9/+0.8 elong-51; 30:Lib17° αLib-1.5/+0.8 elong-58
+-- following month:
+days: 30; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: βCap-2.3/-1.3 | βCap+1.2/-1.4  2: βCap+3.7/-1.8 | γCap-0.8/+1.3  3: δCap+1.0/+0.9 | δCap+4.5/+0.7
+4: βPsc-4.2/-4.8 | βPsc-0.9/-5.0  5: βPsc+2.1/-5.4 | βPsc+5.3/-5.5  6: ηPsc-8.9/-4.1 | ηPsc-5.7/-4.2
+7: ηPsc-2.4/-4.5 | ηPsc+0.6/-4.6  8: βAri+0.9/-6.3 | αAri+2.1/-6.9  9: ηTau-4.3/-4.3 | ηTau-1.6/-4.2
+10: αTau-2.2/-0.1 | αTau+0.4/+0.1  11: ζTau-2.4/-1.3 | ζTau+0.1/-1.1  12: ηGem+0.2/-1.7 | γGem+0.0/+1.2
+13: αGem-1.0/-6.3 | βGem-0.2/-4.5  14: θCnc-1.8/-0.9 | θCnc+0.5/-0.6  15: δCnc+3.0/-0.8 | εLeo-0.2/-4.9
+16: αLeo-0.7/-0.4 | ρLeo-1.4/+0.0  17: ρLeo+2.1/+0.3 | θLeo+1.2/-3.8  18: βVir-1.5/+0.5 | βVir+0.8/+0.7
+19: γVir-2.3/-0.2 | γVir+0.1/+0.1  20: γVir+3.1/+0.2 | αVir-0.5/+2.6  21: αVir+2.3/+2.7 | αLib-4.7/+1.7
+22: αLib-2.0/+1.8 | αLib+0.8/+1.9  23: βLib+1.4/-1.8 | βSco-1.9/+1.6  24: βSco+0.6/+1.6 | αSco+0.6/+4.1
+25: θOph-2.2/+2.8 | θOph+1.0/+2.7  26: θOph+3.4/+2.5 | θOph+6.8/+2.4  27: θOph+9.2/+2.2 | βCap-6.7/-0.9
+28: βCap-4.3/-1.1 | βCap-0.7/-1.4  29: βCap+1.7/-1.6 | γCap-2.6/+1.4  30: γCap-0.1/+1.1 | δCap+2.8/+0.7
+Merc 1:Sgr8° θOph+5.5/+0.3 elong-8; 8:Sgr19° βCap-8.8/-2.9 elong-4; 15:Cap1° βCap-4.0/-3.1 elong+0; 22:Cap12° βCap+1.4/-3.1 elong+5; 30:Cap27° γCap-0.2/+0.3 elong+11
+Ven 1:Sgr28° βCap-5.2/-2.6 elong+12; 8:Cap7° βCap-1.2/-2.7 elong+13; 15:Cap15° βCap+2.8/-2.8 elong+15; 22:Cap24° γCap-1.2/+0.4 elong+17; 30:Aqr4° δCap+2.5/+0.3 elong+19
+Mars 1:Vir8° βVir+2.9/+0.9 elong-98; 8:Vir11° γVir-2.2/-0.1 elong-103; 15:Vir13° γVir-1.2/-0.0 elong-108; 22:Vir15° γVir-0.4/+0.1 elong-113; 30:Vir16° γVir+0.3/+0.2 elong-119
+Jup 1:Aqr11° δCap+5.4/+0.5 elong+55; 8:Aqr12° δCap+6.1/+0.5 elong+49; 15:Aqr13° βPsc-4.7/-4.6 elong+43; 22:Aqr15° βPsc-4.1/-4.6 elong+37; 30:Aqr17° βPsc-3.3/-4.6 elong+31
+Sat 1:Lib17° αLib-1.5/+0.8 elong-59; 8:Lib18° αLib-1.3/+0.9 elong-66; 15:Lib18° αLib-1.1/+0.9 elong-72; 22:Lib18° αLib-0.9/+0.9 elong-79; 30:Lib19° αLib-0.7/+0.9 elong-87
+
+######## PAIR 1-15
+1. That month, from the 6th to the 20th, the ri[ver level ...] rose 1/2 cubit [... the bri]dge of the pitqu next to the temple Egišhurankia. From the 15th? [...]  ‖  […] … […]
+     ⟦qu ša₂ DA E₂.GIŠ.HUR.AN.KI.A GIN TA 15?# [...] ‖ [...] x# [...]⟧
+2. next to the temple Egišhurankia, ... the debris of Esangil was removed to the west bank [...]  ‖  […]
+     ⟦₂ a-<na?> BAL.RI? {d}UTU.ŠU₂ id-de-ku-u₂ [...] ‖ [...]⟧  ===ruling on the left  ===ruling on the right
+3. [Month VI, the 1st (of which followed the 30th of the preceding month), sunset t ~~ the moon was 2/3 cubit below α Librae, the moon having passed 8 fingers to the east, it [stood] 2 cubits 8 cubits (error for: fingers) in front of Venus to the we[st ...]  ‖  [… the ea]st? wind blew. Night of the 4th, beginning [of the night, …]
+     ⟦ IGI dele-bat 2 KUŠ₃ 8 KUŠ₃! ana Š[U₂ GUB ...] ‖ [... K]UR? GIN GE₆ 4 SAG# [GE₆ ...]⟧
+4. [Night of the 5th, beginn]ing of the night, the moon was 3 fingers above α Scorpii. The 5th, gusty north wind. Night of the 6th, beginning of the night, the moon was 1 2/3 cubits behind θ Ophiuchi; last part of the night, Mars was [... above α Leonis ...]  ‖  [… Mars was] 6 fingers above α Leonis, Mars being 2 fingers to […]
+     ⟦ah-PA 1 ⅔ KUŠ₃ ina ZALAG₂ AN [e LUGAL N N ...] ‖ [...] e LUGAL 6 SI AN 2 SI ana? [...]⟧
+5. [the sun?] set? in mist. The 8th, Jupiter’s first appearance in Virgo; rising of ~~ (error for: west) in Virgo (error for: Libra); it was small, sunset to setting of Mercury: 11°. Night of the 9th, beginning of the ni[ght, the moon was ... β Capricorni.]  ‖  [… beginning of the ni]ght, the moon was 1 cubit in front of β Capricorni. The 11th, […]
+     ⟦ na-su GE₆ 9 SAG G[E₆ sin ... SI-MAŠ₂ N N ...] ‖ [... SAG G]E₆ sin ina IGI SI MAŠ₂ 1 KUŠ₃ 11 [.⟧
+6. [Night] of the 12th, first part of the night, Venus was 2 cubits below β Scorpii. Night of the 13th, first part of the night, Venus was 14 fin[gers] below δ Scorpii [...]  ‖  […] The 13th, moonset to sunrise: 7° 30.'. Night of the 14th, moonrise to sunset: 1° […]
+     ⟦G MUL₂-MURUB₄-ša₂-SAG.KI-GIR₂.TAB 14# S[I ...] ‖ [...] 13 7.30 ŠU₂ GE₆ 14 1 ME [...]⟧
+7. Night of the 15th, sunset to moonrise: 7°; last part of the night, the moon was 4 cubits below β Arietis. Night of the 16th, last part of the night, Mars was [...] above ρ Leonis [...]  ‖  […] 8 fingers […] Night of the 17th, last part of the night, the moon was […] behind […]
+     ⟦₂ AN e MUL₂-TUR-ša₂-4-KUŠ₃-ar₂-LUGAL [N N ...] ‖ [...] 8 SI GE₆ 17 ina ZALAG₂ sin ar₂ [...]⟧
+8. Night of the 18th, last part of the night, the moon was 1 cubit 4 fingers in front of β Tauri. Night of the 19th, last part of the night, the moon was 2 1/2 cubits above η Geminorum, the moon being 1/2 cubit [back] to the west [...]  ‖  […] x fingers […] Night of the 20th, last part of the night, the moon was […] in front of […]
+     ⟦MAŠ.MAŠ 2 ½ KUŠ₃ sin ½ KUŠ₃ ana ŠU₂# [LAL ...] ‖ [...] x# U GE₆ 20 ina ZALAG₂ sin ina IGI [...]⟧
+9. Night of the 21st, first part of the night, Venus was 6 fingers above α Scorpii, ~~ f the 22nd, last part of the night, the moon was 2 cubits behind ... Cancri; Jupiter was [...] behind β Virginis. Night of the 23rd, last part of the night, the moon was]  ‖  […] 2 ½ cubits [… ε?] Leonis. Night of the 20+[xth, …]
+     ⟦ GIR₃-ar₂-ša₂-U[R.A N N GE₆ 23 ina ZALAG₂ sin] ‖ [... SA]G? A 2 ½ KUŠ₃ GE₆ 20+[x ...]⟧
+10. 2 cubits in front of α Leonis, 1 2/3 cubits above Saturn. Night of the 24th, last part of the night, the moon stood 1 1/2 cubits in front of Mars to the west. Night of the 26th, last part of the night, the moon was 2/3 cubit above Jupiter, [...]  ‖  […] 1 ½ [cubits …] α Scorpii […]
+     ⟦₆ 26 ina ZALAG₂ sin e MUL₂.BABBAR ⅔ KUŠ₃ [...] ‖ [...] x# SI₄ 1 ½ [KUŠ₃ ...]⟧
+[SKY of the assumed month] days: 30; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: αVir-0.6/+1.0 | αVir+1.8/+1.1  2: αVir+4.7/+0.5 | αLib-2.5/-0.6  3: αLib+0.4/-1.1 | βLib+0.8/-4.7
+4: δSco-2.1/-0.5 | δSco+0.2/-0.4  5: αSco+0.2/+0.2 | αSco+2.4/+0.3  6: θOph+0.5/-1.4 | θOph+2.7/-1.3
+7: θOph+6.3/-1.8 | θOph+8.4/-1.5  8: βCap-7.2/-4.9 | βCap-5.1/-4.6  9: βCap-1.0/-5.0 | βCap+1.0/-4.7
+10: γCap-2.7/-1.7 | γCap-0.7/-1.3  11: δCap+3.1/-1.6 | δCap+5.0/-1.2  12: βPsc-1.6/-6.4 | βPsc+0.3/-5.9
+13: βPsc+5.3/-5.9 | βPsc+7.2/-5.4  14: ηPsc-5.1/-3.6 | ηPsc-3.2/-3.1  15: ηPsc+1.8/-3.0 | βAri+0.5/-3.9
+16: αAri+3.8/-4.4 | ηTau-4.4/-1.2  17: ηTau+0.3/-1.1 | ηTau+2.3/-0.6  18: αTau+2.4/+3.7 | βTau-1.4/-0.7
+19: ζTau+1.8/+2.7 | ηGem+0.0/+2.5  20: γGem+1.4/+5.0 | αGem-1.5/-2.3  21: βGem+0.7/-1.0 | ηCnc-2.4/+1.7
+22: γCnc+0.1/+0.7 | δCnc+2.0/+2.3  23: εLeo-0.3/-2.4 | αLeo-2.1/+2.0  24: αLeo+1.0/+1.6 | ρLeo+0.6/+2.0
+25: θLeo+0.3/-2.9 | βVir-3.1/+1.4  26: βVir-0.3/+0.9 | βVir+2.3/+1.0  27: γVir-1.3/-0.6 | γVir+1.4/-0.5
+28: αVir-2.0/+1.2 | αVir+0.6/+1.2  29: αVir+3.3/+0.7 | αLib-3.7/-0.4  30: αLib-1.0/-1.0 | βLib-0.3/-4.6
+Merc 1:Lib1° αVir+1.0/+0.2 elong+23; 8:Lib10° αVir+4.9/-0.2 elong+25; 15:Lib17° αLib-1.6/-1.6 elong+25; 22:Lib21° αLib+0.2/-1.8 elong+22; 30:Lib18° αLib-0.9/-1.4 elong+11
+Ven 1:Lib24° βLib-0.2/-4.9 elong+46; 8:Sco2° δSco-2.8/-0.4 elong+47; 15:Sco9° δSco+0.5/-0.6 elong+47; 22:Sco16° αSco+0.4/+0.3 elong+47; 30:Sco24° θOph-1.4/-1.2 elong+47
+Mars 1:Leo2° αLeo-1.4/+0.4 elong-36; 8:Leo6° αLeo+0.6/+0.4 elong-39; 15:Leo11° ρLeo-0.4/+0.6 elong-41; 22:Leo15° ρLeo+1.6/+0.6 elong-44; 30:Leo20° θLeo+0.6/-3.8 elong-47
+Jup 1:Vir3° βVir+0.4/+0.2 elong-6; 8:Vir4° βVir+1.1/+0.2 elong-11; 15:Vir6° βVir+1.7/+0.2 elong-16; 22:Vir7° βVir+2.4/+0.2 elong-22; 30:Vir9° βVir+3.2/+0.2 elong-28
+Sat 1:Cnc29° εLeo+1.4/-4.1 elong-39; 8:Cnc30° αLeo-2.5/+0.1 elong-46; 15:Leo0° αLeo-2.2/+0.1 elong-52; 22:Leo1° αLeo-1.9/+0.1 elong-58; 30:Leo2° αLeo-1.6/+0.1 elong-65
+-- following month:
+days: 30; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: δSco-3.5/-0.4 | δSco-0.9/-0.3  2: αSco-1.4/+0.3 | αSco+1.3/+0.4  3: θOph-1.1/-1.3 | θOph+1.5/-1.2
+4: θOph+4.6/-1.7 | θOph+7.1/-1.5  5: βCap-9.1/-4.8 | βCap-6.5/-4.6  6: βCap-3.1/-5.0 | βCap-0.6/-4.6
+7: βCap+2.9/-5.0 | γCap-2.6/-1.3  8: δCap+0.4/-1.7 | δCap+2.8/-1.2  9: βPsc-4.6/-6.5 | βPsc-2.3/-6.1
+10: βPsc+2.0/-6.1 | βPsc+4.3/-5.6  11: ηPsc-8.6/-3.9 | ηPsc-6.3/-3.3  12: ηPsc-1.7/-3.3 | ηPsc+0.5/-2.7
+13: αAri+0.3/-4.7 | αAri+2.5/-4.2  14: ηTau-3.0/-1.3 | ηTau-0.8/-0.8  15: αTau-0.6/+3.5 | αTau+1.5/+4.0
+16: βTau+0.2/-0.9 | ζTau+1.3/+3.0  17: μGem+0.8/+2.2 | γGem+1.3/+5.4  18: αGem+0.1/-2.5 | βGem+0.9/-0.6
+19: ηCnc-0.8/+1.4 | δCnc+0.1/+2.4  20: εLeo-1.9/-2.3 | εLeo+0.5/-2.1  21: αLeo-0.5/+1.7 | ρLeo-1.0/+2.0
+22: θLeo-1.2/-2.8 | θLeo+1.4/-2.6  23: βVir-1.8/+1.0 | βVir+0.8/+1.1  24: γVir-2.7/-0.5 | γVir-0.0/-0.4
+25: γVir+2.6/-0.9 | αVir-0.7/+1.4  26: αVir+1.8/+0.8 | αVir+4.6/+0.9  27: αLib-2.5/-0.8 | αLib+0.4/-0.8
+28: βLib+0.9/-5.0 | δSco-2.1/-0.2  29: δSco+0.4/-0.7 | αSco+0.2/+0.5  30: αSco+2.7/+0.0 | θOph+0.4/-1.1
+Merc 1:Lib17° αLib-1.3/-1.3 elong+9; 8:Lib9° αVir+4.2/+0.9 elong-6; 15:Lib5° αVir+2.8/+1.7 elong-17; 22:Lib10° αLib-4.7/+0.8 elong-19; 30:Lib20° αLib+0.0/+0.6 elong-17
+Ven 1:Sco24° θOph-1.0/-1.2 elong+46; 8:Sgr1° θOph+1.8/-1.4 elong+46; 15:Sgr6° θOph+4.3/-1.5 elong+44; 22:Sgr11° θOph+6.4/-1.5 elong+42; 30:Sgr15° θOph+8.2/-1.4 elong+37
+Mars 1:Leo20° θLeo+0.9/-3.8 elong-48; 8:Leo25° βVir-3.2/+0.4 elong-50; 15:Leo29° βVir-1.3/+0.4 elong-53; 22:Vir3° βVir+0.6/+0.4 elong-56; 30:Vir8° βVir+2.7/+0.4 elong-60
+Jup 1:Vir9° γVir-3.0/-0.8 elong-29; 8:Vir10° γVir-2.4/-0.8 elong-35; 15:Vir12° γVir-1.8/-0.8 elong-40; 22:Vir13° γVir-1.2/-0.8 elong-46; 30:Vir14° γVir-0.6/-0.8 elong-53
+Sat 1:Leo2° αLeo-1.6/+0.1 elong-66; 8:Leo2° αLeo-1.4/+0.1 elong-73; 15:Leo3° αLeo-1.2/+0.1 elong-80; 22:Leo3° αLeo-1.1/+0.2 elong-86; 30:Leo3° αLeo-0.9/+0.2 elong-94
+
+######## PAIR 1-16
+1. […] … 1? … […]  ‖  […] stood […] to the east, the moon being ⅔ cubit low to the south. The 20th, all day, clouds were in the sky; with sunset, […] were in [the sky.]
+     ⟦[...] x# 1?# ŠU₂?# [...] ‖ [...] ana# NIM# GUB sin ⅔ KUŠ₃ ana ULU₃ SIG 20⟧
+2. [… Night] of the 22nd, beginning of the night, clouds […] the sky […]  ‖  […] crossed the sky, lightning flashed, thunder, a little rain shower; all night, very overcast. The 22nd, all [day, …]
+     ⟦[... GE₆] 22 SAG GE₆ DIR A[N ...] ‖ [...] AN DIB GIR₂ GIR₂ GU₃ U AN UTAH i-ṣa kal ⟧
+3. […] blew. The 24th, in the morning, very overcast, the south wind blew. Ni[ght? …]  ‖  [… Ni]ght of the 25th, beginning of the night, very overcast, lightning flashed; all night, clouds were in the sky, the south wind [blew …]
+     ⟦ GIN 24 ina še-ri₃ ŠU₂.ŠU₂ ULU₃ GIN G[E₆? ...] ‖ [... G]E₆ 25 SAG GE₆ ŠU₂.ŠU₂ GIR₂ GIR₂ kal GE₆⟧
+4. […] … blew. Night of the 27th, beginning of the night, very overcast; all [night …]  ‖  […] … clouds were in the sky, the north wind blew. The 27th?, … […]
+     ⟦.] x# GIN GE₆ 27 SAG GE₆ ŠU₂.ŠU₂ kal [GE₆ ...] ‖ [...] x# DIR AN ZA SI GIN 27? x# x# [...]⟧
+5. [… which was] set to the [we]st side, blew. That month, the equivalent was: barley, 1 kur […]  ‖  […] … […] … […]
+     ⟦ PA MA]R GAR GIN ITU BI KI#.LAM še-im AŠ [...] ‖ [...] x# [...] x# [...]⟧
+[SKY of the assumed month] days: 29; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: ηTau+0.9/-3.9 | αTau-0.7/+0.2  2: αTau+2.5/+0.6 | ζTau-1.5/-0.9  3: ζTau+1.9/-0.4 | μGem-0.2/-1.1
+4: γGem+1.6/+2.1 | αGem-0.8/-5.6  5: βGem+1.4/-3.5 | θCnc-1.6/-0.2  6: δCnc+1.0/+0.0 | δCnc+3.4/-0.0
+7: αLeo-2.2/+0.4 | αLeo+0.1/+0.3  8: ρLeo+1.5/+1.1 | θLeo+0.4/-3.4  9: βVir-1.1/+1.3 | βVir+0.9/+1.1
+10: γVir-0.8/+0.6 | γVir+1.2/+0.4  11: αVir-0.3/+3.0 | αVir+1.6/+2.7  12: αLib-3.4/+1.9 | αLib-1.7/+1.6
+13: βLib+1.1/-1.8 | βLib+2.7/-2.2  14: βSco+1.1/+1.4 | αSco-0.3/+3.5  15: θOph-1.2/+2.3 | θOph+0.5/+2.0
+16: θOph+4.7/+1.9 | θOph+6.4/+1.6  17: βCap-8.9/-1.4 | βCap-7.3/-1.8  18: βCap-3.4/-1.9 | βCap-1.7/-2.3
+19: βCap+2.0/-2.3 | γCap-4.2/+0.5  20: γCap-0.6/+0.4 | δCap+0.4/-0.0  21: δCap+3.9/-0.1 | δCap+5.8/-0.5
+22: βPsc-2.3/-5.6 | βPsc-0.2/-6.0  23: βPsc+3.1/-6.0 | βPsc+5.3/-6.3  24: ηPsc-8.9/-4.5 | ηPsc-6.5/-4.8
+25: ηPsc-3.3/-4.7 | ηPsc-0.9/-5.0  26: βAri-0.9/-6.2 | αAri-0.0/-7.2  27: αAri+3.3/-6.9 | ηTau-4.3/-4.3
+28: ηTau-0.9/-4.0 | αTau-2.7/+0.2  29: αTau+0.7/+0.5 | αTau+3.5/+0.5
+Merc 1:Psc18° ηPsc-6.2/-3.6 elong-26; 8:Psc28° ηPsc-1.8/-3.6 elong-23; 15:Ari9° βAri+0.2/-4.8 elong-19; 22:Ari22° αAri+4.4/-5.1 elong-13; 29:Tau6° ηTau+0.9/-1.8 elong-5
+Ven 1:Ari21° αAri+3.6/-4.9 elong+6; 8:Ari29° ηTau-2.7/-2.0 elong+8; 15:Tau8° ηTau+1.2/-1.9 elong+10; 22:Tau17° αTau+0.7/+2.6 elong+12; 29:Tau25° βTau-1.2/-2.2 elong+14
+Mars 1:Cap24° γCap-1.1/+0.5 elong-80; 8:Cap29° δCap+0.3/+0.4 elong-82; 15:Aqr4° δCap+2.4/+0.3 elong-84; 22:Aqr9° δCap+4.6/+0.2 elong-86; 29:Aqr13° βPsc-4.7/-5.0 elong-88
+Jup 1:Tau14° αTau-0.4/+2.2 elong+30; 8:Tau16° αTau+0.3/+2.3 elong+25; 15:Tau17° αTau+1.0/+2.3 elong+20; 22:Tau19° αTau+1.8/+2.3 elong+14; 29:Tau20° αTau+2.5/+2.3 elong+9
+Sat 1:Cap25° γCap-0.9/+0.9 elong-79; 8:Cap25° γCap-0.8/+0.9 elong-86; 15:Cap25° γCap-0.7/+0.9 elong-92; 22:Cap26° γCap-0.6/+0.9 elong-99; 29:Cap26° γCap-0.6/+0.8 elong-106
+
+######## PAIR 1-17
+1. [... Night of] the 5th, beginning of the ni[ght, ...]  ‖  […] 3rd? … […]
+     ⟦[...] 5# SAG# G[E₆ ...] ‖ [...] 3?# x# [...]⟧
+2. [... in] the morning, very overcast; at noon, rain D[UL ...] ... [...]  ‖  [… cu]bits […,] the moon [having passed] a little to the east […]
+     ⟦a] še#-ri₃# ŠU₂.ŠU₂ AN.BAR₇ AN D[UL ...] [...] ‖ [... K]UŠ₃ sin i-ṣa ana N[IM DIB ...]⟧
+3. [Night of the 9th, beginn]ing of the night, the moon was 4 cubits below θ Leonis; first part of the night, Mercury was 4 cubits above α Tauri. The 9th, [... Night of the 11th, beginning of the night, the moon was] 1 2/3 cubits [behind γ Virginis.]  ‖  […] The 9th?, in the morning, clouds were in the sky, the south wind bl[ew …]
+     ⟦... GE₆ 11 SAG GE₆ sin ar₂ DELE-ša₂-IGI-ABSIN] ‖ [...] 9?# ina še-ri₃ DIR AN ZA ULU₃ G[IN ...]⟧
+4. Night of the 12th, beginning of the night, the moon was 2 1/2 cubits behind α Virginis. Night of the 13th, all night very overcast, rain ... [... Night of the 14th,]  ‖  [… rain] DUL. The 13th, moonset to sunrise: 7°; clouds, I did not wa[tch …]
+     ⟦ KUŠ₃ GE₆ 13 kal GE₆ ŠU₂.ŠU₂ AN x [... GE₆ 14] ‖ [...] DUL-hat 13 7 ŠU₂ DIR NU P[AP ...]⟧
+5. moonrise to sunset: 2° 30'; clouds, I did not watch; beginning of the night, clouds crossed the sky, lightning flashed, slow thunder, large rain, PISAN DIB. The 1[4th, ...]  ‖  […] sunrise to moonset: […,] I did not watch. Night of the 15th, sunset to [moonrise:] 13° […]
+     ⟦IR₂ GU₃ U ne₂-hi AN GAL.GAL PISAN DIB 1[4 ...] ‖ [...] na NU PAP GE₆ 15 13 G[E₆ ...]⟧
+6. The 15th, the south wind blew. Night of the 16th, last part of the night, the moon was 3 cubits behind θ Ophiuchi, the moon being 2 cubits low to the south [... Night of the 19th,]  ‖  [… The 1]8th, in the afternoon, the south and east winds […]
+     ⟦PA 3 KUŠ₃ sin 2 KUŠ₃ ana ULU₃ S[IG ... GE₆ 19] ‖ [... 1]8 ina KIN.SIG ULU₃ u KUR [...]⟧
+7. last part of the night, the moon was 4 1/2 cubits below β Capricorni, the moon h ~~ e morning, very overcast, rain shower. Night of the 21st, last part of the ni[ght, ... Night of the 23rd, last part of the night, the moon] stood [... in front of Saturn]  ‖  […] the moon was […] behind δ Ca[pricorni? …]
+     ⟦₂ ... GE₆ 23 ina ZALAG₂ sin ina IGI GENNA n n] ‖ [...] sin ar₂ MUL₂ ar₂ ša₂ S[UHUR? MAŠ₂? ...]⟧
+8. to the west. Night of the 28th, all night very overcast; last part of the night, Mars was 2 fingers above γ Capricorni, Mars being 1 finger [back] to the west [...]  ‖  […] back [to the west?.] The 28th, moonrise to sunrise: 12° […]
+     ⟦-ša₂-SUHUR-MAŠ₂ 2 SI AN 1 SI ana ŠU₂ [LAL ...] ‖ [...] LAL 28 12 K[UR ...]⟧
+9. from the 1st to the 9th, 5 sūtu 3 qa; the 10th (and) 11th, 5 sūtu; from the 12th to the end of the month, 4 sūtu4 1/2 qa; dates, until [...]  ‖  [… un]til the middle of the month, 1 pān […]
+     ⟦12 EN TIL ITU 4(BAN₂) 4 ½ qa ZU₂.LUM EN# [...] ‖ [... E]N MURUB₄ ITU NIGIDA [...]⟧
+10. wool, 1 mina 15 shekels. At that time, Jupiter was in Leo; Venus, in the beginning of the month, was in Pisces; on the 7th, Venus reached Aries [...]  ‖  […] until the end of the month, […]
+     ⟦G ITU ina zib{me} in 7 dele-bat HUN KUR# [...] ‖ [...] EN TIL IT[U ...]⟧
+11. Saturn was in Aquarius; on the 12th, Saturn reached Pisces; Mars was in Capricorn. That month, the river level, until the 16th, rose 1 1/2 cubits, total: 8 was the ⸢na (gauge)⸣ [...]  ‖  […] … […]
+     ⟦ ITU BI ILLU EN 16 1 ½ KUŠ₃ GIN PAP 8 n[a ...] ‖ [...] x# x# [...]⟧
+[SKY of the assumed month] days: 30; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: ηTau-3.2/-0.2 | ηTau-0.3/-0.3  2: ηTau+2.8/+0.2 | αTau+1.2/+4.3  3: βTau-1.3/-0.2 | ζTau+0.5/+3.0
+4: ηGem-0.1/+2.8 | γGem+0.1/+5.2  5: αGem-1.4/-2.2 | βGem-0.2/-1.1  6: ηCnc-1.8/+1.5 | γCnc-0.3/+0.3
+7: εLeo-2.3/-2.5 | εLeo+0.1/-3.0  8: αLeo+0.1/+1.2 | ρLeo-0.6/+0.9  9: θLeo+0.5/-3.5 | βVir-3.4/+0.1
+10: βVir+1.1/+0.0 | βVir+3.0/-0.4  11: γVir+1.4/-1.6 | αVir-2.8/+0.2  12: αVir+1.9/+0.0 | αVir+3.6/-0.4
+13: αLib-1.3/-1.6 | αLib+0.3/-2.0  14: δSco-2.9/-1.0 | δSco-1.3/-1.4  15: αSco+0.0/-0.2 | αSco+1.6/-0.5
+16: θOph+0.8/-1.6 | θOph+2.4/-1.9  17: θOph+6.7/-1.7 | θOph+8.3/-2.0  18: βCap-7.0/-4.6 | βCap-5.4/-4.8
+19: βCap-1.4/-4.5 | βCap+0.2/-4.7  20: γCap-4.0/-1.0 | γCap-2.3/-1.1  21: δCap+0.6/-0.7 | δCap+2.4/-0.9
+22: δCap+5.9/-0.4 | βPsc-3.6/-5.6  23: βPsc-0.3/-5.1 | βPsc+1.8/-5.2  24: βPsc+5.1/-4.6 | βPsc+7.2/-4.7
+25: ηPsc-6.9/-2.4 | ηPsc-4.6/-2.4  26: ηPsc-1.4/-1.9 | ηPsc+1.0/-2.0  27: αAri-0.6/-3.6 | αAri+1.9/-3.6
+28: ηTau-5.0/-0.4 | ηTau-2.4/-0.5  29: ηTau+1.0/-0.0 | αTau-0.7/+4.2  30: βTau-3.1/-0.4 | βTau-0.4/-0.5
+Merc 1:Tau4° ηTau-0.4/-0.9 elong+17; 8:Tau15° αTau+0.0/+3.7 elong+21; 15:Tau23° βTau-2.4/-1.2 elong+22; 22:Tau26° βTau-0.6/-1.6 elong+19; 30:Tau26° βTau-0.7/-2.5 elong+11
+Ven 1:Psc22° ηPsc-4.2/-3.1 elong-25; 8:Ari1° ηPsc-0.3/-3.1 elong-23; 15:Ari10° βAri+0.3/-4.5 elong-21; 22:Ari18° αAri+2.5/-5.2 elong-19; 30:Ari28° ηTau-3.2/-2.3 elong-17
+Mars 1:Cap11° βCap+1.0/-2.6 elong-96; 8:Cap15° βCap+2.9/-2.8 elong-99; 15:Cap19° γCap-3.3/+0.4 elong-101; 22:Cap23° γCap-1.6/+0.2 elong-104; 30:Cap27° γCap+0.3/+0.1 elong-108
+Jup 1:Cnc30° αLeo-2.5/+0.3 elong+103; 8:Leo0° αLeo-2.3/+0.3 elong+96; 15:Leo1° αLeo-2.1/+0.3 elong+90; 22:Leo1° αLeo-1.8/+0.3 elong+84; 30:Leo2° αLeo-1.5/+0.3 elong+77
+Sat 1:Aqr30° βPsc+2.8/-4.9 elong-47; 8:Psc1° βPsc+3.1/-4.9 elong-53; 15:Psc1° βPsc+3.3/-4.9 elong-60; 22:Psc2° βPsc+3.6/-5.0 elong-66; 30:Psc2° βPsc+3.8/-5.0 elong-73
+
+######## PAIR 1-18
+1. ... [...]  ‖  [... The 23rd, Saturn's] first appearance 4 1/2 cubits behind Jupiter to the east; it was high, rising of Saturn to sunrise: 17°; (ideal) first appearance on the 21st; cl ~~ rain shower. Night of the 24th, beginning of the night, Saturn was behind? [...]
+     ⟦x# [...] ‖ [x x 23 GENNA] 4 ½ KUŠ₃ ar₂ MUL₂.BABBAR ana NI⟧
+2. The 25th, clouds [...] the sky [...]  ‖  [last part of the night, the moon was] 1 cubit 8 fingers [above α Vir]ginis, the moon having passed 8 fingers to the east, it stood 1/2 cubit behind Venus to the east. [...] Mars receded to the east; in the afternoon, clouds crossed the sky [...]
+     ⟦25 DIR AN [...] ‖ [ina ZALAG₂ sin e SA₄-ša₂-A]BSIN 1 KUŠ₃ 8 SI s⟧
+3. last part of the night, the moon was [...] behind α Scorpii [...]  ‖  [...] around the 25th, Mercury’s last appearance in the west ... was omitted. Night of the 26th, last part [of the night, the moon was] 1 cubit 20 fingers [... β Libr]ae, [it stood] 1 2/3 cubits behind Jupiter to the east. [...]
+     ⟦i-ṣa ZALAG₂ sin ar₂ SI₄# [...] ‖ [x x x x] in 25 GU₄.UD ina ŠU₂ UD.DA ŠU₂-šu₂ D⟧
+4. The 26th, [moonrise to sunrise:] 21° [...]  ‖  [Night of the 27th, last part of the night,] Jupiter was 4 fingers above α Librae. The 27th, moonrise to sunrise: 10° 30', measured. [Night of the 28th?, last part of the night, Ve]nus was 1 cubit above α Virginis; the moon was above ... [...]
+     ⟦26 21 [KUR ...] ‖ [GE₆ 27? ina ZALAG₂] MUL₂.BABBAR e RIN₂-ša₂-UL⟧
+5. all day clouds [...]  ‖  [... d]ates, in the beginning of the month 2 pānu 4 sūtu, from the 17th to the end of the m[onth ... k]ur; cress, 1 pānu; sesame, in the beginning of the month, 4 sūtu, at the en[d of the month, ...]
+     ⟦kal ME DIR [...] ‖ [... Z]U₂.LUM ina SAG ITU 2(BARIG) 4(BAN₂) TA ⟧
+6. Night of the 24thsic [...]  ‖  [minas. At that] time, the 9th, Jupiter’s first appearance in Libra; Venus was in Virgo; on the 21st, [Satu]rn’s [first appearance] in Libra; Mars was in Pisces; Mercury, ~~ , was not visible. That month, until the end of the month, the river [level ...]
+     ⟦GE₆ 24 ($___$) [...] ‖ [MA.NA i-nu]-šu₂ 9 MUL₂.BABBAR ina RIN₂ IGI de⟧
+[SKY of the assumed month] days: 30; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: αSco-0.1/+0.4 | αSco+2.6/+0.5  2: θOph-0.0/-1.3 | θOph+2.7/-1.1  3: θOph+5.4/-1.6 | θOph+8.0/-1.4
+4: βCap-8.6/-4.8 | βCap-6.1/-4.5  5: βCap-3.2/-4.9 | βCap-0.7/-4.6  6: βCap+2.3/-4.9 | γCap-3.3/-1.4
+7: γCap-0.1/-1.6 | δCap+1.4/-1.3  8: δCap+4.9/-1.5 | βPsc-4.3/-6.2  9: βPsc-0.7/-6.4 | βPsc+1.5/-5.9
+10: βPsc+5.4/-6.0 | βPsc+7.6/-5.5  11: ηPsc-5.6/-3.7 | ηPsc-3.4/-3.2  12: ηPsc+0.9/-3.2 | βAri-0.2/-4.1
+13: αAri+2.7/-4.7 | ηTau-5.3/-1.4  14: ηTau-0.7/-1.3 | ηTau+1.6/-0.8  15: αTau+1.8/+3.6 | βTau-1.8/-0.8
+16: ζTau+1.8/+2.6 | ηGem+0.2/+2.5  17: γGem+2.1/+5.0 | αGem-0.6/-2.3  18: βGem+2.1/-1.0 | ηCnc-0.8/+1.7
+19: δCnc+1.7/+2.0 | εLeo-1.1/-2.0  20: αLeo-1.7/+1.8 | αLeo+1.0/+2.0  21: ρLeo+1.5/+1.7 | θLeo+1.1/-2.5
+22: βVir-1.8/+1.1 | βVir+1.0/+1.2  23: γVir-2.3/-0.4 | γVir+0.6/-0.3  24: αVir-2.7/+1.4 | αVir+0.2/+1.4
+25: αVir+2.8/+0.9 | αLib-3.8/-0.2  26: αLib-1.4/-0.8 | βLib-0.3/-4.5  27: βLib+2.1/-4.9 | δSco-0.8/-0.2
+28: δSco+1.5/-0.6 | αSco+1.3/+0.6  29: θOph-1.6/-1.1 | θOph+1.4/-1.1  30: θOph+3.7/-1.5 | θOph+6.7/-1.4
+Merc 1:Sco7° δSco-0.4/-0.1 elong+18; 8:Sco16° αSco+0.6/+0.8 elong+21; 15:Sco25° θOph-0.9/-0.5 elong+22; 22:Sco30° θOph+1.4/-0.2 elong+20; 30:Sco27° θOph+0.2/+0.7 elong+9
+Ven 1:Vir8° βVir+2.9/-1.2 elong-40; 8:Vir12° γVir-1.4/-1.8 elong-43; 15:Vir18° γVir+1.0/-1.3 elong-45; 22:Vir24° αVir-2.3/+1.3 elong-46; 30:Lib1° αVir+1.1/+1.6 elong-47
+Mars 1:Psc23° ηPsc-4.1/-3.6 elong+155; 8:Psc22° ηPsc-4.5/-3.4 elong+147; 15:Psc22° ηPsc-4.5/-3.2 elong+139; 22:Psc23° ηPsc-4.3/-3.0 elong+133; 30:Psc24° ηPsc-3.7/-2.8 elong+126
+Jup 1:Lib15° αLib-2.4/+0.2 elong-4; 8:Lib16° αLib-1.7/+0.2 elong-9; 15:Lib18° αLib-1.0/+0.2 elong-15; 22:Lib20° αLib-0.4/+0.2 elong-20; 30:Lib21° αLib+0.4/+0.2 elong-27
+Sat 1:Lib25° βLib+0.2/-3.0 elong+7; 8:Lib26° βLib+0.6/-3.0 elong+0; 15:Lib27° βLib+1.0/-3.0 elong-6; 22:Lib28° βLib+1.4/-3.0 elong-12; 30:Lib29° βLib+1.8/-3.0 elong-19
+
+######## PAIR 1-19
+1. [...] 2 pānu 2 sūtu; mustard, 4 kurru; cress, 4 sūtu 1 1/2 qa one-fourth; sesame, [...]  ‖  […] … […] … […]
+     ⟦ah-le₁₀ 4(BAN₂) 1 ½ qa 4-ʾu-u₂ ŠE.GIŠ.I₃ [...] ‖ [...] x# x# [...] x# x# [...]⟧
+2. [... Jupiter’s] last appearance in Leo; around the 19th, Mercury’s last appearance in the west in Leo; Saturn was in Taurus; Mars was in Gemini; Venus, which had set, was n[ot visible ...]  ‖  […] … […]
+     ⟦ AN ina MAŠ.MAŠ dele-bat ša₂ ŠU₂ N[U? IGI ...] ‖ [...] x# x# x# x# x# x# x# [...]⟧  ===ruling on the right
+3. [Month V, ...] it was low to the sun; the north wind blew. The 1st, the north wind blew. Night of the 2nd, the moon was 2 1/2 cubits in front of γ Virginis. The 2nd, the north wind blew. Ni[ght ...]  ‖  […] … Night of the 3rd, the moon was […] above α Virginis […]
+     ⟦ELE-ša₂-IGI-ABSIN 2 ½ KUŠ₃ 2 SI GIN G[E₆? ...] ‖ [...] x# x# GE₆ 3 sin e SA₄# ša₂# ABSIN# [...]⟧
+4. [...] ... ZI IR. Night of the 4th (and) the 4th, the north wind blew, ZI IR. Night of the 5th, beginning of the night, the moon was [...] above α Librae [...]  ‖  […] … Night of the 7th?, beginning of the night, the moon was […] in front of … […]
+     ⟦IR GE₆ 5 SAG GE₆ sin e RIN₂-ša₂-U[LU₃ n n ...] ‖ [...] x# GE₆# 7?# SAG GE₆ sin ina IGI MUL₂ e? ⟧
+5. [...] ... Night of the 7th, beginning of the night, the moon was 2 1/2 cubits behind α Scorpii, the moon being 3 1/2 cubits high to the north. Night of the 8th, beg[inning? of the night, ...]  ‖  […] first appearance?, omitted?. Night of the 10th, […]
+     ⟦UŠ₃ sin 3 ½ KUŠ₃ ana SI NIM GE₆# 8# S[AG? ...] ‖ [...] IGI? DIB? GE₆ 10 [...]⟧
+6. [... Night of the 10th, beginning] of the night, the moon was 2 1/2 cubits in front of β Capricorni, the moon being 3 1/2 cubits low to the south. The 10th, the north wind blew. Night of the 11th, beginning of the night, the moon was  ‖  […] … […]
+     ⟦ ULU₃ SIG 10 SI GIN GE₆ 11 SAG GE₆ sin [(x x)] ‖ [...] x# [...]⟧
+[SKY of the assumed month] days: 30; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: εLeo-1.4/-3.5 | εLeo+0.8/-3.3  2: αLeo-0.0/+1.1 | ρLeo-0.7/+1.4  3: θLeo-0.4/-2.8 | θLeo+1.8/-2.7
+4: βVir-0.6/+1.6 | βVir+1.6/+1.7  5: γVir-0.9/+0.7 | γVir+1.2/+0.7  6: αVir-0.8/+3.0 | αVir+1.2/+2.9
+7: αLib-4.2/+1.7 | αLib-2.3/+1.7  8: βLib+0.2/-2.2 | βLib+2.0/-2.3  9: βSco+0.5/+0.8 | αSco-0.8/+3.2
+10: θOph-1.1/+1.6 | θOph+0.5/+1.5  11: θOph+5.6/+1.0 | θOph+7.1/+0.9  12: βCap-7.0/-2.5 | βCap-5.5/-2.6
+13: βCap-0.2/-3.1 | βCap+1.2/-3.2  14: γCap-1.5/-0.4 | γCap-0.1/-0.5  15: δCap+4.2/-0.9 | δCap+5.6/-1.0
+16: βPsc-0.8/-6.5 | βPsc+0.6/-6.5  17: βPsc+5.4/-6.7 | βPsc+6.9/-6.7  18: ηPsc-5.9/-5.1 | ηPsc-4.4/-5.0
+19: ηPsc-0.1/-5.1 | ηPsc+1.5/-5.0  20: αAri+0.7/-7.0 | αAri+2.3/-6.9  21: ηTau-4.0/-4.1 | ηTau-2.3/-3.9
+22: ηTau+1.4/-3.8 | αTau-1.2/+0.7  23: αTau+2.3/+0.9 | ζTau-2.6/-0.3  24: ζTau+0.8/-0.1 | ηGem-1.1/-0.5
+25: γGem-0.3/+2.4 | γGem+1.8/+2.7  26: αGem-0.1/-4.8 | βGem+0.6/-3.0  27: ηCnc-1.5/-0.4 | γCnc-0.2/-0.9
+28: δCnc+2.5/+0.7 | εLeo-0.6/-3.4  29: αLeo-1.5/+0.9 | αLeo+0.9/+1.2  30: ρLeo+1.3/+1.5 | θLeo+0.6/-2.7
+Merc 1:Leo4° αLeo-0.5/-0.1 elong+26; 8:Leo12° ρLeo+0.0/-0.5 elong+27; 15:Leo17° θLeo-0.8/-5.5 elong+26; 22:Leo19° θLeo+0.0/-6.1 elong+21; 30:Leo15° ρLeo+1.7/-2.1 elong+10
+Ven 1:Cnc3° βGem+2.3/-2.7 elong-4; 8:Cnc12° γCnc-0.2/-1.0 elong-2; 15:Cnc21° δCnc+3.2/+0.5 elong-0; 22:Cnc29° αLeo-2.7/+0.4 elong+2; 30:Leo9° ρLeo-1.1/+0.6 elong+4
+Mars 1:Tau25° βTau-1.2/-2.5 elong-43; 8:Tau30° ζTau-0.1/+1.0 elong-45; 15:Gem4° ηGem-2.0/+0.5 elong-47; 22:Gem9° ηGem+0.1/+0.5 elong-49; 30:Gem14° γGem-0.2/+3.2 elong-52
+Jup 1:Leo4° αLeo-0.5/+0.2 elong+27; 8:Leo6° αLeo+0.2/+0.2 elong+21; 15:Leo7° αLeo+0.9/+0.2 elong+16; 22:Leo9° ρLeo-1.4/+0.4 elong+11; 30:Leo10° ρLeo-0.6/+0.4 elong+5
+Sat 1:Tau15° αTau+0.1/+1.6 elong-52; 8:Tau16° αTau+0.4/+1.6 elong-58; 15:Tau16° αTau+0.7/+1.6 elong-65; 22:Tau17° αTau+0.9/+1.6 elong-71; 30:Tau18° αTau+1.1/+1.6 elong-78
+-- following month:
+days: 29; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: βVir-2.0/+1.5 | βVir+0.4/+1.7  2: γVir-2.3/+0.6 | γVir+0.1/+0.7  3: αVir-2.3/+2.9 | αVir+0.0/+3.0
+4: αVir+3.9/+2.8 | αLib-3.5/+1.7  5: αLib+0.5/+1.5 | βLib+0.8/-2.2  6: βSco-1.3/+0.8 | βSco+0.8/+0.8
+7: αSco+2.1/+2.9 | θOph-1.2/+1.6  8: θOph+3.3/+1.1 | θOph+5.2/+1.1  9: θOph+9.9/+0.6 | βCap-7.7/-2.4
+10: βCap-2.9/-2.9 | βCap-1.2/-2.9  11: γCap-4.3/-0.2 | γCap-2.7/-0.2  12: δCap+1.4/-0.8 | δCap+3.0/-0.7
+13: βPsc-3.5/-6.3 | βPsc-2.0/-6.3  14: βPsc+2.8/-6.6 | βPsc+4.3/-6.5  15: ηPsc-8.4/-5.0 | ηPsc-6.9/-4.9
+16: ηPsc-2.3/-5.0 | ηPsc-0.8/-4.9  17: βAri+0.3/-6.4 | αAri+0.2/-6.9  18: αAri+4.3/-6.9 | ηTau-4.3/-3.9
+19: ηTau-0.4/-3.8 | ηTau+1.3/-3.5  20: αTau+0.6/+0.8 | αTau+2.4/+1.1  21: ζTau-0.8/-0.2 | ζTau+1.0/+0.1
+22: μGem-0.3/-0.4 | γGem-0.0/+2.7  23: αGem-1.8/-4.9 | αGem+0.3/-4.5  24: βGem+2.1/-2.9 | ηCnc-1.0/-0.2
+25: δCnc+0.7/+0.6 | δCnc+3.1/+0.9  26: εLeo+0.8/-3.4 | αLeo-0.9/+1.2  27: ρLeo-0.6/+1.3 | θLeo-1.2/-2.7
+28: θLeo+2.1/-2.7 | βVir-1.2/+1.7  29: βVir+2.1/+1.5 | γVir-1.4/+0.8
+Merc 1:Leo15° ρLeo+1.3/-2.1 elong+8; 8:Leo8° αLeo+1.2/-1.8 elong-5; 15:Leo5° αLeo-0.0/-0.8 elong-15; 22:Leo9° ρLeo-1.0/+0.2 elong-18; 29:Leo19° θLeo+0.2/-3.7 elong-15
+Ven 1:Leo11° ρLeo-0.5/+0.6 elong+4; 8:Leo19° θLeo+0.3/-3.7 elong+6; 15:Leo28° βVir-1.8/+0.3 elong+8; 22:Vir7° βVir+2.1/+0.3 elong+10; 29:Vir15° γVir-0.2/-0.8 elong+12
+Mars 1:Gem14° γGem+0.1/+3.2 elong-52; 8:Gem19° γGem+2.1/+3.3 elong-54; 15:Gem23° αGem-1.0/-4.3 elong-57; 22:Gem27° βGem-0.6/-2.8 elong-60; 29:Cnc2° βGem+1.3/-2.7 elong-62
+Jup 1:Leo11° ρLeo-0.5/+0.4 elong+4; 8:Leo12° ρLeo+0.2/+0.4 elong-1; 15:Leo14° ρLeo+0.9/+0.4 elong-6; 22:Leo15° ρLeo+1.6/+0.4 elong-12; 29:Leo17° θLeo-0.9/-4.0 elong-17
+Sat 1:Tau18° αTau+1.2/+1.6 elong-79; 8:Tau18° αTau+1.3/+1.6 elong-85; 15:Tau18° αTau+1.5/+1.6 elong-92; 22:Tau18° αTau+1.5/+1.5 elong-99; 29:Tau18° αTau+1.6/+1.5 elong-105
+
+######## PAIR 1-20
+1. [...] behind the rear stars [...]  ‖  […] … Night of the 12th, first part of the night, the moon was […] in front of … […]
+     ⟦[...] ar₂# MUL₂{meš} a[r₂{meš} ...] ‖ [...] x# x# GE₆# 12# USAN sin ina IGI? x# [...⟧
+2. [...] ... The 13th, moonset to sunrise: 9° 40', measured (despite) clouds; rain sho[wer ...]  ‖  […] Night of the 14th, moonrise to sunset: 20° 30.'; measured (despite) clouds; rain DUL; in … […]
+     ⟦[... D]U? 13 9.40 ŠU₂ DIR muš AN U[TAH ...] ‖ [...] GE₆ 14 20.30 ME DIR muš AN DUL ina# x# [⟧
+3. [... Night of the 15th, beginning?] of the night, overcast; last part of the night, the moon was 1 cubit 8 fingers in front of γ Virginis [...]  ‖  […] … The 15th, clouds were in the sky; tornadoes? fell down. Night of the 16th, last part [of the night, …]
+     ⟦n ina IGI DELE-ša₂-IGI-ABSIN 1 KUŠ₃ 8 S[I ...] ‖ [...] x# 15 DIR AN ZA U₂-LAL ŠUB{meš}-ni GE₆ 1⟧
+4. [...]+1 cubit. The 17th, in the afternoon, overcast. Night of the 18th, clouds were in the sky; last part of the night, the moon [...]  ‖  […] it stood 1 cubit in front of Jupiter to the west; on the north side?, … […]
+     ⟦.SIG ŠU₂ GE₆ 18 DIR AN ZA ina ZALAG₂ sin [...] ‖ [...] ina IGI MUL₂.BABBAR 1 KUŠ₃ ana ŠU₂ GUB A⟧
+5. [... Night] of the 19th, the moon was surrounded by a halo, Jupiter stood in it; last part of the night, the moon was 1 [cubit] in front of α Scorpii [...]  ‖  […] ½? cubit […] The 19th, in the morning, a cloudbank which was like … […]
+     ⟦A₃ GUB ina ZALAG₂ sin ina IGI SI₄ 1 [KUŠ₃ ...] ‖ [...] ½? KUŠ₃ 19 ina še-ri₃ ni-di ša₂ GIM x# [⟧
+6. [... rain D]UL. Night of the 20th, rain DUL; last part of the night, the moon was 1/2 cubit in front of θ Ophiuchi. Ni[ght ...]  ‖  […] rain DUL; in the afternoon, 2 rainbows […]
+     ⟦₂ sin ina IGI KIR₄-šil-tah-PA ½ KUŠ₃ G[E₆ ...] ‖ [...] AN DUL ina KIN.SIG 2 TIR-AN{me} [...]⟧
+7. [... Mars] was 2 cubits 8 fingers below β Capricorni, Mars being a little back to the west. The 22nd, clouds were in the sky. [...]  ‖  […] Night of the 23rd, in the morning watch, lightning, much thunder, […]
+     ⟦ KUŠ₃ 8 SI i AN ana ŠU₂ LAL 22 DIR AN ZA [...] ‖ [...] GE₆ 23 U₄-ZAL GIR₂ GU₃ U MAH [...]⟧
+8. [... Night of the 24th,] last part of the night, the moon was 3 cubits behind β Capricorni, 3 cubits behind Mars, it stood 2 2/3 cubits to the east. Night of the 20+[xth ...]  ‖  [… Night] of the 25th, last part of the night, the moon was […] below the rear star of … […]
+     ⟦ KUŠ₃ ar₂ AN 2 ⅔ KUŠ₃ ana NIM GUB GE₆ 20+[...] ‖ [... GE₆] 25 ina ZALAG₂ sin SIG MUL₂ ar₂ ša₂ x⟧
+9. [...] moonrise to sunrise: x° 40'; the sun rose in a “box”. The 27th, clouds were in the sky. Night of the 28th (and) the 28th, overcast? [...]  ‖  […] … Night of the 29th, first part of the night, lightning flashed, […]
+     ⟦ pit₂-ni KUR 27 DIR AN ZA GE₆ 28 28 ŠU₂# [...] ‖ [...] x# GE₆ 29 USAN GIR₂ GIR₂ [...]⟧
+10. [... barley, ... x]+1 qa, in the middle <of the month>, 2 pānu, at the end of the month, 2 pānu 1 sūtu; dates, 2 pānu 3 sūtu, in the middle of the mon[th ...]  ‖  […] 2 pān 1 sūt, at the end of the month, 2 pān 2 sūt; cr[ess, …]
+     ⟦ ZU₂.LUM 2(BARIG) 3(BAN₂) ina MURUB₄ IT[U ...] ‖ [...] NIGIDAMIN BAN₂ ina TIL ITU NIGIDAMIN BAN⟧
+11. [... Mars was in Sa]gittarius, at the end of the month, in Capricorn; Mercury, which had set, was not visible.  ‖  […]
+     ⟦A ina TIL ITU ina MAŠ₂ GU₄.UD ša₂ ŠU₂-u NU IGI ‖ [...]⟧  ===ruling on the left  ===ruling on the right
+12. [Month XII, ...] ... Night of the 2nd, first part of the night, Venus was 5 fingers below η Tauri ... [...]  ‖  […] were in the sky, … […]
+     ⟦ dele-bat SIG MULₓ(AB₂).MULₓ(AB₂) 5 SI x [...] ‖ [...] AN ZA x# [...]⟧
+13. [... towards] sunset, a little rain shower, tornadoes? fell. [...]  ‖  […] … […]
+     ⟦KI] ŠU₂ šamaš₂ UTAH i U₂.LAL ŠUB{meš}-n[i ...] ‖ [...] x# [...]⟧
+[SKY of the assumed month] days: 30; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: βPsc+4.0/-6.4 | βPsc+7.2/-6.5  2: ηPsc-7.9/-4.4 | ηPsc-4.8/-4.5  3: ηPsc-2.5/-4.2 | ηPsc+0.5/-4.2
+4: βAri-0.3/-5.2 | αAri+0.9/-5.9  5: αAri+3.4/-5.5 | ηTau-4.0/-2.7  6: ηTau-1.3/-2.3 | ηTau+1.4/-2.3
+7: αTau-0.1/+2.5 | αTau+2.5/+2.5  8: βTau-0.3/-1.9 | ζTau+1.3/+1.6  9: μGem-0.2/+1.4 | γGem+0.6/+4.1
+10: αGem-0.9/-3.1 | βGem+0.0/-1.7  11: ηCnc-1.5/+1.1 | γCnc-0.1/+0.3  12: εLeo-1.9/-2.3 | εLeo+0.4/-2.5
+13: αLeo+0.6/+2.0 | ρLeo+0.0/+1.9  14: θLeo+1.4/-2.2 | βVir-2.3/+1.6  15: βVir+2.3/+1.8 | γVir-1.6/+0.3
+16: γVir+3.0/+0.4 | αVir-0.8/+2.2  17: αVir+3.7/+2.2 | αLib-3.5/+0.6  18: αLib+0.8/+0.5 | βLib+1.3/-3.7
+19: δSco-0.7/+1.0 | βSco+1.6/-0.9  20: αSco+2.4/+1.6 | θOph-0.4/-0.1  21: θOph+3.2/-0.2 | θOph+5.8/-0.7
+22: θOph+9.1/-0.6 | βCap-7.6/-4.0  23: βCap-4.5/-3.9 | βCap-1.8/-4.4  24: βCap+1.2/-4.2 | γCap-4.1/-1.4
+25: γCap-1.3/-1.2 | δCap+0.7/-1.6  26: δCap+3.4/-1.3 | δCap+6.3/-1.6  27: βPsc-2.6/-6.5 | βPsc+0.3/-6.7
+28: βPsc+2.8/-6.4 | βPsc+5.7/-6.6  29: βPsc+8.2/-6.2 | ηPsc-6.3/-4.6  30: ηPsc-3.8/-4.2 | ηPsc-0.9/-4.3
+Merc 1:Cap25° γCap-0.6/+0.4 elong-24; 8:Aqr5° δCap+3.3/+0.1 elong-20; 15:Aqr17° βPsc-3.0/-5.1 elong-16; 22:Aqr29° βPsc+2.7/-5.1 elong-10; 30:Psc15° ηPsc-7.6/-3.0 elong-3
+Ven 1:Ari3° ηPsc+0.4/-2.1 elong+44; 8:Ari11° βAri+0.7/-3.3 elong+45; 15:Ari18° αAri+2.4/-3.7 elong+46; 22:Ari25° ηTau-4.5/-0.6 elong+46; 30:Tau3° ηTau-1.0/-0.3 elong+46
+Mars 1:Sgr23° βCap-7.2/-2.3 elong-56; 8:Sgr28° βCap-4.9/-2.4 elong-57; 15:Cap3° βCap-2.6/-2.4 elong-59; 22:Cap8° βCap-0.2/-2.5 elong-61; 30:Cap14° βCap+2.4/-2.6 elong-63
+Jup 1:Sco0° βLib+2.5/-3.3 elong-108; 8:Sco0° βSco-3.7/+0.1 elong-115; 15:Sco0° βLib+2.5/-3.3 elong-122; 22:Sco0° βLib+2.4/-3.3 elong-130; 30:Lib30° βLib+2.2/-3.3 elong-138
+Sat 1:Leo12° ρLeo+0.2/+0.7 elong+173; 8:Leo12° ρLeo-0.1/+0.7 elong+166; 15:Leo11° ρLeo-0.3/+0.7 elong+158; 22:Leo11° ρLeo-0.5/+0.7 elong+151; 30:Leo10° ρLeo-0.7/+0.7 elong+143
+-- following month:
+days: 30; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: ηPsc+1.5/-3.8 | αAri-0.5/-6.0  2: αAri+2.0/-5.5 | ηTau-5.4/-2.8  3: ηTau-2.7/-2.3 | ηTau+0.0/-2.3
+4: αTau-1.7/+2.5 | αTau+1.0/+2.4  5: βTau-1.9/-1.9 | ζTau-0.3/+1.5  6: ηGem-1.2/+1.5 | μGem+0.5/+1.3
+7: γGem+2.1/+4.6 | αGem-0.5/-3.3  8: βGem+1.5/-1.2 | ηCnc-1.4/+1.0  9: δCnc+0.9/+2.1 | εLeo-2.2/-2.5
+10: εLeo+1.9/-2.1 | αLeo-0.0/+1.8  11: ρLeo+1.4/+2.3 | θLeo+0.5/-2.4  12: βVir-0.9/+1.9 | βVir+1.3/+1.5
+13: γVir-0.2/+0.6 | γVir+1.9/+0.1  14: αVir+0.7/+2.4 | αVir+2.8/+1.9  15: αLib-2.0/+0.7 | αLib+0.1/+0.2
+16: βSco-3.4/-0.2 | δSco-1.0/+0.6  17: αSco+0.2/+1.7 | αSco+2.3/+1.2  18: θOph+1.3/-0.1 | θOph+3.5/-0.6
+19: θOph+7.5/-0.6 | θOph+9.7/-1.1  20: βCap-5.9/-3.9 | βCap-3.6/-4.4  21: βCap-0.1/-4.2 | βCap+2.3/-4.7
+22: γCap-2.4/-1.2 | γCap-0.1/-1.6  23: δCap+2.3/-1.4 | δCap+4.7/-1.7  24: βPsc-3.7/-6.5 | βPsc-1.2/-6.8
+25: βPsc+1.7/-6.5 | βPsc+4.2/-6.7  26: βPsc+7.0/-6.3 | ηPsc-7.8/-4.7  27: ηPsc-5.0/-4.2 | ηPsc-2.4/-4.4
+28: ηPsc+0.3/-3.9 | βAri-0.3/-5.4  29: αAri+0.8/-5.6 | αAri+3.4/-5.7  30: ηTau-4.0/-2.4 | ηTau-1.4/-2.5
+Merc 1:Psc17° ηPsc-6.6/-3.0 elong-2; 8:Ari1° ηPsc-0.4/-2.5 elong+6; 15:Ari15° αAri+1.2/-4.0 elong+13; 22:Ari28° ηTau-3.5/-0.7 elong+19; 30:Tau7° ηTau+1.0/-0.4 elong+21
+Ven 1:Tau4° ηTau-0.6/-0.3 elong+46; 8:Tau10° ηTau+2.3/+0.0 elong+45; 15:Tau16° αTau+0.4/+4.5 elong+44; 22:Tau21° βTau-3.2/-0.2 elong+42; 30:Tau25° βTau-1.2/-0.0 elong+39
+Mars 1:Cap15° βCap+2.8/-2.6 elong-63; 8:Cap20° γCap-2.9/+0.6 elong-65; 15:Cap25° γCap-0.6/+0.6 elong-67; 22:Aqr1° δCap+1.0/+0.4 elong-68; 30:Aqr6° δCap+3.6/+0.4 elong-70
+Jup 1:Lib30° βLib+2.2/-3.3 elong-139; 8:Lib29° βLib+1.9/-3.3 elong-146; 15:Lib28° βLib+1.6/-3.3 elong-154; 22:Lib28° βLib+1.3/-3.3 elong-161; 30:Lib27° βLib+0.9/-3.3 elong-170
+Sat 1:Leo10° ρLeo-0.7/+0.7 elong+142; 8:Leo10° ρLeo-0.9/+0.7 elong+134; 15:Leo9° ρLeo-1.0/+0.7 elong+127; 22:Leo9° ρLeo-1.1/+0.7 elong+120; 30:Leo9° ρLeo-1.2/+0.7 elong+112
+
+######## PAIR 1-21
+1. ... [...]  ‖  [... the] position of [satrap] of Babylonia, to Seleucia which is on [...]
+     ⟦x x# x# x# x# [...] ‖ [... mu-ma-ʾi-ir]-ru-ut KUR URI{ki} ana {uru}s⟧  ===ruling on the left  ===ruling on the right
+2. Month VIII, the 1st (of which followed the 30th of the preceding month), sunset to moonset: 22°; it was bright, earth[shine ...]  ‖  [Month IX, (the 1st of which was identical with) the 30th (of the preceding month), ... in the path of the stars of] Enlil in the area of Leo ... [...] ... to the area of [...]
+     ⟦{itu}APIN 1 22 na-su KUR₄# a#-[pir ...] ‖ [{itu}GAN 30 ... ina KASKAL šu-ut] {d}en-lil₂ ⟧
+3. The 3rd, clouds were in the sky, the south wind blew; in the aftern[oon ... the moon was]  ‖  [...] cubits. Night of the 6th, clouds were in the sky; the comet [...] β Capricorni [...]
+     ⟦3 DIR AN ZA ULU₃ GIN ina KIN.S[IG ... sin] ‖ [...] KUŠ₃ GE₆ 6 DIR AN ZA {mul₂}ṣal#-lum#-mu#⟧
+4. 2 cubits in front of β Arietis, the moon being 1 [...]  ‖  [... Ni]ght of the 7th, very overcast; first part of the night, rain shower. The 7th, clouds crossed the sky, it [thundered] once or twice [...]
+     ⟦a IGI MUL₂-IGI-ša₂-SAG-HUN 2 KUŠ₃ sin 1# [...] ‖ [... G]E₆ 7 ŠU₂.ŠU₂ USAN AN UTAH 7 DIR AN D[IB⟧
+5. the moon being 1 1/2 cubits low to the south. The 12th, in the afternoon, cl[ouds ...]  ‖  [... Night of the 9th, beginning of the night, the moon was] 3 1/2 cubits below α Arietis, the moon being 1/2 cubit back to the west; the north? wind blew? [...]
+     ⟦1 ½ KUŠ₃ ana ULU₃ SIG 12 ina KIN.SIG D[IR ...] ‖ [... GE₆ 9 SAG GE₆ sin S]IG MUL₂-ar₂-ša₂-SAG-H⟧
+6. 1 cubit in front of β/ζ Tauri; last part of the night, Venus was 1+[x] below β Librae [...]  ‖  [... Night] of the 10th?, beginning of the night, the moon was [...] in front of [...]
+     ⟦ ina ZALAG₂ dele-bat SIG RIN₂-ša₂-SI 1+[x ...] ‖ [... GE₆] 10? SAG GE₆ sin ina IGI M[UL₂?-x ...⟧
+7. gusty south storm; in the afternoon, rain shower. Night of the 16th, [...]  ‖  [...] ... [...]
+     ⟦-u₂ ULU₃ ŠAR₂ ina KIN.SIG AN UTAH GE₆ 16 [...] ‖ [...] x# x# x# x# [...]⟧
+[SKY of the assumed month] days: 29; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: θOph+4.4/+1.6 | θOph+8.0/+2.0  2: βCap-8.3/-0.8 | βCap-4.9/-0.4  3: βCap-1.8/-0.5 | βCap+1.4/-0.1
+4: γCap-3.5/+3.1 | γCap-0.5/+3.3  5: δCap+1.9/+3.1 | δCap+4.6/+3.3  6: βPsc-3.6/-2.1 | βPsc-1.0/-1.9
+7: βPsc+2.2/-2.2 | βPsc+4.6/-2.1  8: βPsc+7.8/-2.4 | ηPsc-7.3/-0.6  9: ηPsc-4.0/-1.0 | ηPsc-1.9/-1.0
+10: ηPsc+1.5/-1.4 | βAri+0.2/-2.8  11: αAri+2.0/-3.9 | αAri+3.9/-4.0  12: ηTau-2.8/-1.7 | ηTau-0.9/-1.7
+13: αTau-1.8/+2.1 | αTau+0.0/+2.1  14: ζTau-3.2/+0.2 | ζTau-1.4/+0.2  15: ηGem-1.7/-0.8 | ηGem+0.1/-0.9
+16: γGem+1.2/+1.4 | γGem+3.1/+1.4  17: βGem+0.1/-5.1 | θCnc-3.4/-1.7  18: θCnc+0.2/-2.0 | δCnc+1.0/-2.4
+19: εLeo-0.9/-6.9 | αLeo-2.8/-2.7  20: αLeo+0.7/-2.8 | ρLeo+0.3/-2.5  21: θLeo+0.5/-7.0 | βVir-2.9/-2.7
+22: βVir+0.4/-2.7 | γVir-2.9/-3.5  23: γVir+0.4/-3.5 | αVir-2.6/-0.9  24: αVir+0.6/-0.8 | αVir+4.0/-0.5
+25: αLib-2.6/-1.4 | αLib+1.0/-1.0  26: βLib+2.1/-4.6 | δSco-0.1/+0.6  27: αSco-0.5/+2.0 | θOph-1.8/+1.2
+28: θOph+1.0/+1.3 | θOph+5.0/+1.7  29: θOph+7.8/+1.9 | βCap-7.6/-0.7
+Merc 1:Lib24° βLib+0.2/-3.2 elong-16; 8:Sco5° βSco-1.3/-0.2 elong-13; 15:Sco16° αSco+0.6/+2.0 elong-9; 22:Sco27° θOph+0.3/+0.4 elong-6; 29:Sgr8° θOph+5.3/+0.1 elong-2
+Ven 1:Lib9° αVir+4.6/+1.7 elong-32; 8:Lib17° αLib-1.1/+0.5 elong-31; 15:Lib26° βLib+0.9/-3.2 elong-29; 22:Sco5° βSco-1.4/+0.1 elong-27; 29:Sco14° αSco-0.4/+2.6 elong-26
+Mars 1:Sgr2° θOph+2.6/+0.4 elong+21; 8:Sgr8° θOph+5.0/+0.3 elong+20; 15:Sgr13° θOph+7.5/+0.3 elong+18; 22:Sgr19° θOph+10.0/+0.3 elong+16; 29:Sgr24° βCap-6.9/-2.6 elong+15
+Jup 1:Ari24° ηTau-4.9/-2.4 elong+164; 8:Ari24° ηTau-5.3/-2.4 elong+156; 15:Ari23° αAri+4.6/-5.1 elong+148; 22:Ari22° αAri+4.3/-5.1 elong+140; 29:Ari22° αAri+4.1/-5.1 elong+132
+Sat 1:Psc15° ηPsc-7.8/-3.6 elong+124; 8:Psc15° ηPsc-7.8/-3.5 elong+117; 15:Psc15° ηPsc-7.9/-3.5 elong+110; 22:Psc15° ηPsc-7.8/-3.5 elong+103; 29:Psc15° ηPsc-7.8/-3.5 elong+96
+-- following month:
+days: 29; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: βCap-4.9/-0.6 | βCap-1.0/-0.3  2: βCap+1.7/-0.3 | γCap-2.7/+3.2  3: γCap+0.1/+3.1 | δCap+2.7/+3.2
+4: δCap+5.5/+3.1 | βPsc-2.7/-2.0  5: βPsc+0.1/-2.1 | βPsc+3.1/-2.2  6: βPsc+5.9/-2.3 | ηPsc-8.7/-0.7
+7: ηPsc-5.8/-0.9 | ηPsc-3.2/-1.0  8: ηPsc-0.2/-1.3 | βAri-1.1/-2.8  9: αAri+0.3/-3.8 | αAri+2.6/-4.0
+10: ηTau-4.4/-1.5 | ηTau-2.3/-1.7  11: ηTau+1.0/-2.0 | αTau-1.4/+2.1  12: αTau+2.0/+1.8 | ζTau-2.8/+0.2
+13: ζTau+0.6/-0.1 | ηGem-1.3/-0.8  14: γGem-0.3/+1.6 | γGem+1.7/+1.4  15: αGem+0.2/-6.5 | βGem+0.7/-5.0
+16: θCnc-1.2/-1.8 | δCnc-0.4/-2.3  17: δCnc+3.3/-2.5 | εLeo-0.0/-6.8  18: αLeo-0.6/-2.7 | ρLeo-1.2/-2.5
+19: θLeo-0.8/-6.9 | θLeo+1.7/-6.8  20: βVir-0.8/-2.6 | βVir+1.8/-2.5  21: γVir-1.0/-3.4 | γVir+1.8/-3.2
+22: αVir-1.0/-0.8 | αVir+2.1/-0.6  23: αLib-4.4/-1.5 | αLib-1.1/-1.2  24: βLib+0.0/-4.6 | δSco-2.5/+0.4
+25: βSco+0.2/-0.7 | αSco+0.8/+2.2  26: θOph-1.6/+1.2 | θOph+2.2/+1.5  27: θOph+5.0/+1.7 | θOph+8.9/+2.0
+28: βCap-7.8/-0.7 | βCap-3.9/-0.5  29: βCap-1.2/-0.4 | βCap+2.7/-0.3
+Merc 1:Sgr9° θOph+6.0/+0.1 elong-1; 8:Sgr21° βCap-8.5/-3.0 elong+3; 15:Cap2° βCap-3.3/-3.1 elong+7; 22:Cap14° βCap+2.1/-3.1 elong+12; 29:Cap25° γCap-0.7/+0.5 elong+16
+Ven 1:Sco15° αSco+0.1/+2.6 elong-26; 8:Sco24° θOph-1.2/+1.2 elong-24; 15:Sgr2° θOph+2.8/+1.1 elong-22; 22:Sgr11° θOph+6.8/+0.9 elong-21; 29:Sgr20° βCap-8.6/-2.1 elong-19
+Mars 1:Sgr25° βCap-6.6/-2.6 elong+14; 8:Cap0° βCap-4.1/-2.6 elong+13; 15:Cap6° βCap-1.6/-2.7 elong+11; 22:Cap11° βCap+0.9/-2.7 elong+9; 29:Cap17° βCap+3.4/-2.7 elong+8
+Jup 1:Ari22° αAri+4.1/-5.1 elong+131; 8:Ari22° αAri+3.9/-5.1 elong+124; 15:Ari21° αAri+3.9/-5.1 elong+117; 22:Ari21° αAri+3.9/-5.1 elong+110; 29:Ari22° αAri+4.0/-5.0 elong+103
+Sat 1:Psc15° ηPsc-7.8/-3.5 elong+95; 8:Psc15° ηPsc-7.7/-3.5 elong+88; 15:Psc16° ηPsc-7.5/-3.5 elong+81; 22:Psc16° ηPsc-7.3/-3.5 elong+74; 29:Psc16° ηPsc-7.1/-3.5 elong+67
+
+######## PAIR 1-22
+1. […] stood 2 cubits behind Mercury to the east. Night of the 25th, […]  ‖  [... Night of the 26th,] last part of the night, the moon [stood] 1 ... in front of Saturn
+     ⟦] ar₂# GU₄.UD 2 KUŠ₃ ana NIM GUB GE₆ 25# [...] ‖ [... GE₆ 26] ina# ZALAG₂# sin# ina# IGI GENNA ⟧
+2. […] 8 fingers below Saturn. The 29th, dense fog; the disk of the sun [looked] like that of the moon […]  ‖  [... The 28th,] solstice; I did not watch; all day clouds crossed the sky.
+     ⟦M.DUGUD DUGUD HAB-rat šamaš₂ GIM ša₂ sin [...] ‖ [... 28] šamaš₂# GUB NU PAP kal U₄ DIR AN DIB⟧
+3. […] 4 pān; mustard, 1 kur 1 pān 3 sūt; cress, 1 pān; sesame, 5 sūt; wool, 4 mi[nas …]  ‖  [... the equivalent was: bar]ley, 3 pānu 1 sūtu, at the end of the month, 3 pānu;
+     ⟦₀ 1 PI ŠE.GIŠ.I₃ BANIA SIG₂{ha₂} 4 m[a-na ...] ‖ [... KI.LAM še]-im 3(BARIG) 1(BAN₂) ina TIL IT⟧
+4. [… Ve]nus, in the beginning of the month, was in Capricorn, in the middle [of the month, in Aquarius, at the e]nd of the month, in Pisces; around the 3rd, […]  ‖  [...] were sold [for 1 shekel] of silver which was given in the land. At that time,
+     ⟦ITU ina GU ina TI]L ITU ina zib{me} in 3 [...] ‖ [... ana 1 GIN₂] KU₃.BABBAR ep₂-šu₂ ša₂ ina KU⟧
+5. [… the river level ro]se […,] total: 8 was the na (gauge); in the middle of the month, it receded 2½ cubits, total: 23 was the na (gauge).  ‖  [...;] Mars was in Scorpius. That month, the river level in the beginning of the month
+     ⟦PAP 8 na ina MURUB₄ ITU 2 ½ KUŠ₃ LAL PAP 23 na ‖ [...] AN ina GIR₂.TAB ITU BI ILLU ina SAG ITU⟧  ===ruling on the left
+[SKY of the assumed month] days: 29; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: βCap-3.9/-0.9 | βCap-0.7/-0.7  2: βCap+1.5/-0.6 | γCap-3.4/+2.9  3: γCap-1.1/+2.9 | δCap+1.1/+3.1
+4: δCap+3.5/+3.1 | βPsc-5.0/-2.0  5: βPsc-2.5/-2.0 | βPsc+0.3/-1.9  6: βPsc+3.0/-2.0 | βPsc+5.7/-2.0
+7: ηPsc-8.8/-0.4 | ηPsc-6.1/-0.4  8: ηPsc-3.1/-0.6 | ηPsc-0.5/-0.7  9: βAri-0.5/-2.4 | αAri+0.4/-3.2
+10: αAri+3.9/-3.5 | ηTau-3.7/-0.9  11: ηTau-0.0/-1.3 | αTau-1.9/+2.8  12: αTau+2.0/+2.4 | βTau-1.3/-2.7
+13: ζTau+1.8/+0.4 | ηGem+0.4/-0.4  14: γGem+2.1/+1.9 | αGem-0.4/-6.0  15: θCnc-3.1/-1.4 | θCnc-0.5/-1.5
+16: δCnc+2.5/-2.2 | εLeo-0.3/-6.7  17: αLeo-0.3/-2.6 | ρLeo-0.6/-2.6  18: θLeo+0.3/-7.0 | βVir-3.0/-2.9
+19: βVir+0.8/-2.8 | γVir-2.7/-3.8  20: γVir+0.8/-3.7 | αVir-2.3/-1.3  21: αVir+0.9/-1.1 | αVir+3.9/-1.0
+22: αLib-2.8/-1.9 | αLib+0.2/-1.7  23: βLib+1.0/-5.1 | δSco-1.9/-0.2  24: δSco+0.7/+0.1 | αSco+0.6/+1.5
+25: θOph-2.3/+0.5 | θOph+0.9/+0.8  26: θOph+3.2/+1.0 | θOph+6.4/+1.3  27: θOph+8.6/+1.5 | βCap-7.5/-1.2
+28: βCap-5.4/-1.0 | βCap-2.1/-0.8  29: βCap+0.0/-0.6 | βCap+3.3/-0.5
+Merc 1:Sgr27° βCap-5.4/-3.2 elong+16; 8:Cap7° βCap-1.0/-2.9 elong+19; 15:Cap13° βCap+1.9/-2.2 elong+18; 22:Cap12° βCap+1.2/-1.3 elong+9; 29:Cap4° βCap-2.7/-0.6 elong-6
+Ven 1:Sgr20° βCap-8.8/-2.5 elong+9; 8:Sgr29° βCap-4.8/-2.6 elong+10; 15:Cap8° βCap-0.8/-2.7 elong+12; 22:Cap16° βCap+3.2/-2.8 elong+14; 29:Cap25° γCap-0.8/+0.4 elong+15
+Mars 1:Sco7° δSco-0.3/+1.0 elong-34; 8:Sco12° βSco+1.7/-0.4 elong-37; 15:Sco17° αSco+1.0/+2.1 elong-39; 22:Sco22° θOph-2.1/+0.8 elong-41; 29:Sco27° θOph+0.2/+0.8 elong-43
+Jup 1:Aqr2° δCap+1.4/+0.6 elong+51; 8:Aqr3° δCap+2.1/+0.6 elong+45; 15:Aqr5° δCap+2.7/+0.6 elong+39; 22:Aqr6° δCap+3.4/+0.6 elong+34; 29:Aqr8° δCap+4.1/+0.6 elong+28
+Sat 1:Sgr11° θOph+6.7/+1.2 elong+0; 8:Sgr12° θOph+7.1/+1.2 elong-6; 15:Sgr13° θOph+7.5/+1.2 elong-12; 22:Sgr14° θOph+7.8/+1.2 elong-19; 29:Sgr15° θOph+8.2/+1.2 elong-25
+-- following month:
+days: 30; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: γCap-2.6/+2.9 | δCap-0.2/+2.9  2: δCap+2.0/+3.0 | δCap+5.2/+3.0  3: βPsc-4.1/-2.0 | βPsc-0.9/-2.1
+4: βPsc+1.4/-2.0 | βPsc+4.5/-2.1  5: βPsc+6.9/-2.1 | ηPsc-7.5/-0.5  6: ηPsc-4.9/-0.6 | ηPsc-2.0/-0.8
+7: ηPsc+0.8/-0.9 | βAri+0.4/-2.6  8: αAri+1.7/-3.4 | αAri+4.5/-3.7  9: ηTau-2.5/-1.1 | ηTau+0.2/-1.4
+10: αTau-0.8/+2.7 | αTau+1.9/+2.3  11: βTau-0.2/-2.8 | ζTau+1.5/+0.3  12: μGem+0.7/-0.5 | γGem+1.5/+1.8
+13: βGem-0.8/-4.5 | βGem+1.8/-4.8  14: θCnc+0.6/-1.5 | δCnc+1.8/-2.2  15: εLeo+0.8/-6.6 | αLeo-0.8/-2.7
+16: ρLeo+0.7/-2.4 | θLeo+0.1/-7.0  17: βVir-1.7/-2.7 | βVir+0.9/-2.8  18: γVir-1.3/-3.6 | γVir+1.4/-3.6
+19: αVir-0.9/-1.1 | αVir+1.8/-1.1  20: αLib-4.3/-1.8 | αLib-1.6/-1.8  21: βLib-0.3/-5.1 | δSco-3.5/-0.3
+22: δSco-0.5/+0.2 | αSco-1.0/+1.4  23: αSco+1.9/+1.8 | θOph-0.6/+0.7  24: θOph+2.1/+1.1 | θOph+5.0/+1.1
+25: θOph+7.5/+1.5 | βCap-8.9/-1.3  26: βCap-6.5/-1.0 | βCap-3.5/-0.9  27: βCap-1.2/-0.6 | βCap+1.9/-0.6
+28: βCap+4.1/-0.3 | γCap-0.7/+2.9  29: δCap+0.7/+3.0 | δCap+3.9/+2.9  30: βPsc-5.4/-2.0 | βPsc-2.2/-2.2
+Merc 1:Cap3° βCap-3.2/-0.6 elong-8; 8:Sgr28° βCap-5.1/-0.8 elong-20; 15:Sgr30° βCap-4.1/-1.4 elong-25; 22:Cap6° βCap-1.4/-1.9 elong-26; 30:Cap15° βCap+2.8/-2.5 elong-25
+Ven 1:Cap26° γCap-0.3/+0.4 elong+16; 8:Aqr5° δCap+2.9/+0.3 elong+17; 15:Aqr14° βPsc-4.6/-4.8 elong+19; 22:Aqr23° βPsc-0.6/-4.8 elong+20; 30:Psc2° βPsc+3.9/-4.8 elong+22
+Mars 1:Sco27° θOph+0.5/+0.8 elong-43; 8:Sgr3° θOph+2.8/+0.7 elong-45; 15:Sgr8° θOph+5.1/+0.7 elong-47; 22:Sgr13° θOph+7.4/+0.7 elong-49; 30:Sgr18° βCap-9.3/-2.3 elong-52
+Jup 1:Aqr8° δCap+4.2/+0.6 elong+27; 8:Aqr10° δCap+5.0/+0.6 elong+22; 15:Aqr11° δCap+5.7/+0.6 elong+16; 22:Aqr13° βPsc-5.0/-4.6 elong+11; 30:Aqr15° βPsc-4.1/-4.6 elong+5
+Sat 1:Sgr15° θOph+8.2/+1.2 elong-26; 8:Sgr15° θOph+8.6/+1.2 elong-32; 15:Sgr16° θOph+8.9/+1.2 elong-39; 22:Sgr17° θOph+9.2/+1.2 elong-45; 30:Sgr18° θOph+9.5/+1.2 elong-52
+
+######## PAIR 1-23
+1. […] … […] … […]  ‖  [...] 20? [...]
+     ⟦[...] x# x# [x x] x# x# x# [...] ‖ [...] 20? [...]⟧
+2. […] measured; the north wind blew. Night of the 13th, clouds […]  ‖  [... the moon was] 20? fingers [... η ] Piscium, the moon being ... [...]
+     ⟦[...] muš SI GIN GE₆ 13 DIR# [...] ‖ [... sin x MUL₂-KUR-ša₂-DUR]-nu-nu 20? SI sin ⟧
+3. [… last] part of the night, the moon was 1 cubit behind α Arietis […]  ‖  [...] Night of the 15th, last part of the night, the moon was [...] in front of η [Tauri ...]
+     ⟦]AG₂ sin ar₂ MUL₂ ar₂ ša₂ SAG HUN 1 K[UŠ₃ ...] ‖ [...] GE₆ 15 ina ZALAG₂ sin ina IGI MU[L₂.MUL₂⟧
+4. […] Night of the 16th, last part of the night, the moon was 1 [cubit] behind η Tauri […]  ‖  [... Mercury’s] first appearance [in the east ... be]highnd Mars to the east; it was bright (and) high, rising of Mercury to sunrise : 18° [...]
+     ⟦₆ 16 ina ZALAG₂ sin ar₂ MUL₂.MUL₂ 1 [KUŠ₃ ...] ‖ [... GU₄.UD ina NIM ... a]r₂ AN ana NIM IGI KU⟧
+5. […] were in the sky. The 17th, clouds were in the sky, the south wind blew … […]  ‖  [... Night of the 18th, last part of the night, the moon was] 2 cubits in front of η Geminorum. The 1[8th, ...]
+     ⟦[...] AN ZA 17 DIR AN ZA ULU₃ GIN x# [...] ‖ [... GE₆ 18 ina ZALAG₂ sin ina I]GI MUL₂-IGI-š⟧
+6. […] ½? cubit high to the north; last part of the night, Mercury was […] below γ? [Virginis …]  ‖  [...] ... Night of the 20th, last part of the night, the moon was 4 cubits below β Geminorum. The 20th, [...]
+     ⟦₃ ana SI NIM ina ZALAG₂ GU₄.UD SIG DELE? [...] ‖ [...] x# GE₆ 20 ina ZALAG₂ sin SIG MAŠ.MAŠ-ar₂⟧
+7. [… x]+1 cubit […,] the moon being 1 cubit low to the south. The 21st, the north wind bl[ew …]  ‖  [... Night of the 22nd, last part of the night, the moon was] 5 ½ cubits [below] ε Leonis, the moon being ½ cubit back to the west. The 22nd, equinox
+     ⟦1 KUŠ₃ sin 1 KUŠ₃ ana ULU₃ SIG 21 SI G[IN ...] ‖ [... GE₆ 22 ina ZALAG₂ sin SIG] SAG-A 5 ½ KUŠ₃⟧
+8. […] having passed [x]+1 cubit to the east. The 23rd, the north wind blew. Night of the 24th, […]  ‖  [... Night of the 24th, last part of the night, the moon was] 6 ½ cubits [below θ Leonis], the moon being ½ cubit back to the west. The 24th, the north wind blew.
+     ⟦ x]+1 KUŠ₃ ana NIM DIB 23 SI GIN GE₆ 24# [...] ‖ [... GE₆ 24 ina ZALAG₂ sin SIG GIŠ.KUN-A] 6 ½ ⟧
+9. [… the moon] having passed […] to the east, it stood 2 cubits in front of Mars to the west, the moon being 2 cu[bits …]  ‖  [... Night] of the 26th, last part of the night, the moon was 3 ½ cubits below γ Virginis, the moon having passed a little to the east.
+     ⟦ina IGI AN 2 KUŠ₃ ana ŠU₂ GUB sin 2 K[UŠ₃ ...] ‖ [... GE₆] 26 ina ZALAG₂ sin SIG DELE-ša₂-IGI-A⟧
+10. [… Ni]ght of the 25th, last part of the night, Mars was […] below the small star which is between […]  ‖  [...] Mars being 1 finger back to the west. The 28th, the north wind blew. The 29th, Venus’ [first appearance] in the east
+     ⟦ina ZALAG₂ AN SIG MUL₂ TUR ša₂ DAL-BA-AN [...] ‖ [...] AN 1 SI ana ŠU₂ LAL 28 SI GIN 29 dele-ba⟧
+11. […] (ideal) first appearance [on] the 28th; the north wind blew. The 29th, the north wind blew. That month, the equi[valent was: …]  ‖  [...] 3 pānu 2 sūtu; dates, 1 kurru 1 pānu 4 sūtu; mustard, 3 kurru
+     ⟦ 2# 8 IGI SI GIN 29 SI GIN ITU BI KI.[LAM ...] ‖ [... IGI ...] 3(BARIG) 2(BAN₂) ZU₂.LUM 1 GUR 1⟧
+12. […] … 1 ½ qa; wool, 3 minas. […]  ‖  [... At that time, Jupi]ter, in the beginning of the month, was in Libra, in the middle of the month, in Scorpius; around the 16th,
+     ⟦[...] x# x# 1 ½ qa SIG₂{ha₂} 3# [m]a-n[a ...] ‖ [... i-nu-šu₂ MUL₂.BABB]AR ina SAG ITU ina RIN⟧
+13. […] … […]  ‖  [... Mars, (in the beginning of the month,) was in] Leo, in the middle of the month, in Virgo; the 14th, Mars reached Virgo.
+     ⟦[...] x# [...] ‖ [... AN (ina SAG ITU) ina] A# ina# MURUB₄# ITU⟧
+[SKY of the assumed month] days: 29; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: αLib-3.5/-2.6 | αLib-0.6/-2.2  2: βLib+1.0/-6.0 | δSco-2.1/-0.8  3: αSco-1.7/+0.3 | αSco+1.0/+0.8
+4: θOph-0.5/-0.4 | θOph+2.1/+0.1  5: θOph+6.0/+0.2 | θOph+8.5/+0.7  6: βCap-6.9/-2.2 | βCap-4.6/-1.7
+7: βCap-0.5/-1.6 | βCap+1.6/-1.2  8: γCap-2.2/+2.1 | γCap-0.2/+2.5  9: δCap+3.3/+2.5 | δCap+5.1/+2.8
+10: βPsc-2.0/-2.4 | βPsc-0.2/-2.1  11: βPsc+4.1/-2.2 | βPsc+5.9/-2.0  12: ηPsc-7.2/-0.5 | ηPsc-5.5/-0.2
+13: ηPsc-1.3/-0.5 | ηPsc+0.3/-0.3  14: αAri-0.4/-2.8 | αAri+1.2/-2.7  15: ηTau-4.9/-0.4 | ηTau-3.3/-0.2
+16: ηTau+0.6/-0.7 | ηTau+2.3/-0.6  17: αTau+1.6/+3.2 | βTau-2.5/-1.6  18: ζTau+0.2/+1.3 | ηGem-2.0/+0.8
+19: μGem+0.7/+0.2 | γGem+0.9/+3.0  20: αGem-0.8/-5.3 | βGem-0.2/-3.7  21: θCnc-2.4/-0.8 | θCnc-0.2/-0.7
+22: δCnc+1.7/-1.6 | εLeo-1.4/-5.9  23: αLeo-2.4/-2.2 | αLeo+0.1/-2.1  24: ρLeo+0.4/-2.3 | θLeo-0.1/-6.6
+25: βVir-3.0/-2.8 | βVir-0.0/-2.6  26: βVir+3.1/-2.9 | γVir-0.0/-3.7  27: αVir-2.9/-1.7 | αVir+0.3/-1.4
+28: αVir+3.5/-1.6 | αLib-2.8/-2.3  29: αLib+0.5/-2.4 | βLib+1.9/-5.6
+Merc 1:Vir27° αVir-0.9/-0.7 elong+12; 8:Vir20° γVir+1.6/-2.1 elong-2; 15:Vir14° γVir-0.7/-1.1 elong-14; 22:Vir17° γVir+0.9/-0.5 elong-18; 29:Vir26° αVir-1.1/+1.8 elong-17
+Ven 1:Lib15° αLib-2.5/-3.5 elong+30; 8:Lib15° αLib-2.7/-3.8 elong+23; 15:Lib12° αLib-3.8/-3.9 elong+13; 22:Lib8° αVir+4.2/-2.6 elong+3; 29:Lib4° αVir+2.2/-2.0 elong-9
+Mars 1:Leo23° θLeo+1.9/-3.8 elong-22; 8:Leo27° βVir-2.1/+0.3 elong-25; 15:Vir1° βVir-0.1/+0.3 elong-27; 22:Vir6° βVir+1.9/+0.3 elong-30; 29:Vir10° γVir-2.3/-0.8 elong-32
+Jup 1:Lib27° βLib+1.2/-3.5 elong+42; 8:Lib29° βLib+1.8/-3.5 elong+37; 15:Sco0° βLib+2.4/-3.6 elong+31; 22:Sco1° βSco-3.2/-0.2 elong+26; 29:Sco3° βSco-2.5/-0.2 elong+20
+Sat 1:Cap14° βCap+2.1/-2.4 elong+119; 8:Cap14° βCap+2.0/-2.4 elong+112; 15:Cap14° βCap+2.0/-2.4 elong+105; 22:Cap14° βCap+2.1/-2.4 elong+98; 29:Cap14° βCap+2.1/-2.4 elong+91
+
+######## PAIR 1-24
+1. [...] ... [...]  ‖  [… (the river level) ro]se? […,] total: 28 was the na (gauge); from the 16th until the 19th, 10? […]
+     ⟦[...] x# x# x# [...] ‖ [... GI]N? PAP 28 na TA 16 EN 19 10? [...]⟧  ===ruling on the left  ===ruling on the right
+2. [Month XII, (the 1st of which was identical with) the 30th (of the preceding month), ... mea]sured; the moon stood 1 cubit behind Mercury to the east, the moon being 2 cubits low to the south. Ni[ght ...]  ‖  […] slow rain, PISAN DIB; Mercury’s first appearance in the west in Pisces?; it was bright? … […]
+     ⟦na NIM# GUB# sin 2 KUŠ₃ ana ULU₃ SIG G[E₆ ...] ‖ [...] AN# ne₂-hi PISAN DIB GU₄.UD ina ŠU₂ ina ⟧
+3. [... Night of the 3rd, the moon was] 4 1/2 cubits below β Arietis; middle part of the night, clouds crossed the sky, rain sh[ower? ...]  ‖  [… the m]oon being 5 ½ cubits low to the south. The 4th, clouds […] the sky […]
+     ⟦ 4 ½ KUŠ₃ MURUB₄-ti₃ DIR AN DIB AN U[TAH? ...] ‖ [... si]n 5 ½ KUŠ₃ ana ULU₃ SIG 4 DIR AN [...]⟧
+4. [... nn] cubits, the moon having passed a little to the east; all night gusty south wind. The 5th, clouds were in the sky, the south wind blew. Ni[ght ...]  ‖  [… begi]nning of the night, very overcast; last part of the night, rain … […]
+     ⟦l GE₆ ULU₃ ŠAR₂ 5 DIR AN ZA ULU₃ GIN G[E₆ ...] ‖ [... SA]G GE₆ ŠU₂.ŠU₂ ina ZALAG₂ AN na? x# [..⟧
+5. [... Venus] was 1 cubit 8 fingers above γ Capricorni, a little ... [...]  ‖  […] back to the west. The 8th, clouds … […]
+     ⟦GI-ša₂-SUHUR-MAŠ₂ 1 KUŠ₃ 8 SI i-ṣa x x x [...] ‖ [...] ana# SU₂# LAL# 8 DIR x# x# [...]⟧
+6. [... Night of the 9th, beginning of the night, the moon was] 1 1/2 cubits above Jupiter, the moon being 1/2 cubit back to the west; last part of the night, Venus was 1 cubit 8 fingers above δ Capricorni [...]  ‖  […] low to the south. Night of the 11th, beginning of the night, the moon was […]
+     ⟦at e MUL₂-ar₂-ša₂-SUHUR-MAŠ₂ 1 KUŠ₃ 8 SI [...] ‖ [...] ana ULU₃ SIG GE₆ 11 SAG GE₆ sin [...]⟧
+7. [... Ni]ght of the 12th, beginning of the night, the moon was 2 1/2 cubits above α Leonis, the moon being 1/2 cubit back to the west. The 12th, [...]  ‖  […] moonrise to sunset: [x]+1°, measured (despite) clouds; all night, very overcast, […]
+     ⟦LUGAL 2 ½ KUŠ₃ sin ½ KUŠ₃ ana ŠU₂ LAL 12 [...] ‖ [... x]+1 ME DIR muš kal GE₆ ŠU₂-ŠU₂# [...]⟧
+8. [...] ... around noon, rain shower. Night of the 15th, sunset to moonrise: 3°, measured (despite) clouds; last part of the night, the moon was [...]  ‖  […] 3 cubits […] α Librae … […]
+     ⟦UTAH GE₆ 15 3 GE₆ DIR muš ina ZALAG₂ sin [...] ‖ [... RI]N₂ ša₂ ULU₃ 3 KUŠ₃ x# [...]⟧
+9. [... Night of the 17th,] last part of the night, the moon was 1 1/2 cubits behind β Librae, the moon being 2 cubits low to the south [...]  ‖  […] … Night of the 19th, very overcast […]
+     ⟦-ša₂-SI 1 ½ KUŠ₃ sin 2 KUŠ₃ ana ULU₃ S[IG ...] ‖ [...] x# GE₆ 19 ŠU₂#-ŠU₂# [...]⟧
+[SKY of the assumed month] days: 30; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: ηPsc-7.4/-4.4 | ηPsc-4.4/-4.5  2: ηPsc-2.0/-4.1 | ηPsc+0.9/-4.1  3: βAri+0.2/-5.1 | αAri+1.3/-5.9
+4: αAri+3.9/-5.4 | ηTau-3.5/-2.7  5: ηTau-0.8/-2.2 | ηTau+1.8/-2.2  6: αTau+0.2/+2.6 | αTau+2.8/+2.6
+7: βTau+0.0/-1.8 | ζTau+1.5/+1.6  8: μGem-0.0/+1.5 | γGem+0.7/+4.1  9: αGem-0.9/-3.0 | βGem-0.0/-1.6
+10: ηCnc-1.7/+1.2 | γCnc-0.3/+0.3  11: εLeo-2.2/-2.2 | εLeo+0.1/-2.5  12: αLeo+0.2/+2.1 | ρLeo-0.5/+1.9
+13: θLeo+0.8/-2.1 | βVir-2.9/+1.6  14: βVir+1.7/+1.8 | γVir-2.3/+0.3  15: γVir+2.4/+0.4 | αVir-1.4/+2.2
+16: αVir+3.3/+2.2 | αLib-4.1/+0.6  17: αLib+0.4/+0.5 | βLib+0.8/-3.7  18: δSco-0.9/+1.0 | βSco+1.2/-0.9
+19: αSco+2.3/+1.6 | θOph-0.6/-0.2  20: θOph+3.3/-0.2 | θOph+5.7/-0.7  21: θOph+9.4/-0.7 | βCap-7.5/-4.1
+22: βCap-4.1/-4.0 | βCap-1.6/-4.4  23: βCap+1.6/-4.3 | γCap-3.8/-1.4  24: γCap-0.8/-1.2 | δCap+1.0/-1.6
+25: δCap+3.9/-1.3 | δCap+6.6/-1.7  26: βPsc-2.1/-6.5 | βPsc+0.7/-6.7  27: βPsc+3.3/-6.4 | βPsc+6.1/-6.6
+28: ηPsc-8.6/-4.4 | ηPsc-5.9/-4.6  29: ηPsc-3.3/-4.1 | ηPsc-0.5/-4.2  30: βAri-1.2/-5.2 | αAri-0.1/-6.0
+Merc 1:Psc13° ηPsc-8.7/-2.4 elong+12; 8:Psc25° ηPsc-3.2/-1.8 elong+17; 15:Ari3° ηPsc+0.6/-1.2 elong+19; 22:Ari6° βAri-1.3/-2.3 elong+15; 30:Ari4° ηPsc+0.7/-1.1 elong+4
+Ven 1:Cap19° γCap-3.2/+1.4 elong-41; 8:Cap28° δCap-0.2/+1.1 elong-40; 15:Aqr6° δCap+3.5/+0.9 elong-39; 22:Aqr14° βPsc-4.2/-4.4 elong-37; 30:Aqr24° βPsc+0.1/-4.6 elong-36
+Mars 1:Sco27° θOph+0.1/+1.1 elong-94; 8:Sgr0° θOph+1.7/+1.1 elong-98; 15:Sgr4° θOph+3.3/+1.0 elong-101; 22:Sgr7° θOph+4.9/+1.0 elong-104; 30:Sgr11° θOph+6.5/+0.9 elong-109
+Jup 1:Gem25° αGem-0.4/-4.4 elong+114; 8:Gem25° αGem-0.3/-4.4 elong+107; 15:Gem25° αGem-0.2/-4.4 elong+100; 22:Gem25° αGem-0.1/-4.4 elong+94; 30:Gem26° αGem+0.2/-4.4 elong+87
+Sat 1:Sgr4° θOph+3.2/+1.5 elong-87; 8:Sgr4° θOph+3.3/+1.5 elong-94; 15:Sgr4° θOph+3.4/+1.5 elong-101; 22:Sgr4° θOph+3.4/+1.5 elong-107; 30:Sgr4° θOph+3.4/+1.5 elong-115
+-- following month:
+days: 30; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: αAri+2.5/-5.5 | ηTau-4.9/-2.8  2: ηTau-2.2/-2.2 | ηTau+0.4/-2.3  3: αTau-1.2/+2.6 | αTau+1.4/+2.5
+4: βTau-1.6/-1.9 | ζTau+0.0/+1.5  5: ηGem-0.9/+1.5 | μGem+0.8/+1.3  6: αGem-2.8/-3.1 | αGem-0.4/-3.2
+7: βGem+1.6/-1.2 | ηCnc-1.4/+1.0  8: δCnc+0.9/+2.1 | εLeo-2.3/-2.5  9: εLeo+1.7/-2.1 | αLeo-0.3/+1.8
+10: ρLeo+1.1/+2.3 | θLeo+0.1/-2.4  11: βVir-1.4/+1.9 | βVir+0.7/+1.5  12: γVir-0.8/+0.6 | γVir+1.3/+0.1
+13: αVir+0.1/+2.4 | αVir+2.1/+1.9  14: αLib-2.6/+0.7 | αLib-0.6/+0.2  15: βLib+2.4/-3.6 | δSco-1.7/+0.7
+16: αSco-0.1/+1.7 | αSco+1.8/+1.2  17: θOph+1.2/-0.1 | θOph+3.2/-0.6  18: θOph+7.5/-0.6 | θOph+9.6/-1.1
+19: βCap-5.7/-4.0 | βCap-3.6/-4.4  20: βCap+0.2/-4.3 | βCap+2.3/-4.7  21: γCap-2.0/-1.3 | γCap+0.1/-1.6
+22: δCap+2.8/-1.4 | δCap+5.0/-1.7  23: βPsc-3.2/-6.6 | βPsc-0.9/-6.8  24: βPsc+2.2/-6.5 | βPsc+4.6/-6.7
+25: βPsc+7.6/-6.3 | ηPsc-7.4/-4.7  26: ηPsc-4.5/-4.2 | ηPsc-2.0/-4.4  27: ηPsc+0.9/-3.9 | βAri+0.1/-5.4
+28: αAri+1.3/-5.6 | αAri+3.8/-5.7  29: ηTau-3.5/-2.4 | ηTau-1.0/-2.4  30: ηTau+1.9/-1.9 | αTau+0.0/+2.4
+Merc 1:Ari3° ηPsc+0.4/-1.2 elong+3; 8:Psc28° ηPsc-1.8/-2.0 elong-9; 15:Psc26° ηPsc-2.8/-2.9 elong-18; 22:Psc27° ηPsc-2.1/-3.5 elong-24; 30:Ari3° ηPsc+0.5/-3.8 elong-26
+Ven 1:Aqr25° βPsc+0.7/-4.6 elong-36; 8:Psc3° βPsc+4.5/-4.7 elong-34; 15:Psc12° βPsc+8.3/-4.8 elong-32; 22:Psc20° ηPsc-5.3/-3.1 elong-31; 30:Psc30° ηPsc-0.9/-3.1 elong-29
+Mars 1:Sgr11° θOph+6.7/+0.9 elong-109; 8:Sgr14° θOph+8.0/+0.8 elong-113; 15:Sgr17° θOph+9.2/+0.7 elong-117; 22:Sgr19° βCap-9.2/-2.4 elong-122; 30:Sgr21° βCap-8.2/-2.5 elong-127
+Jup 1:Gem26° αGem+0.3/-4.4 elong+86; 8:Gem27° βGem-0.9/-2.8 elong+80; 15:Gem28° βGem-0.5/-2.8 elong+74; 22:Gem29° βGem-0.1/-2.8 elong+68; 30:Gem30° βGem+0.4/-2.8 elong+61
+Sat 1:Sgr4° θOph+3.4/+1.5 elong-116; 8:Sgr4° θOph+3.3/+1.5 elong-123; 15:Sgr4° θOph+3.2/+1.5 elong-130; 22:Sgr4° θOph+3.1/+1.5 elong-137; 30:Sgr3° θOph+2.9/+1.5 elong-145
+
+######## PAIR 1-25
+1. [...] ... [...]  ‖  [...] measured. At that time, Jupiter [...]
+     ⟦[...] x# [...] ‖ [...] muš i-nu-šu₂ MUL₂.BABBAR [...]⟧
+2. [...] they entered and [...] in it [...]  ‖  [...]
+     ⟦[... K]U₄?-uʾ u ina lib₃-b[i ...] ‖ [...] ($___$)⟧  ===ruling on the left  ===ruling on the right
+3. [Month III, the 1st (of which followed the 30th of the preceding month), ...] Night of the 2nd, the moon was [...] in front of δ Cancri [...]  ‖  [Month IV, ... Night of the] 2nd, the moon was 1/2 cubit below α Leonis. Night of the 3rd, [ ...]
+     ⟦n ina IGI MUL₂-ar₂-ša₂-ALLA-ša₂-U[LU₃ n n ...] ‖ [ŠU ... GE₆] 2# sin SIG LUGAL ½ KUŠ₃ GE₆ 3# [.⟧
+4. [... Mars was n] cubits [above Saturn], Mars being 2 fingers back to the west. The 4th, all day clouds were in the sky, the south wind bl[ew ...]  ‖  [... (the moon)] having passed [nn] cubits to the east, 2 cubits behind Saturn [...]
+     ⟦ ana ŠU₂ LAL 4 kal ME DIR AN ZA ULU₃ G[IN ...] ‖ [...] KUŠ₃ ana NIM DIB ar₂ GENNA 2 K[UŠ₃ ...]⟧
+5. [... Night of the 9th, beginn]ing of the night, the moon was 2 cubits above α Librae, the moon having passed a little to the east. Night of the 10th, beginning of the night, the moon was [...]  ‖  [... the moon was] 1 cubit [...] α Virginis, the moon being 1? cubit [...]
+     ⟦ sin i-ṣa ana NIM DIB GE₆ 10 SAG GE₆ sin [...] ‖ [... S]A₄-ša₂-ABSIN 1 KUŠ₃ sin 1? K[UŠ₃ ...]⟧
+6. [... Night of the 11th, beginning of the night, the moon was] 2 ½ cubits [behind α Scorp]ii, the moon being 4 cubits high to the north. The 11th, clouds were in the sky, the north wind blew. Night of the 12th, beginning [of the night, ...]  ‖  [...] the moon? being 2? cubits? [...]
+     ⟦I NIM 11 DIR AN ZA SI GIN GE₆ 12 SAG [GE₆ ...] ‖ [... s]in? 2?# KUŠ₃?# [...]⟧
+[SKY of the assumed month] days: 29; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: αGem+0.3/-6.1 | βGem+1.4/-4.5  2: θCnc-0.4/-0.7 | δCnc+0.8/-1.1  3: εLeo-0.8/-4.9 | αLeo-2.6/-0.7
+4: αLeo+1.4/-0.2 | ρLeo+0.8/+0.0  5: θLeo+1.8/-3.8 | βVir-2.1/+0.3  6: βVir+2.3/+0.8 | γVir-1.9/-0.3
+7: γVir+2.6/+0.2 | αVir-1.7/+2.4  8: αVir+3.0/+2.7 | αLib-4.9/+1.5  9: αLib-0.2/+1.8 | βLib-0.5/-2.0
+10: βSco-1.9/+1.5 | βSco-0.4/+1.4  11: αSco+1.5/+4.0 | θOph-2.4/+2.6  12: θOph+2.4/+2.5 | θOph+3.8/+2.3
+13: θOph+8.6/+2.2 | βCap-9.5/-0.9  14: βCap-4.8/-1.1 | βCap-3.6/-1.3  15: βCap+1.0/-1.6 | βCap+2.2/-1.8
+16: γCap-1.4/+1.2 | γCap-0.1/+1.0  17: δCap+3.4/+0.6 | δCap+4.7/+0.4  18: βPsc-2.6/-5.0 | βPsc-1.3/-5.2
+19: βPsc+2.7/-5.4 | βPsc+4.2/-5.7  20: βPsc+8.0/-5.8 | ηPsc-7.7/-4.3  21: ηPsc-4.0/-4.4 | ηPsc-2.3/-4.6
+22: ηPsc+1.4/-4.7 | βAri-0.0/-6.3  23: αAri+1.9/-7.0 | αAri+3.9/-7.1  24: ηTau-2.7/-4.3 | ηTau-0.6/-4.4
+25: αTau-1.4/-0.0 | αTau+0.9/-0.1  26: ζTau-2.3/-1.3 | ζTau+0.0/-1.3  27: ηGem-0.2/-1.6 | γGem-0.3/+1.1
+28: αGem-1.7/-6.3 | βGem-0.6/-4.6  29: θCnc-2.4/-0.9 | θCnc+0.2/-0.7
+Merc 1:Tau13° αTau-0.7/+0.8 elong-20; 8:Tau18° αTau+1.4/+1.1 elong-22; 15:Tau26° ζTau-1.7/+0.2 elong-20; 22:Gem7° ηGem-0.5/+0.2 elong-16; 29:Gem21° αGem-1.9/-4.2 elong-9
+Ven 1:Ari18° αAri+2.6/-5.6 elong-45; 8:Ari26° ηTau-4.2/-2.9 elong-44; 15:Tau3° ηTau-0.7/-2.9 elong-43; 22:Tau11° αTau-1.6/+1.5 elong-42; 29:Tau19° αTau+1.9/+1.5 elong-41
+Mars 1:Ari14° αAri+0.8/-5.0 elong-49; 8:Ari19° αAri+3.0/-5.0 elong-50; 15:Ari24° ηTau-4.9/-2.2 elong-52; 22:Ari29° ηTau-2.7/-2.2 elong-54; 29:Tau4° ηTau-0.5/-2.2 elong-56
+Jup 1:Gem7° ηGem-1.0/+0.4 elong+4; 8:Gem8° ηGem-0.2/+0.4 elong-1; 15:Gem10° μGem-0.3/+0.3 elong-6; 22:Gem11° μGem+0.4/+0.3 elong-12; 29:Gem13° μGem+1.1/+0.3 elong-17
+Sat 1:Ari16° αAri+1.5/-5.6 elong-47; 8:Ari17° αAri+1.8/-5.6 elong-53; 15:Ari18° αAri+2.1/-5.6 elong-59; 22:Ari18° αAri+2.4/-5.6 elong-65; 29:Ari19° αAri+2.6/-5.6 elong-71
+-- following month:
+days: 29; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: δCnc+2.8/-0.8 | εLeo-0.1/-4.9  2: αLeo-0.4/-0.3 | ρLeo-0.8/-0.0  3: θLeo+0.1/-4.0 | βVir-3.5/+0.3
+4: βVir+0.7/+0.7 | βVir+2.9/+0.8  5: γVir+1.0/+0.1 | γVir+3.1/+0.2  6: αVir+1.4/+2.7 | αVir+3.4/+2.7
+7: αLib-1.8/+1.7 | αLib+0.0/+1.7  8: βLib+2.7/-1.9 | βSco-2.0/+1.5  9: αSco-0.3/+4.0 | αSco+1.2/+3.9
+10: θOph+0.6/+2.6 | θOph+2.0/+2.5  11: θOph+6.7/+2.3 | θOph+8.0/+2.2  12: βCap-6.8/-1.0 | βCap-5.5/-1.1
+13: βCap-0.9/-1.5 | βCap+0.2/-1.6  14: γCap-3.2/+1.3 | γCap-2.1/+1.2  15: δCap+1.6/+0.7 | δCap+2.7/+0.6
+16: βPsc-4.4/-4.9 | βPsc-3.2/-5.1  17: βPsc+1.1/-5.4 | βPsc+2.3/-5.5  18: βPsc+6.4/-5.8 | βPsc+7.7/-5.9
+19: ηPsc-5.6/-4.5 | ηPsc-4.2/-4.5  20: ηPsc-0.2/-4.7 | ηPsc+1.3/-4.8  21: αAri+0.3/-7.1 | αAri+1.9/-7.1
+22: ηTau-4.4/-4.4 | ηTau-2.7/-4.4  23: ηTau+1.1/-4.4 | αTau-1.4/-0.1  24: αTau+2.4/-0.0 | ζTau-2.3/-1.4
+25: ζTau+1.5/-1.2 | ηGem-0.2/-1.7  26: γGem+1.0/+1.2 | αGem-1.6/-6.3  27: βGem+0.7/-4.5 | θCnc-2.3/-0.9
+28: δCnc+0.3/-1.0 | δCnc+2.9/-0.8  29: αLeo-2.8/-0.6 | αLeo-0.1/-0.3
+Merc 1:Gem23° αGem-1.0/-4.1 elong-8; 8:Cnc8° ηCnc-1.4/+0.1 elong+0; 15:Cnc22° εLeo-1.9/-3.5 elong+8; 22:Leo5° αLeo-0.2/+0.5 elong+14; 29:Leo17° θLeo-0.9/-4.0 elong+19
+Ven 1:Tau20° αTau+2.5/+1.5 elong-40; 8:Tau28° ζTau-0.7/+0.2 elong-39; 15:Gem6° ηGem-1.0/-0.2 elong-38; 22:Gem14° γGem+0.2/+2.6 elong-36; 29:Gem23° αGem-1.2/-5.0 elong-35
+Mars 1:Tau5° ηTau-0.2/-2.2 elong-56; 8:Tau9° ηTau+2.0/-2.2 elong-58; 15:Tau14° αTau-0.3/+2.2 elong-60; 22:Tau19° αTau+1.7/+2.2 elong-62; 29:Tau23° βTau-2.0/-2.7 elong-64
+Jup 1:Gem13° μGem+1.2/+0.3 elong-17; 8:Gem15° γGem+0.2/+3.1 elong-23; 15:Gem16° γGem+0.9/+3.1 elong-28; 22:Gem18° γGem+1.5/+3.1 elong-33; 29:Gem19° γGem+2.2/+3.1 elong-38
+Sat 1:Ari19° αAri+2.6/-5.6 elong-72; 8:Ari19° αAri+2.8/-5.7 elong-78; 15:Ari19° αAri+3.0/-5.7 elong-84; 22:Ari20° αAri+3.1/-5.7 elong-91; 29:Ari20° αAri+3.2/-5.7 elong-97
+
+######## PAIR 1-26
+1. 4 cubits below α Geminorum. The 15th, [... Mercury’s]  ‖  [...] 2 cubits in front of η Tauri. Night of the 21st, last part of the night, the moon was 1 2/3 cubits above α Tauri, the moon having passed 1/2 cubit to the east. Night of the 22nd, last part of the night, the moon [...]
+     ⟦G# MAŠ.MAŠ-IGI 4 KUŠ₃ 15# [... GU₄.UD ina ŠU₂] ‖ [... ina I]GI MUL₂.MUL₂ 2 KUŠ₃ GE₆ 21 ina ZAL[⟧
+2. last appearance [in the west] in Leo. Night of the 19th, last part of the night, the moon was [... β Arietis ...]  ‖  [...] having passed a little to the east. Night of the 24th, last part of the night, the moon was 6 cubits below β Geminorum, the moon being 1/2 cubit back to the west. The 24th, last appearance of Mercury in the west [...]
+     ⟦ ZALAG₂ sin [... MUL₂-IGI-ša₂-SAG-HUN N N ...] ‖ [...] i-ṣa ana NIM DIB# GE₆ 24 ina ZALAG₂ sin ⟧
+3. Night of the 22nd, last part of the night, the moon was [...] above α Tauri ... Night of the 25th, last part of the night, the moon was ...]  ‖  [... Night of the 2]6th, last part of the night, the moon was 6 cubits below ε Leonis. The 26th, the north wind blew. The 27th, moonrise to sunrise: 11°, mea[sured ...]
+     ⟦ e is-le₁₀ [N N ... GE₆ 25 ina ZALAG₂ sin ...] ‖ [... GE₆ 2]6 ina ZALAG₂ sin SIG SAG-A 6 KUŠ₃ 2⟧
+4. it stood 2 1/2 cubits in front of Mars to the west [...]  ‖  [...] until the end of the month, 2 pānu 5 sūtu; dates, 1 pānu 5 sūtu; mustard, 1 kurru 2 pānu 3 sūtu; cre[ss, ...]
+     ⟦ina IGI AN 2 ½ KUŠ₃ ana ŠU₂ GUB [...] ‖ [...] EN TIL ITU 2(BARIG) 5(BAN₂) ZU₂.LUM 1(BA⟧
+5. dates, 1 pānu 4 sūtu, at the end of the month, 1 pānu 4 sūtu [...]  ‖  [...] on the 12th, Mercury reached Virgo; around the 21st, Mercury’s last appearance in the west in the beginning of Virgo; Saturn [...]
+     ⟦IG) 4(BAN₂) ina TIL ITU 1(BARIG) 4(BAN₂) [...] ‖ [...] in 12 GU₄.UD ABSIN KUR-ad₂ in 21 GU₄.UD ⟧  ===ruling on the left  ===ruling on the right
+6. Month V, (the 1st of which was identical with) the 30th (of the preceding month), sunset to moonset: 14° 30', measured. [...]  ‖  [Month V, the 1st (of which followed the 30th of the preceding month), ... n] cubits. Night of the 3rd, the moon was 2 1/2 cubits below Saturn. Night of the 4th, beginning of the night, the moon was be[low ...]
+     ⟦NE 30 14.30 na muš [...] ‖ [{itu}NE 1 ... n] KUŠ₃# GE₆ 3 sin SIG GENNA 2 ⟧
+7. it stood 1 cubit behind Saturn to the east. The 6th, ... [...]  ‖  [...] ZI IR. The 8th, Jupiter’s first appearance in Leo; rising of Jupiter to sunrise: 11°; (ideal) first appearance on the 7th [...]
+     ⟦ar₂ GENNA 1 KUŠ₃ ana NIM GUB 6 x [...] ‖ [...] ZI IR 8 MUL₂.BABBAR ina A IGI 11 na-su i⟧
+8. 2 cubits 8 fingers. Night of the 12th, first part of the night, [...]  ‖  [...] Night of the 14th, moonrise to sunset: 5°, measured. The 14th, sunrise to moonset: 12°, measured. Night [...]
+     ⟦2 KUŠ₃ 8 SI GE₆ 12 USAN [...] ‖ [...] GE₆ 14 5 ME muš 14 12 na muš GE₆ [...]⟧
+9. The 16th, gusty north wind. Night of the 17th, last part of the night, the moon was [...]  ‖  [... Mercury’s] first appearance [in the east in] Leo; it was bright, rising of [Mercury] to sunrise: 15°; (ideal) first appearance on the 15th. Night [...]
+     ⟦16 SI ŠAR₂ GE₆ 17 ina ZALAG₂ sin [...] ‖ [... GU₄.UD ina NIM ina] x# A IGI KUR 15 na-su⟧
+10. The 9thsic, a “fall of fire” in the district of Eridu ... [...]  ‖  [...] the moon was [...] below? ... [...]
+     ⟦9 IZI.ŠUB ina KI ERI.DU₁₀ x [...] ‖ [...] sin# SIG?# MUL₂?#-[x]-ša₂#-[x ...]⟧
+11. 20 fingers in front of η Geminorum [...]  ‖  [...]
+     ⟦IGI MU[L₂-I]GI-ša₂-še-pit₂-MAŠ.MAŠ 20 S[I ...] ‖ [...]⟧
+12. last part of the night, the mo[on ...]  ‖  [...] ... [...]
+     ⟦ina ZALAG₂ s[in ...] ‖ [...] x# [...]⟧
+[SKY of the assumed month] days: 30; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: θLeo-0.4/-6.9 | θLeo+1.9/-6.7  2: βVir-0.8/-2.6 | βVir+1.4/-2.4  3: γVir-1.5/-3.4 | γVir+0.6/-3.1
+4: αVir-2.1/-0.8 | αVir-0.1/-0.6  5: αVir+3.4/-0.4 | αLib-4.5/-1.3  6: αLib-0.9/-1.1 | αLib+0.9/-0.8
+7: δSco-3.4/+0.4 | δSco-1.8/+0.7  8: βSco+1.8/-0.4 | αSco+0.4/+2.3  9: θOph-0.9/+1.3 | θOph+0.6/+1.6
+10: θOph+4.7/+1.7 | θOph+6.2/+2.0  11: βCap-8.8/-0.8 | βCap-7.4/-0.6  12: βCap-2.8/-0.5 | βCap-1.3/-0.3
+13: βCap+3.4/-0.3 | γCap-3.2/+3.1  14: δCap+1.0/+2.9 | δCap+2.4/+3.1  15: βPsc-4.0/-2.3 | βPsc-2.5/-2.2
+16: βPsc+2.6/-2.5 | βPsc+4.2/-2.4  17: ηPsc-8.1/-1.1 | ηPsc-6.5/-1.1  18: ηPsc-1.5/-1.6 | ηPsc+0.2/-1.6
+19: αAri+0.1/-4.2 | αAri+1.9/-4.2  20: ηTau-3.6/-2.0 | ηTau-1.7/-2.0  21: αTau-1.7/+1.7 | αTau+0.4/+1.7
+22: ζTau-2.3/-0.2 | ζTau-0.1/-0.2  23: ηGem-0.1/-1.3 | γGem-0.3/+1.4  24: γGem+3.5/+1.0 | βGem-0.7/-5.1
+25: θCnc-2.6/-2.0 | θCnc-0.2/-1.9  26: δCnc+1.9/-2.6 | εLeo-1.0/-6.8  27: αLeo-1.9/-2.8 | αLeo+0.6/-2.6
+28: ρLeo+1.0/-2.6 | θLeo+0.3/-6.7  29: βVir-2.6/-2.7 | βVir-0.2/-2.4  30: βVir+3.0/-2.4 | γVir-0.9/-3.1
+Merc 1:Leo19° θLeo+0.3/-4.4 elong+25; 8:Leo28° βVir-1.9/-0.8 elong+27; 15:Vir4° βVir+1.1/-1.4 elong+27; 22:Vir8° βVir+2.8/-1.9 elong+24; 30:Vir7° βVir+2.4/-2.2 elong+15
+Ven 1:Cnc16° δCnc+1.0/-3.1 elong-7; 8:Cnc13° δCnc-0.5/-3.3 elong-18; 15:Cnc11° θCnc+0.1/-2.8 elong-26; 22:Cnc11° θCnc+0.2/-2.6 elong-33; 30:Cnc14° δCnc-0.0/-2.6 elong-38
+Mars 1:Leo20° θLeo+0.8/-3.9 elong+27; 8:Leo25° βVir-3.2/+0.2 elong+24; 15:Leo29° βVir-1.1/+0.2 elong+22; 22:Vir4° βVir+0.9/+0.1 elong+20; 30:Vir9° γVir-2.9/-0.9 elong+17
+Jup 1:Leo11° ρLeo-0.3/+0.4 elong+17; 8:Leo13° ρLeo+0.4/+0.4 elong+12; 15:Leo14° ρLeo+1.1/+0.4 elong+7; 22:Leo16° ρLeo+1.8/+0.4 elong+1; 30:Leo17° θLeo-0.6/-4.0 elong-5
+Sat 1:Lib9° αVir+4.4/+2.0 elong+75; 8:Lib9° αVir+4.6/+2.0 elong+69; 15:Lib10° αLib-4.9/+0.8 elong+62; 22:Lib10° αLib-4.6/+0.8 elong+56; 30:Lib11° αLib-4.3/+0.8 elong+49
+-- following month:
+days: 29; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: γVir+2.2/-3.1 | αVir-1.6/-0.5  2: αVir+1.5/-0.4 | αVir+3.8/-0.1  3: αLib-2.7/-1.1 | αLib-0.6/-0.8
+4: βLib+0.7/-4.4 | δSco-3.2/+0.7  5: βSco-0.2/-0.5 | βSco+1.8/-0.1  6: αSco+2.3/+2.5 | θOph-1.1/+1.6
+7: θOph+2.5/+1.7 | θOph+4.4/+2.0  8: θOph+8.2/+2.1 | βCap-9.4/-0.5  9: βCap-5.4/-0.5 | βCap-3.6/-0.3
+10: βCap+0.7/-0.3 | βCap+2.4/-0.1  11: γCap-1.1/+3.0 | δCap-0.2/+3.2  12: δCap+4.5/+2.9 | βPsc-5.2/-2.0
+13: βPsc-0.3/-2.4 | βPsc+1.4/-2.3  14: βPsc+6.5/-2.7 | βPsc+8.2/-2.6  15: ηPsc-4.1/-1.4 | ηPsc-2.3/-1.4
+16: βAri-0.6/-3.4 | αAri-0.3/-4.0  17: αAri+4.5/-4.7 | ηTau-3.7/-1.9  18: ηTau+0.9/-2.5 | αTau-1.5/+1.8
+19: αTau+3.0/+1.2 | ζTau-1.7/-0.2  20: ηGem-1.5/-1.3 | μGem-0.1/-1.3  21: γGem+2.1/+1.0 | αGem-0.7/-6.6
+22: βGem+1.6/-5.4 | θCnc-1.6/-1.9  23: δCnc+0.6/-2.6 | δCnc+3.1/-2.5  24: εLeo+0.9/-7.0 | αLeo-0.8/-2.6
+25: ρLeo-0.5/-2.6 | ρLeo+2.1/-2.4  26: θLeo+1.9/-6.8 | βVir-1.5/-2.4  27: βVir+1.4/-2.5 | γVir-2.3/-3.2
+28: γVir+0.6/-3.2 | αVir-2.9/-0.6  29: αVir-0.1/-0.5 | αVir+2.5/-0.1
+Merc 1:Vir7° βVir+2.1/-2.2 elong+14; 8:Leo30° βVir-0.9/-1.8 elong+0; 15:Leo24° βVir-3.5/-0.8 elong-12; 22:Leo26° βVir-2.7/+0.1 elong-18; 29:Vir4° βVir+1.1/+0.5 elong-17
+Ven 1:Cnc14° δCnc+0.2/-2.5 elong-39; 8:Cnc18° δCnc+1.9/-2.1 elong-42; 15:Cnc23° εLeo-1.4/-6.1 elong-44; 22:Cnc28° εLeo+1.1/-5.7 elong-45; 29:Leo4° αLeo-0.3/-1.1 elong-46
+Mars 1:Vir10° γVir-2.6/-1.0 elong+17; 8:Vir15° γVir-0.5/-1.0 elong+15; 15:Vir19° γVir+1.6/-1.0 elong+13; 22:Vir24° αVir-2.4/+1.2 elong+10; 29:Vir29° αVir-0.2/+1.2 elong+8
+Jup 1:Leo18° θLeo-0.5/-4.0 elong-5; 8:Leo19° θLeo+0.2/-3.9 elong-11; 15:Leo21° θLeo+0.9/-3.9 elong-16; 22:Leo22° θLeo+1.6/-3.9 elong-21; 29:Leo23° θLeo+2.2/-3.9 elong-27
+Sat 1:Lib11° αLib-4.3/+0.8 elong+48; 8:Lib12° αLib-4.0/+0.8 elong+42; 15:Lib12° αLib-3.6/+0.8 elong+36; 22:Lib13° αLib-3.3/+0.8 elong+30; 29:Lib14° αLib-3.0/+0.8 elong+23
+
+######## PAIR 1-27
+1. [Night of the 2nd, clouds] crossed the sky, gusty wind. The 2nd, clouds crossed the sky. Night of the 3rd, clouds crossed […]  ‖  […] r[ain shower?]. The 3rd, very overcast, a little thunder, rain so that the sandal was removed. Night of the 4th, clouds crossed the sky. The 4th, very overcast, rain shower.
+     ⟦R] AN DIB IM ŠAR₂ 2 DIR AN DIB GE₆ 3 DIR [...] ‖ [...] AN# [UTAH?] 3 ŠU₂.ŠU₂ GU₃ U i AN še-ni T⟧
+2. [Until?] the 4th, the river level receded 8 fingers. Night of the 5th, very overcast, much […]  ‖  […] [...] thunder, rain DUL. The 5th, very overcast; in the afternoon lightning, thunder, rain but the sandal was not removed. Night of the 6th, lightning, thunder,
+     ⟦ LAL-is GE₆ 5 ŠU₂.ŠU₂ GIR₂ MAH GIR₂.GIR₂ [...] ‖ [...] AN DUL 5 ŠU₂.ŠU₂ ina KIN#.SIG# GIR₂ GU₃ ⟧
+3. [rain] so that the sandal was removed. The 6th, very overcast; at sunset, a little […]  ‖  […] the 7th, beginning of the night, l[ightning,] thunder, rain PISAN DIB. Night of the 8th, beginning of the night, the moon was 1/2 cubit behind η Piscium;
+     ⟦N] še-ni TUH 6 ŠU₂.ŠU₂ ki ŠU₂ šamaš₂ GU₃ [...] ‖ [...] 7 SAG GE₆ G[IR₂] GU₃ U AN PISAN DIB GE₆ ⟧
+4. [last part of the ni]ght, Jupiter, while moving back to the west, was 8 fingers above ρ Leonis. Night of the […]  ‖  […] of the night, the moon stood 2 cubits in front of Mars to the west; it was overcast. The 9th, rain DUL. Night of the 10th, very overcast. The 10th, overcast, rain shower.
+     ⟦e MUL₂-TUR-ša₂-4-KUŠ₃-ar₂-LUGAL 8 SI GE₆ [...] ‖ [...] ina IGI AN 2 KUŠ₃ ana ŠU₂ GUB ŠU₂ 9 AN D⟧
+5. Night of the 11th, first part of the night, α Tauri emerged from the moon; last […]  ‖  […] night, rain shower. The 11th, in the morning, rain shower; a rainbow stretched on the north and west side. Night of the 12th, beginning of the night, the moon was
+     ⟦₆# 11 USAN SA₄-ša₂-GU₄.AN TA ŠA₃ sin E-a [...] ‖ [...] UTAH 11 ina še-ri₃ AN UTAH TIR.AN A₂ SI ⟧
+6. 1 cubit below ζ Tauri, surrounded by a halo which was not closed; last part of […]  ‖  […] The 12th, overcast; rain shower. Night of the 13th, moonrise to sunset: 11°, measured (despite) clouds; beginning of the night, the moon was 20 fingers above γ Geminorum, the moon
+     ⟦R-ša₂-ULU₃ 1 KUŠ₃ TUR₃ NU KAD₂ NIGIN ina [...] ‖ [...] ŠU₂ AN [UTA]H GE₆ 13 11 ME DIR muš SAG G⟧
+7. having passed 1 cubit to the east. The 13th, moonset to sunrise: 5° 40'; […]  ‖  […] Night of the 14th, sunset to moonrise: 3°. The 14th, sunrise to moonset: 11°. The 13th and 14th, the cold became severe. The 15th, ... [...]
+     ⟦1 KUŠ₃# ana# NIM# DIB 13 5.40 ŠU₂ [...] ‖ [...] 14 3 GE₆ 14 11 [n]a 13 14 ŠED₇ ig-te-šir⟧
+8. Night of the 16th, last part of the night, the moon was 1/2 cubit behind α Leonis, it stood 2 cubits in front of […]  ‖  […] the west. Night of the 18th, last part [of the night, the moon] was 1 cubit behind β Virginis. Night of the 19th, last part of the night, the moon was [...] behind γ [Virginis.]
+     ⟦n ar₂ LUGAL ½ KUŠ₃ ina IGI MUL₂.BABBAR 2 [...] ‖ [...] ŠU₂ GUB GE₆ 18 ina ZAL[AG₂ sin] ar₂ GIR₃⟧
+[SKY of the assumed month] days: 30; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: βCap-2.8/-1.1 | βCap+0.4/-1.2  2: βCap+2.6/-1.6 | γCap-2.2/+1.6  3: γCap+0.1/+1.2 | δCap+2.4/+1.0
+4: δCap+4.9/+0.7 | βPsc-3.5/-4.6  5: βPsc-0.9/-5.0 | βPsc+2.1/-5.1  6: βPsc+4.9/-5.5 | βPsc+7.9/-5.6
+7: ηPsc-6.5/-4.2 | ηPsc-3.6/-4.2  8: ηPsc-0.3/-4.5 | βAri-0.7/-6.0  9: αAri+1.2/-6.9 | αAri+4.0/-6.9
+10: ηTau-2.4/-4.3 | ηTau+0.3/-4.2  11: αTau-0.0/-0.1 | αTau+2.6/+0.1  12: ζTau+0.1/-1.3 | ηGem-1.3/-1.7
+13: γGem+0.5/+1.0 | γGem+3.1/+1.3  14: βGem+0.9/-4.7 | θCnc-2.1/-1.0  15: δCnc+0.9/-1.1 | δCnc+3.5/-0.8
+16: αLeo-2.1/-0.7 | αLeo+0.5/-0.4  17: ρLeo+1.5/+0.0 | θLeo+0.9/-4.0  18: βVir-1.5/+0.3 | βVir+1.1/+0.6
+19: γVir-1.7/-0.3 | γVir+0.9/-0.0  20: αVir-2.0/+2.4 | αVir+0.7/+2.6  21: αVir+3.6/+2.7 | αLib-3.2/+1.7
+22: αLib-0.5/+1.7 | βLib+0.4/-1.8  23: βLib+3.0/-1.9 | βSco-0.3/+1.6  24: αSco-0.9/+4.1 | αSco+2.1/+4.1
+25: θOph-0.9/+2.7 | θOph+2.3/+2.7  26: θOph+4.5/+2.6 | θOph+7.7/+2.4  27: βCap-9.6/-0.6 | βCap-6.3/-0.8
+28: βCap-4.2/-1.0 | βCap-0.9/-1.2  29: βCap+1.2/-1.4 | γCap-3.4/+1.6  30: γCap-1.3/+1.4 | δCap+1.3/+1.0
+Merc 1:Cap1° βCap-3.7/-3.1 elong+17; 8:Cap11° βCap+0.5/-2.7 elong+19; 15:Cap15° βCap+2.7/-2.0 elong+17; 22:Cap11° βCap+1.0/-1.0 elong+6; 30:Cap2° βCap-3.4/-0.6 elong-12
+Ven 1:Sco25° θOph-0.3/+1.1 elong-19; 8:Sgr4° θOph+3.6/+1.0 elong-17; 15:Sgr13° θOph+7.6/+0.8 elong-16; 22:Sgr22° βCap-7.8/-2.2 elong-14; 30:Cap2° βCap-3.2/-2.3 elong-12
+Mars 1:Ari22° αAri+4.3/-4.1 elong+128; 8:Ari23° ηTau-5.4/-1.3 elong+122; 15:Ari25° ηTau-4.7/-1.2 elong+116; 22:Ari27° ηTau-3.8/-1.2 elong+111; 30:Ari30° ηTau-2.6/-1.1 elong+106
+Jup 1:Leo12° ρLeo+0.1/+0.4 elong-122; 8:Leo12° ρLeo-0.0/+0.5 elong-130; 15:Leo11° ρLeo-0.2/+0.5 elong-137; 22:Leo11° ρLeo-0.5/+0.5 elong-145; 30:Leo10° ρLeo-0.8/+0.5 elong-154
+Sat 1:Vir29° αVir-0.2/+2.0 elong-76; 8:Vir29° αVir-0.0/+2.0 elong-82; 15:Vir29° αVir+0.1/+2.0 elong-89; 22:Vir30° αVir+0.2/+2.0 elong-96; 30:Vir30° αVir+0.2/+2.0 elong-104
+
+######## PAIR 1-28
+1. [...] crossed. The 4th, clouds ... [...]  ‖  […] … the moon was surrounded by a halo. The 13th, moonset to sunrise: 5° 30′[…]
+     ⟦[...] SI? 4 DIR A[N ...] DIB 4 ‖ [...] x# sin TUR₃ NIGIN 13 5,30 ŠU₂ [...]⟧
+2. [... Night of the 7th, beginning of the night,] the moon was 1 cubit in front of α Geminorum [...]  ‖  [… sunset to] moonrise: […;] clouds, I did not watch. Night of the 17th, last part of the night, the moo[n …]
+     ⟦ SAG GE₆] sin ina IGI MAŠ.MAŠ-IGI 1 KUŠ₃ [...] ‖ [... G]E₆ DIR NU PAP GE₆ 17 ina ZALAG₂ si[n ..⟧
+3. [... Night of the 11th, beg]inning of the night, the moon was ... in front of β Virginis [...]  ‖  […] the moon was […] above θ Ophiuchi […]
+     ⟦1 S]AG GE₆ sin ina IGI GIR₃-ar₂-ša₂-A x# [...] ‖ [...] sin e MUL₂ KUR ša₂ KIR₄ šil PA [...]⟧
+4. [...] ... the 15th, very overcast, rain shower, gusty wind. Night of the 16th, [...]  ‖  […] 2 cubits 8 fingers [… Capri]corni, […] in front of Jupiter […]
+     ⟦]E₆? [1]5 ŠU₂.ŠU₂ AN UTAH IM ŠAR₂ GE₆ 16 [...] ‖ [... MA]Š₂ 2 KUŠ₃ 8 U ina IGI MUL₂.BABBAR [...⟧
+5. [... Night of the 18th, last part of the night, the moon was] 2 1/2 cubits [behind β] Scorpii. The 18th, in the afternoon, clouds crossed the sky. Night of the 19th, overcast, rain DUL; in [...]  ‖  […] Night of the 24th, last part of the night, Mars was […] below … […]
+     ⟦KIN.SIG DIR AN DIB GE₆ 19 ŠU₂ AN DUL ina [...] ‖ [...] GE₆ 24 ina ZALAG₂ AN SIG MUL₂# [...]⟧
+6. [... Night] of the 21st (and) the 21st, clouds were in the sky; the sun was surrounded by a halo. Night of the 22nd, clouds were in the sky; last part of the night, the moon was [...] below β [Capricorni ...]  ‖  […] moonrise to sunrise: […;] measured (despite) clouds; the sun [rose?] in […]
+     ⟦ 22 DIR AN ZA ina ZALAG₂ sin SIG S[I-MAŠ₂ ...] ‖ [...] KUR DIR muš šamaš₂ ina x# [...]⟧
+7. [... Night of the 23rd,] last part of the night, the moon was [nn] cubits in front of γ Capricorni. Around the 23rd, Saturn’s last appearance in Aries; clouds [...]  ‖  […] …; cress, 5 sūt; se[same, …]
+     ⟦₂ [N] KUŠ₃ in 23 GENNA ina LU ŠU₂ DIR A[N ...] ‖ [...] x# sah-le₁₀ BANIA ŠE.[GIŠ ...]⟧
+8. [... Night] of the 25th, clouds crossed the sky. The 25th, overcast, slow rain, PISAN DIB. Night of the 26th, clouds crossed the sky. The 26th, in the a[fternoon?, ...]  ‖  [… of the mo]nth, in Pisces; around the 20+[xth, …]
+     ⟦AN DIB GE₆ 26 DIR AN DIB 26 ina K[IN.SIG? ...] ‖ [... I]TU ina zib{me} in 20+[x ...]⟧
+9. [... Mercury’s] last appearance in the east in Pisces. That month, the equivalent [for 1 shekel of silver was]: barley, 2 pānu 4 sūtu 3 qa; dates, 1 pānu 1 sūtu 3 qa; mustard, [...]  ‖  […] … […]
+     ⟦ 3 qa ZU₂.LUM 1(BARIG) 1(BAN₂) 3 qa kas₃ [...] ‖ [...] x# [...]⟧
+[SKY of the assumed month] days: 29; Moon: evening | morning (x = cubits behind(+)/in front of(−) the star, y = above(+)/below(−))
+1: ηPsc+0.7/-4.8 | βAri+0.8/-6.4  2: αAri+2.1/-6.8 | ηTau-4.9/-4.2  3: ηTau-1.9/-3.9 | ηTau+1.0/-4.0
+4: αTau-0.4/+0.7 | αTau+2.4/+0.6  5: ζTau-1.4/-0.4 | ζTau+1.1/-0.4  6: ηGem+0.3/-0.5 | γGem+0.1/+2.1
+7: αGem-1.9/-5.1 | αGem+0.4/-5.1  8: βGem+2.1/-3.1 | θCnc-1.3/+0.3  9: δCnc+0.7/+0.4 | δCnc+2.7/+0.3
+10: εLeo+0.7/-3.5 | αLeo-1.7/+0.6  11: ρLeo-1.0/+1.2 | ρLeo+0.8/+1.1  12: θLeo+1.4/-2.8 | βVir-2.9/+1.2
+13: βVir+1.0/+1.6 | βVir+2.8/+1.4  14: γVir+0.5/+0.8 | γVir+2.3/+0.5  15: αVir+0.3/+3.1 | αVir+2.0/+2.8
+16: αLib-3.5/+1.9 | αLib-1.6/+1.6  17: βLib+0.6/-1.9 | βLib+2.5/-2.3  18: βSco+0.4/+1.2 | αSco-0.6/+3.3
+19: θOph-1.7/+2.1 | θOph+0.4/+1.7  20: θOph+4.5/+1.7 | θOph+6.7/+1.2  21: βCap-8.7/-1.7 | βCap-6.2/-2.2
+22: βCap-2.4/-2.3 | βCap+0.2/-2.8  23: γCap-4.1/+0.4 | γCap-1.3/-0.1  24: δCap+1.5/-0.2 | δCap+4.4/-0.7
+25: βPsc-3.6/-5.8 | βPsc-0.5/-6.2  26: βPsc+2.9/-6.1 | βPsc+6.0/-6.5  27: ηPsc-8.1/-4.6 | ηPsc-4.9/-5.0
+28: ηPsc-1.7/-4.7 | ηPsc+1.4/-5.0  29: αAri-0.3/-6.8 | αAri+2.7/-7.0
+Merc 1:Aqr20° βPsc-1.9/-3.9 elong-23; 8:Aqr23° βPsc-0.4/-4.5 elong-27; 15:Aqr29° βPsc+2.4/-5.0 elong-28; 22:Psc7° βPsc+6.2/-5.3 elong-26; 29:Psc17° ηPsc-6.5/-3.6 elong-23
+Ven 1:Aqr4° δCap+2.6/+3.2 elong-38; 8:Aqr8° δCap+4.3/+2.7 elong-42; 15:Aqr13° βPsc-5.0/-2.9 elong-44; 22:Aqr18° βPsc-2.5/-3.3 elong-45; 29:Aqr24° βPsc+0.3/-3.7 elong-46
+Mars 1:Sgr26° βCap-5.9/-2.3 elong-77; 8:Cap1° βCap-3.8/-2.4 elong-79; 15:Cap5° βCap-1.7/-2.4 elong-81; 22:Cap10° βCap+0.5/-2.5 elong-83; 29:Cap15° βCap+2.6/-2.6 elong-85
+Jup 1:Cap9° βCap-0.2/-2.2 elong-64; 8:Cap10° βCap+0.3/-2.3 elong-70; 15:Cap11° βCap+0.7/-2.3 elong-75; 22:Cap12° βCap+1.1/-2.3 elong-81; 29:Cap12° βCap+1.5/-2.3 elong-87
+Sat 1:Ari10° βAri+0.3/-4.9 elong+27; 8:Ari11° βAri+0.7/-4.9 elong+21; 15:Ari12° αAri-0.5/-5.6 elong+15; 22:Ari13° αAri-0.1/-5.6 elong+10; 29:Ari13° αAri+0.3/-5.6 elong+4

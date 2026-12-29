@@ -1,0 +1,36 @@
+control,measure,value
+positive: artificial breaks,cases,381
+positive: artificial breaks,source tablets,88
+positive: artificial breaks,right candidates,1388
+positive: artificial breaks,left candidates,1366
+positive: artificial breaks,share true shift is the best shift,0.99
+positive: artificial breaks,share true right partner in top 1 (true shift found),0.604
+positive: artificial breaks,share true right partner in top 10 (true shift found),0.819
+positive: artificial breaks,share true right partner in top 100 (true shift found),0.945
+positive: artificial breaks,share true left partner in top 1 (true shift found),0.638
+positive: artificial breaks,share true left partner in top 10 (true shift found),0.835
+positive: artificial breaks,share true left partner in top 100 (true shift found),0.942
+"all pairs, real sky",pairs,1424483
+"all pairs, real sky",median,-0.13
+"all pairs, real sky",q99,4.15
+"all pairs, real sky",q99.9,7.01
+"all pairs, real sky",max,37.26
+"all pairs, real sky",share with total >= 8,0.000504
+"all pairs, real sky",share with total >= 10,0.000126
+"all pairs, real sky",share with total >= 15,0.000013
+negative: sky shuffled between records,pairs,1424483
+negative: sky shuffled between records,median,-0.17
+negative: sky shuffled between records,q99,4.53
+negative: sky shuffled between records,q99.9,7.71
+negative: sky shuffled between records,max,32.0
+negative: sky shuffled between records,share with total >= 8,0.000812
+negative: sky shuffled between records,share with total >= 10,0.000203
+negative: sky shuffled between records,share with total >= 15,0.000015
+negative: dated diaries of different years,pairs,104383
+negative: dated diaries of different years,median,-1.15
+negative: dated diaries of different years,q99,5.89
+negative: dated diaries of different years,q99.9,9.71
+negative: dated diaries of different years,max,22.07
+negative: dated diaries of different years,share with total >= 8,0.002912
+negative: dated diaries of different years,share with total >= 10,0.000891
+negative: dated diaries of different years,share with total >= 15,0.000096

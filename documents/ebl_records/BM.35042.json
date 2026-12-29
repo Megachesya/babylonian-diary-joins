@@ -1,0 +1,269 @@
+{
+ "museumNumber": {
+  "prefix": "BM",
+  "number": "35042",
+  "suffix": ""
+ },
+ "accession": {
+  "prefix": "Sp-II",
+  "number": "572",
+  "suffix": ""
+ },
+ "publication": "",
+ "acquisitions": [],
+ "description": "Astronomical Diary. LBAT 652.",
+ "cdliImages": [],
+ "collection": "Babylon",
+ "legacyScript": "NB",
+ "traditionalReferences": [
+  "ADART 4 188–189",
+  "ADART 4, 188–189",
+  "LBAT 652",
+  "LBAT No. 652",
+  "LBAT no. 652",
+  "LBAT, 652",
+  "LBAT, No. 652",
+  "LBAT, no. 652",
+  "Pinches, LBAT 652",
+  "Pinches, LBAT No. 652",
+  "Pinches, LBAT no. 652",
+  "Pinches, LBAT, 652",
+  "Pinches, LBAT, No. 652",
+  "Pinches, LBAT, no. 652"
+ ],
+ "museum": "THE_BRITISH_MUSEUM",
+ "width": {},
+ "length": {},
+ "thickness": {},
+ "joins": [],
+ "record": [
+  {
+   "user": "Hunger",
+   "type": "Transliteration",
+   "date": "2024-02-21T14:50:34.058199"
+  }
+ ],
+ "folios": [
+  {
+   "name": "JS",
+   "number": "II 694b"
+  }
+ ],
+ "signs": "ABZ374 ABZ1 ABZ206 ABZ449\nX ABZ427 ABZ480 ABZ480 ABZ480 ABZ112 ABZ579 ABZ13 ABZ586 X X\nABZ112 ABZ579 ABZ13 ABZ586 ABZ427 4 ABZ112 ABZ579 ABZ13 ABZ586\n4 ABZ112 ABZ579 ABZ13 ABZ586 ABZ427 ABZ598a\nABZ592 ABZ598a ABZ112 ABZ579 ABZ13 ABZ586 ABZ598\nABZ70 ABZ7 ABZ148 ABZ480 ABZ449 ABZ598 ABZ112 ABZ579 ABZ554 ABZ13 ABZ586\nABZ108 ABZ75 ABZ75 ABZ570 ABZ74 ABZ318 ABZ411 ABZ411 ABZ411 ABZ570 ABZ74 ABZ318\nABZ112 ABZ579 ABZ554 ABZ13 ABZ586 ABZ427 ABZ411 ABZ115 ABZ427 ABZ411 ABZ411 ABZ411\nABZ480 ABZ433 ABZ537 ABZ427 11 ABZ1 ABZ393 ABZ1 ABZ69\nABZ427 12 ABZ115 ABZ427 ABZ411 ABZ411 ABZ411 ABZ592\nABZ115 ABZ427 ABZ411 ABZ411 ABZ411 ABZ308 ABZ296 ABZ335 ABZ598a ABZ318\nABZ112 ABZ579 ABZ374 ABZ115 ABZ427 ABZ411 ABZ411 ABZ411 ABZ592\nX ABZ570 ABZ427 ABZ112 ABZ579 ABZ374 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411\nX X X X X ABZ1 ABZ69 ABZ592\nABZ13 ABZ586 ABZ49 ABZ206\nX ABZ427 17 ABZ115 ABZ427\nX ABZ545 ABZ13 ABZ411 ABZ536 17 ABZ112 ABZ579 ABZ13 ABZ586\nABZ411 ABZ411 ABZ411 ABZ570 ABZ318 ABZ480 ABZ49 ABZ592\nABZ1 ABZ393 ABZ545 ABZ545 19 ABZ112 ABZ579 ABZ13 ABZ586\nABZ296 ABZ77 ABZ480 ABZ318 ABZ411 ABZ411 ABZ411 ABZ570 ABZ318\nABZ427 21 ABZ112 ABZ579 ABZ13 ABZ537 ABZ1 ABZ393\nABZ112 ABZ579 ABZ13 ABZ537 ABZ13 ABZ411 ABZ536 22 ABZ322 ABZ532\nABZ112 ABZ579 ABZ13 ABZ537 23 X X ABZ1 ABZ393 ABZ13 ABZ308 ABZ393 ABZ597 ABZ49 ABZ570 ABZ411 ABZ13 4 ABZ411 ABZ480 ABZ545 ABZ481\nABZ49 ABZ570 ABZ74 ABZ318 24 ABZ545\nABZ411 ABZ411 ABZ411 ABZ74 ABZ318 ABZ480 ABZ433 ABZ537",
+ "notes": {
+  "text": "",
+  "parts": []
+ },
+ "references": [
+  {
+   "id": "RN808a",
+   "type": "COPY",
+   "pages": "no. 652",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "RN808a",
+    "type": "book",
+    "title": "Late Babylonian Astronomical and Related Texts",
+    "title-short": "LBAT",
+    "author": [
+     {
+      "family": "Pinches",
+      "given": "Theophilus G."
+     },
+     {
+      "family": "Strassmaier",
+      "given": "Johann"
+     }
+    ],
+    "editor": [
+     {
+      "family": "Sachs",
+      "given": "Abraham"
+     },
+     {
+      "family": "Schaumberger",
+      "given": "Johann"
+     }
+    ],
+    "collection-title": "Brown University Studies",
+    "container-title-short": "LBAT",
+    "publisher": "Brown University Press",
+    "publisher-place": "Providence, RI",
+    "issued": {
+     "date-parts": [
+      [
+       1955
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "RN3551",
+   "type": "DISCUSSION",
+   "pages": "275",
+   "notes": "Astronomical Diary. LBAT 652.",
+   "linesCited": [],
+   "document": {
+    "id": "RN3551",
+    "author": [
+     {
+      "family": "Leichty",
+      "given": "Erle"
+     },
+     {
+      "family": "Finkel",
+      "given": "Irving L."
+     },
+     {
+      "family": "Walker",
+      "given": "Christopher B.F."
+     }
+    ],
+    "title": "Catalogue of the Babylonian Tablets in the British Museum. Volumes IV-V",
+    "publisher": "Zaphon",
+    "publisher-place": "Münster",
+    "collection-title": "Dubsar",
+    "container-title-short": "Dubsar",
+    "collection-number": "10",
+    "title-short": "Catalogue of the Babylonian Tablets in the British Museum",
+    "volume": "4-5",
+    "type": "book",
+    "issued": {
+     "date-parts": [
+      [
+       2019
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "hunger2022astronomical",
+   "type": "EDITION",
+   "pages": "188–189",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "hunger2022astronomical",
+    "author": [
+     {
+      "family": "Hunger",
+      "given": "Hermann"
+     }
+    ],
+    "title": "Astronomical Diaries and Related Texts from Babylonia: Volume IV. Undated Diaries and Addenda",
+    "publisher": "Verlag der Österreichischen Akademie der Wissenschaften",
+    "publisher-place": "Wien",
+    "collection-title": "Astronomical Diaries and Related Text from Babylonia",
+    "container-title-short": "ADART",
+    "type": "book",
+    "citation-label": "hunger2022astronomical",
+    "issued": {
+     "date-parts": [
+      [
+       2022
+      ]
+     ]
+    },
+    "collection-number": "4",
+    "DOI": "10.1553/978OEAW90325"
+   }
+  },
+  {
+   "id": "RN698",
+   "type": "DISCUSSION",
+   "pages": "203, 217",
+   "notes": "Astronomical Diary. Hunger, ADART IV, Undated Diaries: p. 188–189.",
+   "linesCited": [],
+   "document": {
+    "id": "RN698",
+    "author": [
+     {
+      "given": "Joachim",
+      "family": "Oelsner"
+     }
+    ],
+    "title": "Materialien zur babylonischen Gesellschaft und Kultur in hellenistischer Zeit",
+    "publisher": "Eötvös Loránd Tudományegyetem",
+    "publisher-place": "Budapest",
+    "URL": "http://books.google.com/books/about/Materialien_zur_babylonischen_Gesellscha.html?id=Mb1tAAAAMAAJ",
+    "type": "book",
+    "citation-label": "RN698",
+    "issued": {
+     "date-parts": [
+      [
+       1986
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "uncuratedReferences": [
+  {
+   "document": "Brinkman 1976 A Catalogue of cuneiform sources pertaining to specific monarchs of the Kassite Dynasty MSKH 1",
+   "pages": [
+    269
+   ],
+   "searchTerm": null
+  },
+  {
+   "document": "Brinkman 1976 A Catalogue of cuneiform sources pertaining to specific monarchs of the Kassite Dynasty [2] MSKH 1",
+   "pages": [
+    276
+   ],
+   "searchTerm": null
+  },
+  {
+   "document": "Brinkman 1977 Materials and Studies for Kassite History 1. A Catalogue of Cuneiform Sources Pertaining to Specific Monarchs of the Kassite Dynasty MSKH 1",
+   "pages": [
+    269
+   ],
+   "searchTerm": null
+  }
+ ],
+ "genres": [
+  {
+   "category": [
+    "CANONICAL",
+    "Technical",
+    "Astronomy",
+    "Astronomical Diaries"
+   ],
+   "uncertain": false
+  }
+ ],
+ "introduction": {
+  "text": "",
+  "parts": []
+ },
+ "script": {
+  "period": "Late Babylonian",
+  "periodModifier": "None",
+  "uncertain": false,
+  "sortKey": 16
+ },
+ "externalNumbers": {
+  "cdliNumber": "P364792",
+  "bmIdNumber": "W_Sp-II-572"
+ },
+ "projects": [],
+ "datesInText": [],
+ "archaeology": {
+  "excavationNumber": null,
+  "site": null,
+  "isRegularExcavation": false,
+  "date": null,
+  "findspotId": null,
+  "findspot": null,
+  "isFindspotUncertain": null,
+  "siteId": null
+ },
+ "dossiers": [],
+ "namedEntities": [],
+ "realia": [],
+ "atf": "@obverse\n1. [...] muš ina GUB IGI [...]\n#tr.en: […,] measured; it could be seen while (the sun) stood there […]\n2. [...] x# GE₆ 3 DIR AN ZA x# [x]\n#tr.en: […] … Night of the 3rd, clouds were in the sky, … […]\n3. [...] DIR AN ZA GE₆ 4 DIR AN ZA\n#tr.en: […] clouds were in the sky. Night of the 4th, clouds were in the sky.\n4. [...] 4 DIR AN ZA GE₆ 5\n#tr.en: […] The 4th, clouds were in the sky. Night of the 5th,\n5. [...] SIG 5 DIR AN ZA 8?\n#tr.en: […] low. The 5th, clouds were in the sky. The 8th?,\n6. [... na-s]u in 1 IGI 8 DIR SAL AN ZA\n#tr.en: [… first appearance …,] rising of […] to sunrise: […;] (ideal) first appearance on the 1st. The 8th, thin clouds were in the sky.\n7. [... DU]R nu-nu 2 ½ KUŠ₃ sin 2 ½ KUŠ₃\n#tr.en: [… the moon was] 2 ½ cubits [… η] Piscium, the moon being 2 ½ cubits\n8. [... DIR] SAL AN ZA GE₆ 10 SAG GE₆ sin\n#tr.en: […] thin [clouds] were in the sky. Night of the 10th, beginning of the night, the moon was\n9. [...] ana NIM DIB GE₆ 11 ina ZALAG₂ dele-bat\n#tr.en: […] having passed […] to the east. Night of the 11th, last part of the night, Venus was\n10. [...] GE₆ 12 SAG GE₆ sin SIG\n#tr.en: […] Night of the 12th, beginning of the night, the moon was […] below\n11. [... S]AG GE₆ sin e is le₁₀ 5 KUŠ₃\n#tr.en: [… be]ginning of the night, the moon was 5 cubits above α Tauri.\n12. [...] DIR muš SAG GE₆ sin SIG\n#tr.en: […] measured (despite) clouds; beginning of the night, the moon was […] below\n13. [... x]+2 GE₆ DIR muš ina ZALAG₂ sin\n#tr.en: […] sunset to moonrise: [x]+2°, measured (despite) clouds; last part of the night, the moon was\n14. [...] x# [x x x] x# dele-bat SIG\n#tr.en: […] … […] … Venus was […] below\n15. [...] AN ZA ULU₃ GIN\n#tr.en: […] were in the sky, the south wind blew.\n@reverse\n1. [...] x# GE₆ 17 SAG GE₆\n#tr.en: […] … Night of the 17th, beginning of the night,\n2. [...] x# ŠU₂ AN DUL 17 DIR AN ZA\n#tr.en: […] … overcast, rain DUL. The 17th, clouds were in the sky.\n3. [...] sin 2 KUŠ₃ ana ULU₃ SIG\n#tr.en: […] the moon being 2 cubits low to the south.\n4. [... ina] ZALAG₂ ŠU₂.ŠU₂ 19 DIR AN ZA\n#tr.en: […] last part of the night, very overcast. The 19th, clouds were in the sky.\n5. [... GIŠ].KUN 1 KUŠ₃ sin 2 KUŠ₃\n#tr.en: [(…) Night of the 20th, the moon was] 1 cubit [… ϑ] Leonis, the moon being 2 cubits\n6. [... G]E₆ 21 DIR AN DIB ina ZALAG₂\n#tr.en: [… Ni]ght of the 21st, clouds crossed the sky; last part of the night,\n7. [... DI]R AN DIB AN DUL 22 kal ME\n#tr.en: [… clou]ds crossed the sky, rain DUL. The 22nd, all day,\n8. [...] DIR AN DIB 23 x# x# ina ZALAG₂ AN? e RIN₂ ša₂ ULU₃ 2? U? AN 4 U ana ŠU₂ LAL\n#tr.en: […] clouds crossed the sky. The 23rd, …; last part of the night, Mars? was 2? fingers above α Librae, Mars being 4 fingers back to the west.\n9. [...] ULU₃ 2 ½ KUŠ₃ 24 ŠU₂\n#tr.en: […] 2½ cubits […] southern […] The 24th,\n10. [... si]n? ½ KUŠ₃ ana NIM DIB\n#tr.en: […, the moo]n? having passed ½ cubit to the east.",
+ "hasPhoto": true
+}

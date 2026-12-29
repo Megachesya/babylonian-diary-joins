@@ -1,0 +1,191 @@
+{
+ "museumNumber": {
+  "prefix": "BM",
+  "number": "46193",
+  "suffix": ""
+ },
+ "accession": {
+  "prefix": "1881,0706",
+  "number": "654",
+  "suffix": ""
+ },
+ "publication": "",
+ "acquisitions": [],
+ "description": "Astronomical Diary.",
+ "cdliImages": [],
+ "collection": "Babylon",
+ "legacyScript": "NB",
+ "traditionalReferences": [
+  "ADART 4 494–495",
+  "ADART 4, 494–495"
+ ],
+ "museum": "THE_BRITISH_MUSEUM",
+ "width": {},
+ "length": {},
+ "thickness": {},
+ "joins": [],
+ "record": [
+  {
+   "user": "Hunger",
+   "type": "Transliteration",
+   "date": "2024-02-23T13:36:48.725572"
+  }
+ ],
+ "folios": [
+  {
+   "name": "JS",
+   "number": "II 621a"
+  }
+ ],
+ "signs": "ABZ411 ABZ411 ABZ411 ABZ112 ABZ579 ABZ13 ABZ586 ABZ52 ABZ214\n4 ABZ342 ABZ70 ABZ142 ABZ75 ABZ545 ABZ148\n\nABZ427 ABZ570 ABZ545 ABZ545 ABZ427 ABZ480 ABZ480 ABZ480 ABZ411 ABZ411 ABZ411 ABZ306 ABZ376\nABZ306 ABZ13 ABZ572 ABZ318 ABZ480 ABZ433 ABZ206\nABZ427 ABZ598 ABZ115 ABZ427 ABZ411 ABZ411 ABZ411 ABZ306 ABZ376 ABZ306 ABZ597 ABZ367 ABZ69 ABZ74 ABZ74\n9 ABZ545 ABZ545 ABZ427 ABZ411 ABZ115 ABZ427\nABZ306 ABZ151 ABZ570 ABZ318 ABZ411 ABZ411 ABZ411\nABZ480 ABZ49 ABZ592",
+ "notes": {
+  "text": "",
+  "parts": []
+ },
+ "references": [
+  {
+   "id": "RN3551",
+   "type": "DISCUSSION",
+   "pages": "620",
+   "notes": "Astronomical Diary.",
+   "linesCited": [],
+   "document": {
+    "id": "RN3551",
+    "author": [
+     {
+      "family": "Leichty",
+      "given": "Erle"
+     },
+     {
+      "family": "Finkel",
+      "given": "Irving L."
+     },
+     {
+      "family": "Walker",
+      "given": "Christopher B.F."
+     }
+    ],
+    "title": "Catalogue of the Babylonian Tablets in the British Museum. Volumes IV-V",
+    "publisher": "Zaphon",
+    "publisher-place": "Münster",
+    "collection-title": "Dubsar",
+    "container-title-short": "Dubsar",
+    "collection-number": "10",
+    "title-short": "Catalogue of the Babylonian Tablets in the British Museum",
+    "volume": "4-5",
+    "type": "book",
+    "issued": {
+     "date-parts": [
+      [
+       2019
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "hunger2022astronomical",
+   "type": "EDITION",
+   "pages": "494–495",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "hunger2022astronomical",
+    "author": [
+     {
+      "family": "Hunger",
+      "given": "Hermann"
+     }
+    ],
+    "title": "Astronomical Diaries and Related Texts from Babylonia: Volume IV. Undated Diaries and Addenda",
+    "publisher": "Verlag der Österreichischen Akademie der Wissenschaften",
+    "publisher-place": "Wien",
+    "collection-title": "Astronomical Diaries and Related Text from Babylonia",
+    "container-title-short": "ADART",
+    "type": "book",
+    "citation-label": "hunger2022astronomical",
+    "issued": {
+     "date-parts": [
+      [
+       2022
+      ]
+     ]
+    },
+    "collection-number": "4",
+    "DOI": "10.1553/978OEAW90325"
+   }
+  },
+  {
+   "id": "RN698",
+   "type": "DISCUSSION",
+   "pages": "203, 217",
+   "notes": "Astronomical Diary. Hunger, ADART IV, Undated Diaries: p. 494–495.",
+   "linesCited": [],
+   "document": {
+    "id": "RN698",
+    "author": [
+     {
+      "given": "Joachim",
+      "family": "Oelsner"
+     }
+    ],
+    "title": "Materialien zur babylonischen Gesellschaft und Kultur in hellenistischer Zeit",
+    "publisher": "Eötvös Loránd Tudományegyetem",
+    "publisher-place": "Budapest",
+    "URL": "http://books.google.com/books/about/Materialien_zur_babylonischen_Gesellscha.html?id=Mb1tAAAAMAAJ",
+    "type": "book",
+    "citation-label": "RN698",
+    "issued": {
+     "date-parts": [
+      [
+       1986
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "uncuratedReferences": [],
+ "genres": [
+  {
+   "category": [
+    "CANONICAL",
+    "Technical",
+    "Astronomy",
+    "Astronomical Diaries"
+   ],
+   "uncertain": false
+  }
+ ],
+ "introduction": {
+  "text": "",
+  "parts": []
+ },
+ "script": {
+  "period": "Late Babylonian",
+  "periodModifier": "None",
+  "uncertain": false,
+  "sortKey": 16
+ },
+ "externalNumbers": {
+  "cdliNumber": "P558505",
+  "bmIdNumber": "W_1881-0706-654"
+ },
+ "projects": [],
+ "datesInText": [],
+ "archaeology": {
+  "excavationNumber": null,
+  "site": null,
+  "isRegularExcavation": false,
+  "date": null,
+  "findspotId": null,
+  "findspot": null,
+  "isFindspotUncertain": null,
+  "siteId": null
+ },
+ "dossiers": [],
+ "namedEntities": [],
+ "realia": [],
+ "atf": "@fragment  \n1'. [...] 30 DIR AN ZA# ITU?# [BI? ...]\n#tr.en: […] The 30th, clouds were in the sky. [That?] month,? […]\n2'. [...] 4?# ma-na i-nu-šu₂ in [...]\n#tr.en: [… wool,] 4 minas. At that time, around […]\n3'. [...]\n#tr.en: […] \n$ blank\n$ single ruling\n4'. [... G]E₆ 2 ŠU₂.ŠU₂ GE₆ 3 sin ar₂ MU[L₂ ...]\n#tr.en: [… Ni]ght of the 2nd, very overcast. Night of the 3rd, the moon was […] behind … […]\n5'. [...] ar₂ AN ⅔ KUŠ₃ ana NIM GUB [...]\n#tr.en: […] it stood ⅔ cubit behind Mars to the east […]\n6'. [... GE₆] 8?# SAG GE₆ sin ar₂ MUL₂ ar₂ š[a₂ še-pit₂ MAŠ-MAŠ? ...]\n#tr.en: [… Night] of the 8th?, beginning of the night, the moon was […] behind [μ? Geminorum …]\n7'. [...] 9 ŠU₂.ŠU₂ GE₆ 10 SAG [GE₆ ...]\n#tr.en: […] The 9th, very overcast. Night of the 10th, beginning [of the night, …]\n8'. [...] ar₂ LUGAL 2 KUŠ₃ sin# [...]\n#tr.en: [… the moon was] 2 cubits behind α Leonis, the moon being […]\n9'. [...] ana# ULU₃ [SIG ...]\n#tr.en: [… low] to the south. […]",
+ "hasPhoto": true
+}

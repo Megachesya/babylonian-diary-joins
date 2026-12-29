@@ -1,0 +1,73 @@
+join_no,month_begins_near,day_shift,night,part,body,reference,axis,written_cubits,written,counted
+1,-373-10-03,0,25,morning,Venus,Mercury,y,0.04,1 finger above,yes
+1,-373-10-03,0,25,morning,Saturn,α Lib,x,0.5,½ cubit behind,yes
+1,-373-10-03,0,26,morning,Moon,Saturn,x,-1,1 cubit in front of,yes
+1,-373-11-01,-1,16,morning,Moon,β Gem,x,1.17,[x]+1 cubit 4 fingers behind,yes
+1,-373-11-01,-1,20,morning,Moon,β Vir,x,-2,2 cubits in front of,yes
+1,-373-11-01,-1,21,morning,Moon,γ Vir,x,-2.67,2⅔ cubits in front of,yes
+1,-373-11-01,-1,22,morning,Moon,α Vir,x,-2.5,2½ cubits in front of,yes
+2,-191-10-30,0,9,evening,Moon,η Psc,x,-2.5,2½ cubits in front of,yes
+2,-191-10-30,0,11,morning,Venus,α Lib,y,0.5,½ cubit above,yes
+2,-191-10-30,0,13,evening,Moon,α Tau,y,5,5 cubits above,yes
+2,-191-10-30,0,14,evening,Moon,β Tau,y,-0.83,⅚ cubit below,yes
+2,-191-10-30,0,18,morning,Moon,ε Leo,y,-2,2 cubits low to the south,yes
+2,-191-10-30,0,23,morning,Mars,α Lib,y,0.08,2? fingers above,yes
+2,-191-10-30,0,24,morning,Moon,α Lib,x,-2.5,2½ cubits in front of,yes
+2,-191-10-30,0,25,morning,Moon,β Lib,y,-4,4 cubits below,yes
+3,-187-10-04,0,16,morning,Moon,α Gem,x,-1,1? cubit in front of,yes
+3,-187-10-04,0,21,morning,Moon,β Vir,y,-1.67,1⅔? cubits (side lost),yes
+3,-187-10-04,0,25,morning,Moon,α Lib,y,-2,2 cubits below,yes
+3,-187-11-03,0,3,evening,Moon,Venus,x,-1,1 cubit in front of,yes
+4,-375-10-25,0,5,evening,Moon,δ Cap,x,2,2 cubits behind,yes
+4,-375-10-25,0,6,morning,Venus,α Vir,y,1.83,1⅚ cubits above,yes
+4,-375-10-25,0,10,evening,Moon,α Ari,x,1.83,1⅚ cubits behind,yes
+5,-111-04-21,0,3,evening,Moon,γ Gem,y,4,4 cubits (above),yes
+5,-111-04-21,0,9,evening,Moon,Saturn,y,-3,3 cubits below,yes
+5,-111-04-21,0,11,evening,Moon,α Vir,y,-1.5,1½ cubits below,yes
+5,-111-04-21,0,26,morning,Moon,Venus,x,-0.5,½ cubit back to the west (night 26),yes
+5,-111-04-21,0,27,morning,Moon,Venus,x,-0.5,½ cubit back to the west (night 27),no
+6,-156-05-08,0,3,evening,Moon,β Gem,y,-2,2 cubits below,yes
+7,-82-12-10,0,27,morning,Mars,α Sco,y,2.67,2⅔ cubits above,yes
+8,-300-11-03,0,10,evening,Moon,η Psc,x,,in front of (distance lost),yes
+8,-300-11-03,0,11,morning,Mars,β Lib,y,-3.5,2+ below (3½ on the copy BM 40079),yes
+8,-300-11-03,0,19,morning,Moon,α Leo,x,0.83,20 fingers behind,yes
+9,-378-02-03,0,18,morning,Moon,Jupiter,x,-1,1 cubit in front of,yes
+10,-248-02-07,0,8,evening,Moon,γ Gem,x,2,2 cubits behind,yes
+10,-248-02-07,0,12,evening,Moon,ρ Leo,x,1.5,1½ cubits behind,yes
+10,-248-02-07,0,20,morning,Moon,θ Oph,x,2,2 cubits behind,yes
+11,-321-08-29,0,6,morning,Mars,α Leo,y,0.25,6 fingers above,yes
+11,-321-08-29,0,9,evening,Moon,β Cap,x,-1,1 cubit in front of,yes
+12,-324-08-02,0,22,evening,Mars,α Lib,y,-0.33,8 fingers below,yes
+12,-324-08-02,0,24,morning,Moon,γ Cnc,x,-2,2 cubits in front of,yes
+12,-324-08-02,0,24,morning,Moon,η Cnc,x,-2,2 cubits in front of (star restored in the edition),no
+12,-324-08-02,0,27,evening,Mars,β Lib,y,-4.5,4½ cubits below,yes
+13,-269-02-28,0,22,morning,Moon,β Cap,y,-2.33,2 cubits 8 fingers below,yes
+13,-269-02-28,0,22,morning,Moon,Jupiter,x,,in front of (distance lost),yes
+13,-270-11-02,0,9,evening,Moon,η Psc,x,,in front of (distance lost),yes
+13,-270-11-02,0,21,morning,Moon,β Vir,x,,in front of (distance lost),yes
+13,-270-11-02,0,22,morning,Mars,α Lib,y,,obv. 19: body and night lost; 1 [...],yes
+13,-270-11-02,0,23,morning,Moon,α Vir,x,,in front of (distance lost),yes
+13,-270-11-02,0,25,morning,Moon,α Lib,x,-1,obv. 19 as restored in the edition: 1 [cubit in front of],no
+14,-122-05-23,0,10,evening,Moon,β Sco,y,1.5,1½ cubits (above),yes
+14,-122-05-23,0,12,evening,Moon,θ Oph,x,3.5,3½ cubits behind,yes
+14,-122-06-21,0,7,evening,Moon,α Lib,x,-1.5,1½ cubits in front of,yes
+14,-122-06-21,0,8,evening,Moon,β Lib,x,2,2 cubits behind,yes
+14,-122-06-21,0,9,evening,Moon,α Sco,y,4,4 cubits above,yes
+14,-122-06-21,0,15,evening,Moon,δ Cap,x,1.5,1½ cubits (side lost),yes
+15,-96-04-05,0,12,evening,Moon,α Vir,x,2.5,2½ cubits behind,yes
+15,-96-04-05,0,21,morning,Moon,δ Cap,x,,behind (distance lost),yes
+16,-108-07-15,0,7,evening,Moon,β Lib,x,1.5,1½ cubits behind,yes
+16,-108-07-15,0,20,morning,Moon,η Tau,x,-2,2 cubits in front of,yes
+17,-221-02-08,0,5,evening,Moon,Mars,x,0.67,⅔ cubit behind,yes
+17,-221-02-08,0,6,evening,Moon,α Tau,y,3,3 cubits above,yes
+18,-284-10-08,0,11,evening,Moon,Mars,x,,Mars entered the moon in this night,yes
+18,-284-10-08,0,11,morning,Moon,Mars,x,,Mars entered the moon in this night,yes
+18,-284-10-08,0,12,evening,Moon,η Psc,x,1.5,1½ cubits behind,yes
+18,-284-10-08,0,13,evening,Moon,α Ari,x,2.5,2½ cubits behind,yes
+19,-125-03-28,0,8,evening,Moon,ρ Leo,x,-1.5,1½ cubits in front of,yes
+19,-125-03-28,0,12,evening,Moon,α Vir,x,0.5,½ cubit behind,yes
+20,-123-07-31,0,20,morning,Venus,α Vir,y,1.5,1½ cubits above,yes
+21,-102-04-12,0,27,evening,Venus,η Gem,y,1,1 cubit (side lost),yes
+23,-172-04-05,0,14,evening,Moon,α Lib,x,-0.5,½ cubit in front of,yes
+24,-129-09-06,0,25,morning,Moon,Mars,x,-2,2 cubits in front of (night lost),yes
+25,-183-10-31,0,4,evening,Moon,γ Cap,x,-3,3? cubits in front of,yes

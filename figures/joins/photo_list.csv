@@ -1,0 +1,52 @@
+fragment,accession,joined_group_on_photo,photo_available,photo_url,record_url,catalogue_height_cm,catalogue_width_cm,catalogue_thickness_cm
+VAT 1777,,,no (eBL and CDLI have none; checked 24 December 2026),,https://www.ebl.lmu.de/library/VAT.1777,4 (inventory sketch),2 (inventory sketch),
+BM 36622,"1880,0617,352",BM 36622+BM 37169+BM 37454,yes,https://www.ebl.lmu.de/api/fragments/BM.36622/photo,https://www.ebl.lmu.de/library/BM.36622,7.5,4.0,3.0
+BM 36684,"1880,0617,416",,yes,https://www.ebl.lmu.de/api/fragments/BM.36684/photo,https://www.ebl.lmu.de/library/BM.36684,,,
+BM 40096,"1881,0201,61",,yes,https://www.ebl.lmu.de/api/fragments/BM.40096/photo,https://www.ebl.lmu.de/library/BM.40096,,,
+BM 35042,Sp-II 572,,yes,https://www.ebl.lmu.de/api/fragments/BM.35042/photo,https://www.ebl.lmu.de/library/BM.35042,,,
+BM 34711,Sp-II 200,"BM 34711+1882-7-4, 131+Sp-III 249",yes,https://www.ebl.lmu.de/api/fragments/BM.34711/photo,https://www.ebl.lmu.de/library/BM.34711,11.0,18.0,5.0
+BM 45673,"1881,0706,70",,yes,https://www.ebl.lmu.de/api/fragments/BM.45673/photo,https://www.ebl.lmu.de/library/BM.45673,,,
+BM 46068,"1881,0706,515",,yes,https://www.ebl.lmu.de/api/fragments/BM.46068/photo,https://www.ebl.lmu.de/library/BM.46068,,,
+BM 42803,"1881,0701,567",BM 42803+BM 42974,yes,https://www.ebl.lmu.de/api/fragments/BM.42803/photo,https://www.ebl.lmu.de/library/BM.42803,,,
+BM 34096,Sp 195,,yes,https://www.ebl.lmu.de/api/fragments/BM.34096/photo,https://www.ebl.lmu.de/library/BM.34096,12.5,14.5,
+BM 46148,"1881,0706,604",,yes,https://www.ebl.lmu.de/api/fragments/BM.46148/photo,https://www.ebl.lmu.de/library/BM.46148,,,
+BM 36724,"1880,0617,457",BM 36724+BM 36792+BM 36920,yes,https://www.ebl.lmu.de/api/fragments/BM.36724/photo,https://www.ebl.lmu.de/library/BM.36724,16.0,15.1,5.0
+BM 36993,"1880,0617,737",,yes,https://www.ebl.lmu.de/api/fragments/BM.36993/photo,https://www.ebl.lmu.de/library/BM.36993,,,
+BM 45656,"1881,0706,50","BM 45656+1881-7-6, 58+1881-7-6, 65+1881-7-6, 69",yes,https://www.ebl.lmu.de/api/fragments/BM.45656/photo,https://www.ebl.lmu.de/library/BM.45656,11.0,12.0,
+BM 35062,Sp-II 595,,yes,https://www.ebl.lmu.de/api/fragments/BM.35062/photo,https://www.ebl.lmu.de/library/BM.35062,,,
+BM 42128,"1881,0625,751",,yes,https://www.ebl.lmu.de/api/fragments/BM.42128/photo,https://www.ebl.lmu.de/library/BM.42128,,,
+BM 41497,"1881,0625,110",,yes,https://www.ebl.lmu.de/api/fragments/BM.41497/photo,https://www.ebl.lmu.de/library/BM.41497,,,
+BM 46009,"1881,0706,455",,yes,https://www.ebl.lmu.de/api/fragments/BM.46009/photo,https://www.ebl.lmu.de/library/BM.46009,,,
+BM 34870,Sp-II 377,,yes,https://www.ebl.lmu.de/api/fragments/BM.34870/photo,https://www.ebl.lmu.de/library/BM.34870,,,
+BM 46030,"1881,0706,476","BM 46030+1881-7-6, 495",no (eBL has none; checked 24 December 2026),https://www.ebl.lmu.de/api/fragments/BM.46030/photo,https://www.ebl.lmu.de/library/BM.46030,13.0,11.0,
+BM 35307,Sp-II 878,,yes,https://www.ebl.lmu.de/api/fragments/BM.35307/photo,https://www.ebl.lmu.de/library/BM.35307,,,
+BM 34093,Sp 192,BM 34093+BM 35758+Sp 544,yes,https://www.ebl.lmu.de/api/fragments/BM.34093/photo,https://www.ebl.lmu.de/library/BM.34093,12.5,17.0,4.0
+BM 32775,"1876,1117,2547",,yes,https://www.ebl.lmu.de/api/fragments/BM.32775/photo,https://www.ebl.lmu.de/library/BM.32775,,,
+BM 35771,Sp-III 294,,yes,https://www.ebl.lmu.de/api/fragments/BM.35771/photo,https://www.ebl.lmu.de/library/BM.35771,,,
+BM 34794,Sp-II 287,BM 34794+BM 34919+BM 34990+BM 35071+BM 35329+Sp-II 904,yes,https://www.ebl.lmu.de/api/fragments/BM.34794/photo,https://www.ebl.lmu.de/library/BM.34794,,,
+BM 32490,"1876,1117,2227",BM 32490+BM 41848,yes,https://www.ebl.lmu.de/api/fragments/BM.32490/photo,https://www.ebl.lmu.de/library/BM.32490,9.0,13.0,3.5
+BM 32330,"1876,1117,2062",,yes,https://www.ebl.lmu.de/api/fragments/BM.32330/photo,https://www.ebl.lmu.de/library/BM.32330,,,
+BM 45645,"1881,0706,39",,yes,https://www.ebl.lmu.de/api/fragments/BM.45645/photo,https://www.ebl.lmu.de/library/BM.45645,7.2,10.0,5.0
+BM 45798,"1881,0706,216",,yes,https://www.ebl.lmu.de/api/fragments/BM.45798/photo,https://www.ebl.lmu.de/library/BM.45798,,,
+BM 32890,"1877,1114,20",,yes,https://www.ebl.lmu.de/api/fragments/BM.32890/photo,https://www.ebl.lmu.de/library/BM.32890,10.5,7.5,
+BM 41973,"1881,0625,595",,yes,https://www.ebl.lmu.de/api/fragments/BM.41973/photo,https://www.ebl.lmu.de/library/BM.41973,,,
+BM 35841,Sp-III 371,,yes,https://www.ebl.lmu.de/api/fragments/BM.35841/photo,https://www.ebl.lmu.de/library/BM.35841,,,
+BM 34892,Sp-II 401,BM 34892+BM 45646+BM 45710+BM 45985,yes,https://www.ebl.lmu.de/api/fragments/BM.34892/photo,https://www.ebl.lmu.de/library/BM.34892,,,
+BM 46193,"1881,0706,654",,yes,https://www.ebl.lmu.de/api/fragments/BM.46193/photo,https://www.ebl.lmu.de/library/BM.46193,,,
+BM 40106,"1881,0201,71",,yes,https://www.ebl.lmu.de/api/fragments/BM.40106/photo,https://www.ebl.lmu.de/library/BM.40106,,,
+BM 35645,Sp-III 157,,yes,https://www.ebl.lmu.de/api/fragments/BM.35645/photo,https://www.ebl.lmu.de/library/BM.35645,,,
+BM 45927,"1881,0706,362","BM 45927+BM 46260+1881-7-6, 384",yes,https://www.ebl.lmu.de/api/fragments/BM.45927/photo,https://www.ebl.lmu.de/library/BM.45927,20.0,19.5,3.5
+BM 46154,"1881,0706,612",,yes,https://www.ebl.lmu.de/api/fragments/BM.46154/photo,https://www.ebl.lmu.de/library/BM.46154,,,
+BM 45708,"1881,0706,114","BM 45708+1881-7-6, 158",yes,https://www.ebl.lmu.de/api/fragments/BM.45708/photo,https://www.ebl.lmu.de/library/BM.45708,11.5,21.1,4.4
+BM 45813,"1881,0706,233",,yes,https://www.ebl.lmu.de/api/fragments/BM.45813/photo,https://www.ebl.lmu.de/library/BM.45813,8.3,4.5,
+BM 35751,Sp-III 273,,yes,https://www.ebl.lmu.de/api/fragments/BM.35751/photo,https://www.ebl.lmu.de/library/BM.35751,,,
+BM 45947,"1881,0706,385",,yes,https://www.ebl.lmu.de/api/fragments/BM.45947/photo,https://www.ebl.lmu.de/library/BM.45947,,,
+BM 35598,Sp-III 108,,yes,https://www.ebl.lmu.de/api/fragments/BM.35598/photo,https://www.ebl.lmu.de/library/BM.35598,,,
+BM 35331,Sp-II 905,BM 35331+Sp-II 1012,yes,https://www.ebl.lmu.de/api/fragments/BM.35331/photo,https://www.ebl.lmu.de/library/BM.35331,12.0,16.5,3.5
+BM 35344,Sp-II 918,,yes,https://www.ebl.lmu.de/api/fragments/BM.35344/photo,https://www.ebl.lmu.de/library/BM.35344,,,
+BM 45988,"1881,0706,431",,yes,https://www.ebl.lmu.de/api/fragments/BM.45988/photo,https://www.ebl.lmu.de/library/BM.45988,,,
+BM 35416,Sp-II 1002,,yes,https://www.ebl.lmu.de/api/fragments/BM.35416/photo,https://www.ebl.lmu.de/library/BM.35416,,,
+BM 36616,"1880,0617,346",,yes,https://www.ebl.lmu.de/api/fragments/BM.36616/photo,https://www.ebl.lmu.de/library/BM.36616,,,
+BM 36883,"1880,0617,624",,yes,https://www.ebl.lmu.de/api/fragments/BM.36883/photo,https://www.ebl.lmu.de/library/BM.36883,,,
+BM 35054,Sp-II 587,,yes,https://www.ebl.lmu.de/api/fragments/BM.35054/photo,https://www.ebl.lmu.de/library/BM.35054,,,
+BM 35276,Sp-II 845,,yes,https://www.ebl.lmu.de/api/fragments/BM.35276/photo,https://www.ebl.lmu.de/library/BM.35276,,,

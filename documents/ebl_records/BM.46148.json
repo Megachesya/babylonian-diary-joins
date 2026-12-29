@@ -1,0 +1,191 @@
+{
+ "museumNumber": {
+  "prefix": "BM",
+  "number": "46148",
+  "suffix": ""
+ },
+ "accession": {
+  "prefix": "1881,0706",
+  "number": "604",
+  "suffix": ""
+ },
+ "publication": "",
+ "acquisitions": [],
+ "description": "Astronomical Diary.",
+ "cdliImages": [],
+ "collection": "Babylon",
+ "legacyScript": "NB",
+ "traditionalReferences": [
+  "ADART 4 490",
+  "ADART 4, 490"
+ ],
+ "museum": "THE_BRITISH_MUSEUM",
+ "width": {},
+ "length": {},
+ "thickness": {},
+ "joins": [],
+ "record": [
+  {
+   "user": "Hunger",
+   "type": "Transliteration",
+   "date": "2026-11-30T22:15:58.334917"
+  }
+ ],
+ "folios": [
+  {
+   "name": "JS",
+   "number": "II 620c"
+  }
+ ],
+ "signs": "ABZ75 ABZ60 ABZ322 ABZ427 ABZ545 ABZ545 ABZ112 ABZ597 ABZ295 ABZ307 ABZ597 ABZ206 X\nABZ308 ABZ74 ABZ74 ABZ597 ABZ295 ABZ537 4 ABZ318 ABZ411 ABZ411 ABZ411 ABZ142 ABZ586 ABZ480 ABZ433 ABZ537 ABZ480 ABZ480 ABZ480 ABZ112 ABZ579 ABZ13 ABZ586 ABZ112\nABZ318 ABZ322 ABZ427 ABZ545 ABZ545 ABZ1 ABZ393 ABZ13 ABZ411 ABZ319 ABZ598a ABZ322 ABZ532 ABZ545 ABZ545 ABZ13 X\nABZ151 ABZ480 ABZ74 ABZ318 ABZ322 ABZ427 ABZ545 ABZ545 ABZ10 ABZ10 ABZ10 ABZ107 ABZ13 ABZ411 ABZ536 ABZ295 ABZ598n1 X\nABZ411 ABZ411 ABZ411 ABZ74 ABZ318 ABZ480 ABZ545 ABZ481 ABZ592 ABZ144 ABZ480 ABZ480 ABZ480 ABZ480 ABZ318 ABZ411 ABZ411 ABZ411 ABZ74 ABZ318 ABZ480 ABZ545 ABZ481 9\nABZ70 ABZ7 ABZ148 ABZ598 ABZ449 ABZ427 11 ABZ115 ABZ427 ABZ411 ABZ411 ABZ411 ABZ592 ABZ78 ABZ431 ABZ597 ABZ461 ABZ1 ABZ1 ABZ480 ABZ74 ABZ318\nABZ13 ABZ411 ABZ319 ABZ142 ABZ586 ABZ49 ABZ206 ABZ427 14 ABZ598b ABZ473 ABZ532 ABZ112 ABZ579 ABZ75 ABZ60\nX ABZ470 11 ABZ70 ABZ374 ABZ1 ABZ538 ABZ592 ABZ545 ABZ15 ABZ411\nABZ461 ABZ545 ABZ411 ABZ411 ABZ411 ABZ570 ABZ545 ABZ15 ABZ545 ABZ68 ABZ457\nX ABZ318 ABZ411 ABZ411 ABZ112 ABZ206 ABZ427 21\nABZ396 ABZ533 ABZ206 ABZ397 ABZ427 24\nABZ396 ABZ533 ABZ206 ABZ397 26\nX ABZ148 28 ABZ449 ABZ52 ABZ214\nX X X X X",
+ "notes": {
+  "text": "",
+  "parts": []
+ },
+ "references": [
+  {
+   "id": "RN3551",
+   "type": "DISCUSSION",
+   "pages": "619",
+   "notes": "Astronomical Diary.",
+   "linesCited": [],
+   "document": {
+    "id": "RN3551",
+    "author": [
+     {
+      "family": "Leichty",
+      "given": "Erle"
+     },
+     {
+      "family": "Finkel",
+      "given": "Irving L."
+     },
+     {
+      "family": "Walker",
+      "given": "Christopher B.F."
+     }
+    ],
+    "title": "Catalogue of the Babylonian Tablets in the British Museum. Volumes IV-V",
+    "publisher": "Zaphon",
+    "publisher-place": "Münster",
+    "collection-title": "Dubsar",
+    "container-title-short": "Dubsar",
+    "collection-number": "10",
+    "title-short": "Catalogue of the Babylonian Tablets in the British Museum",
+    "volume": "4-5",
+    "type": "book",
+    "issued": {
+     "date-parts": [
+      [
+       2019
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "hunger2022astronomical",
+   "type": "EDITION",
+   "pages": "490",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "hunger2022astronomical",
+    "author": [
+     {
+      "family": "Hunger",
+      "given": "Hermann"
+     }
+    ],
+    "title": "Astronomical Diaries and Related Texts from Babylonia: Volume IV. Undated Diaries and Addenda",
+    "publisher": "Verlag der Österreichischen Akademie der Wissenschaften",
+    "publisher-place": "Wien",
+    "collection-title": "Astronomical Diaries and Related Text from Babylonia",
+    "container-title-short": "ADART",
+    "type": "book",
+    "citation-label": "hunger2022astronomical",
+    "issued": {
+     "date-parts": [
+      [
+       2022
+      ]
+     ]
+    },
+    "collection-number": "4",
+    "DOI": "10.1553/978OEAW90325"
+   }
+  },
+  {
+   "id": "RN698",
+   "type": "DISCUSSION",
+   "pages": "203, 217",
+   "notes": "Astronomical Diary. Hunger, ADART IV, Undated Diaries: p. 490.",
+   "linesCited": [],
+   "document": {
+    "id": "RN698",
+    "author": [
+     {
+      "given": "Joachim",
+      "family": "Oelsner"
+     }
+    ],
+    "title": "Materialien zur babylonischen Gesellschaft und Kultur in hellenistischer Zeit",
+    "publisher": "Eötvös Loránd Tudományegyetem",
+    "publisher-place": "Budapest",
+    "URL": "http://books.google.com/books/about/Materialien_zur_babylonischen_Gesellscha.html?id=Mb1tAAAAMAAJ",
+    "type": "book",
+    "citation-label": "RN698",
+    "issued": {
+     "date-parts": [
+      [
+       1986
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "uncuratedReferences": [],
+ "genres": [
+  {
+   "category": [
+    "CANONICAL",
+    "Technical",
+    "Astronomy",
+    "Astronomical Diaries"
+   ],
+   "uncertain": false
+  }
+ ],
+ "introduction": {
+  "text": "",
+  "parts": []
+ },
+ "script": {
+  "period": "Late Babylonian",
+  "periodModifier": "None",
+  "uncertain": false,
+  "sortKey": 16
+ },
+ "externalNumbers": {
+  "cdliNumber": "P558484",
+  "bmIdNumber": "W_1881-0706-604"
+ },
+ "projects": [],
+ "datesInText": [],
+ "archaeology": {
+  "excavationNumber": null,
+  "site": null,
+  "isRegularExcavation": false,
+  "date": null,
+  "findspotId": null,
+  "findspot": null,
+  "isFindspotUncertain": null,
+  "siteId": null
+ },
+ "dossiers": [],
+ "namedEntities": [],
+ "realia": [],
+ "atf": "@fragment flake\n1. [... NU] PAP kal GE₆ ŠU₂.ŠU₂ SI ša₂ PA MAR GAR GIN x# [...]\n#tr.en: [… I did not] watch; all night, very overcast, the north wind, which was set to the west side, blew … […]\n2. [... e MAŠ.MAŠ ša₂ S]IPA 4 KUŠ₃ sin i-ṣa ana NIM DIB 3 DIR AN ZA SI# [...]\n#tr.en: [… the moon was] 4 cubits [above γ Gemino]rum, the moon having passed a little to the east. The 3@sup{rd}, clouds were in the sky, the north wind […]\n3. [...] KUŠ₃ kal GE₆ ŠU₂.ŠU₂ ina ZALAG₂ AN# UTAH 5 kal ME ŠU₂.ŠU₂ AN x# [...]\n#tr.en: […] cubits […,] all night, very overcast; last part of the night, rain shower. The 5@sup{th}, all day, very overcast, rain … […]\n4. [... LU]GAL 1 ½ KUŠ₃ kal GE₆ ŠU₂.ŠU₂ GIR₂ GIR₂.GIR₂ USAN AN DUL-hat 7 x# [...]\n#tr.en: […] 1½ cubits [… α Leo]nis; all night, very overcast, lightning flashed continuously; first part of the night, rain DUL. The 7@sup{th}, … […]\n5. [...] sin# ½ KUŠ₃ ana ŠU₂ LAL SIG GENNA 3 KUŠ₃ sin ½ KUŠ₃ ana ŠU₂ LAL 9 [...]\n#tr.en: […] the moon being ½ cubit back to the west, 3 cubits below Saturn, the moon being ½ cubit back to the west. The 9@sup{th}, […]\n6. [... na]-su# in 8 IGI GE₆ 11 SAG GE₆ sin SIG SA₄ ša₂ ABSIN 1 ½ [KUŠ₃ ...]\n#tr.en: [… visibi]lity interval of […;] (ideal) first appearance on the 8@sup{th}. Night of the 11@sup{th}, beginning of the night, the moon was 1½ [cubits] below α Virginis […]\n7. [... A]N UTAH i-ṣa ULU₃ GIN GE₆ 14 6,40 ME DIR NU [PAP ...]\n#tr.en: […] a little [r]ain shower, the south wind blew. Night of the 14@sup{th}, moonrise to sunset: 6° 40′; clouds, I did not [watch …]\n8. [...] x# 15 11 na muš ina KIN.SIG ŠU₂# GU₃ [U ...]\n#tr.en: […] … The 15@sup{th}, sunrise to moonset: 11°, measured; in the afternoon, overcast, thun[der …]\n9. [...] KI ŠU₂ šamaš₂ U 2-šu₂ GU₃#-šu₂ ŠUB-d[i ...]\n#tr.en: […] with sunset, it thundered twice […]\n10. [...] x# KUŠ₃ 20 SI GIN GE₆ 21 [...]\n#tr.en: […] … cubits […] The 20@sup{th}, the north wind blew. Night of the 21@sup{st}, […]\n11. [...] ŠAR₂#{meš} GIN-ʾu GE₆ 24 [...]\n#tr.en: […] gusty [… winds] blew. Night of the 24@sup{th}, […]\n12. [... ŠA]R₂{meš} GIN-ʾu 26 [...]\n#tr.en: [… gu]sty [… winds] blew. The 26@sup{th}, […]\n13. [...] x# in# 28 IGI ITU B[I ...]\n#tr.en: […] … (ideal) first appearance on the 28@sup{th}. That month, […]\n14. [...] x# x# x# x# x# [...]\n#tr.en: […] … […]",
+ "hasPhoto": true
+}

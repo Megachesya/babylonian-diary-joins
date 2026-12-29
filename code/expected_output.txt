@@ -1,0 +1,227 @@
+# SPDX-License-Identifier: MIT | Copyright (c) 2026 Megachesya
+# Log of 'bash code/run_all.sh 4' on a clean copy holding only code/ and data/corpus/, with a new virtual environment
+# made from code/requirements.txt. Machine: x86-64 Linux, 16 CPUs, 4 threads used, no GPU, 24 December 2026.
+# Peak memory of an earlier identical run (including file cache): 11.9 GB. Size of output/: 2.0 GB.
+# Two complete runs gave identical rankings and controls (571 s and 804 s).
+
+Python 3.12.16
+threads: 4; CPUs in the machine: 16
+
+=== a) sky table 721-41 BC
+sky table: 248370 days, 8410 month beginnings, 28 s
+--- step time: 29 s
+
+=== b) month posteriors of every fragment
+month posteriors: 1554 records, 1127 with at least one datable entry, 0 parse errors, 68 s
+--- step time: 68 s
+
+=== c) text seam scores, all pairs, all shifts
+sky: 2339 chunks compared pairwise, 1 s
+text: 1525 left pieces x 1544 right pieces, 600 signs in the model
+text seams done (1525, 1544, 201), 85 s
+--- step time: 87 s
+
+=== d) combined ranking (sky + text)
+ranking: 1424483 ordered pairs, 7009 with total >= 5.0 written to ranking.csv, 32 s
+--- step time: 33 s
+
+=== f1) line-by-line dating of candidate pairs
+line dating: 4991 pairs checked, 3943 with a shift proposal, 12 s
+--- step time: 13 s
+
+=== f2) sky across the break
+sky across the break: 900 proposals re-dated, 856 in ranking_across_break.csv, 56 s
+--- step time: 56 s
+
+=== g) narrative order
+narrative order: 945 undated pieces scanned, 10266 candidates, 108 s
+narrative order: 3211 pairs in ranking_narrative.csv, 206 s
+--- step time: 207 s
+
+=== e) proposed joins in the rankings
+
+Rankings: d = text + sky (1424483 ordered pairs), f = sky across the break (856), g = narrative order (3211)
+Each cell: overall rank / rank of the right piece among candidates for the left / rank of the left among candidates for the right.
+left       right      status               expected    | d: ranks             found        ok         | f: ranks       found  ok  | g: ranks       found  ok
+BM.36622   BM.36684   proposed             oo+8 rr-4   | 6/1/1                oo+8 rr-4    yes        | 3/1/1          oo+8   yes | 8/1/1          rr-4   yes
+BM.40096   BM.35042   proposed             oo+0 rr+0   | 1/1/1                rr+0 oo+0    yes        | 1/1/1          rr+0   yes | 2/1/1          rr+0   yes
+VAT.1777   BM.34711   proposed             fo-7        | 4895/3/19            fo-7         yes        | 59/1/1         fo-7   yes | 13/1/1         fo-7   yes
+BM.45673   BM.46068   proposed             of+5        | 160/1/1              of+5         yes        | 18/1/1         of+5   yes | absent                
+BM.46009   BM.34870   proposed             rr+0        | 373/1/1              rr+0         yes        | absent                    | 9/1/1          rr+0   yes
+BM.46030   BM.35307   proposed             rf+2        | 33/1/1               rf+2         yes        | 8/1/1          rf+2   yes | 5/1/1          rf+2   yes
+BM.34093   BM.32775   proposed             rf+12       | 76/2/1               rf+12        yes        | 36/1/1         rf+12  yes | 3/1/1          rf+12  yes
+BM.35771   BM.34794   proposed             rr-14       | 168/1/1              rr-14 oo-4   yes        | 28/1/1         rr-14  yes | absent                
+BM.45645   BM.45798   proposed             oo+1        | 216/1/1              oo-2 rr-2*   no         | 6/1/1          oo-2*  no  | 6/1/1          oo-2*  no
+BM.32890   BM.41973   proposed             of+0        | 1158/1/1             of+0         yes        | absent                    | absent                
+BM.35841   BM.34892   proposed             fr-3        | 387/1/5              fr-3         yes        | absent                    | 48/1/1         fr-3   yes
+BM.46193   BM.40106   proposed             fr-2        | 105605/89/134        fr-2         yes        | absent                    | 128/1/1        fr-2   yes
+BM.35645   BM.45927   proposed             oo-1        | 14/1/1               rr-25 oo-1   other side | absent                    | absent                
+BM.34096   BM.46148   proposed             of+0        | 28/1/1               of+0         yes        | absent                    | 1/1/1          of+0   yes
+BM.36724   BM.36993   proposed             of+12       | 6548/26/1            of+12        yes        | 21/1/1         of+12  yes | absent                
+BM.45656   BM.35062   proposed             of+10       | 3443/15/2            of+10        yes        | 224/1/1        of+10  yes | 112/2/1        of+10  yes
+BM.32490   BM.32330   proposed             rr-4        | 4149/18/5            rr-4 oo+15   yes        | absent                    | 7/1/1          rr-4   yes
+BM.46154   BM.45708   proposed             fo+0        | 3944/4/13            fo+0         yes        | absent                    | 57/1/1         fo+0   yes
+BM.45813   BM.35751   proposed             of+3        | 11269/2/24           of+3         yes        | 344/1/2        of+3   yes | 750/1/2        of+3   yes
+BM.45947   BM.35598   proposed             oo+1        | 1191/1/2             oo+1 rr-4    yes        | 4/1/1          oo+1   yes | 4/1/1          oo+1   yes
+BM.35331   BM.35344   proposed             rf-4        | 488/9/1              rf-4         yes        | 73/1/1         rf-4   yes | 16/1/1         rf-4   yes
+BM.45988   BM.35416   proposed             oo+1        | 1405/1/9             oo+1 rr-8    yes        | 35/1/2         oo+1   yes | absent                
+BM.36616   BM.36883   proposed             oo+0        | 2354/2/1             oo+0         yes        | absent                    | absent                
+BM.35054   BM.35276   proposed             of+0        | 605/1/1              of+0         yes        | 177/1/1        of+0   yes | absent                
+BM.42128   BM.41497   proposed             ff-8        | 1309/1/10            ff-8         yes        | 52/1/1         ff-8   yes | 15/1/1         ff-8   yes
+BM.45650   BM.36091   rejected             of+9        | 13712/12/3           of+9         yes        | absent                    | absent                
+BM.41638   BM.41519   rejected             oo-14       | 3122/4/2             oo-12 rr-4   no         | 635/1/3        oo-15  no  | absent                
+BM.34938   BM.35870   rejected             of+4        | 4045/36/24           of+4         yes        | absent                    | 79/1/1         of+4   yes
+BM.41589   BM.34112   rejected             oo-6        | 52440/32/44          oo-7         no         | absent                    | absent                
+BM.42789   BM.46030   rejected             fr-16       | 1087/4/6             fr-16        yes        | absent                    | 51/1/1         fr-16  yes
+BM.34105   BM.42015   control-indirect                 | 96506/61/68          oo+4                    | absent                    | absent                
+BM.31583   BM.41123   control-same-edition             | not scored           -                       | absent                    | absent                
+BM.34023   BM.34663   control-same-edition             | 1401797/1063/1151    rf+1                    | absent                    | absent                
+BM.34616   BM.36399   control-same-edition             | 8287/3/1             rr+3                    | absent                    | absent                
+BM.35766   BM.45770   control-same-edition             | 1077115/786/597      oo-4*                   | absent                    | absent                
+* = ranked with the two pieces in the opposite left/right order; side and shift are then given for that order.
+  BM.45645 BM.45798: in the order as listed, ranking d has it at 243/1/1 with oo+1
+  BM.35766 BM.45770: in the order as listed, ranking d has it at 1342207/1078/1068 with ro-7
+  BM.31583 BM.41123: not scored in ranking d (BM.41123 not usable as right piece)
+
+SUMMARY, proposed pairs (n = 25):
+  text + sky             listed 25   top 50 overall  5   top 500 overall 12   first for left 15   first for right 15   first both ways 11   listed with expected shift 24
+  sky across the break   listed 16   top 50 overall 10   top 500 overall 16   first for left 16   first for right 14   first both ways 14   listed with expected shift 15
+  narrative order        listed 17   top 50 overall 13   top 500 overall 16   first for left 16   first for right 16   first both ways 15   listed with expected shift 16
+  top 50 overall in at least one ranking: 18 of 25
+  top 500 overall in at least one ranking: 23 of 25
+  first for one of its two partners in at least one ranking: 25 of 25
+  total score (ranking d) above the 99.9th percentile of the shuffled-sky background (7.71): 13 of 25
+
+SUMMARY, rejected pairs (n = 5):
+  text + sky             listed  5   top 50 overall  0   top 500 overall  0   first for left  0   first for right  0   first both ways  0   listed with expected shift  3
+  sky across the break   listed  1   top 50 overall  0   top 500 overall  0   first for left  1   first for right  0   first both ways  0   listed with expected shift  0
+  narrative order        listed  2   top 50 overall  0   top 500 overall  2   first for left  2   first for right  2   first both ways  2   listed with expected shift  2
+  top 50 overall in at least one ranking: 0 of 5
+  top 500 overall in at least one ranking: 2 of 5
+  first for one of its two partners in at least one ranking: 3 of 5
+  total score (ranking d) above the 99.9th percentile of the shuffled-sky background (7.71): 0 of 5
+
+Caution: the proposed pairs were chosen with the help of these rankings, so their ranks are not an independent test of them.
+--- step time: 3 s
+
+=== h) controls
+positive: artificial breaks                   cases                                                   381
+positive: artificial breaks                   source tablets                                          88
+positive: artificial breaks                   right candidates                                        1388
+positive: artificial breaks                   left candidates                                         1366
+positive: artificial breaks                   share true shift is the best shift                      0.99
+positive: artificial breaks                   share true right partner in top 1 (true shift found)    0.604
+positive: artificial breaks                   share true right partner in top 10 (true shift found)   0.819
+positive: artificial breaks                   share true right partner in top 100 (true shift found)  0.945
+positive: artificial breaks                   share true left partner in top 1 (true shift found)     0.638
+positive: artificial breaks                   share true left partner in top 10 (true shift found)    0.835
+positive: artificial breaks                   share true left partner in top 100 (true shift found)   0.942
+all pairs, real sky                           pairs                                                   1424483
+all pairs, real sky                           median                                                  -0.13
+all pairs, real sky                           q99                                                     4.15
+all pairs, real sky                           q99.9                                                   7.01
+all pairs, real sky                           max                                                     37.26
+all pairs, real sky                           share with total >= 8                                   0.000504
+all pairs, real sky                           share with total >= 10                                  0.000126
+all pairs, real sky                           share with total >= 15                                  0.000013
+negative: sky shuffled between records        pairs                                                   1424483
+negative: sky shuffled between records        median                                                  -0.17
+negative: sky shuffled between records        q99                                                     4.53
+negative: sky shuffled between records        q99.9                                                   7.71
+negative: sky shuffled between records        max                                                     32.0
+negative: sky shuffled between records        share with total >= 8                                   0.000812
+negative: sky shuffled between records        share with total >= 10                                  0.000203
+negative: sky shuffled between records        share with total >= 15                                  0.000015
+negative: dated diaries of different years    pairs                                                   104383
+negative: dated diaries of different years    median                                                  -1.15
+negative: dated diaries of different years    q99                                                     5.89
+negative: dated diaries of different years    q99.9                                                   9.71
+negative: dated diaries of different years    max                                                     22.07
+negative: dated diaries of different years    share with total >= 8                                   0.002912
+negative: dated diaries of different years    share with total >= 10                                  0.000891
+negative: dated diaries of different years    share with total >= 15                                  0.000096
+controls done, 46 s
+--- step time: 48 s
+
+=== i) written distances against the sky
+ 1  -373-10-03 night 25 morning Venus  - Mercury  x  -0.04  y  +0.06  difference  0.02 | 1 finger above
+ 1  -373-10-03 night 25 morning Saturn - α Lib    x  +0.57  y  +0.77  difference  0.07 | ½ cubit behind
+ 1  -373-10-03 night 26 morning Moon   - Saturn   x  -0.83  y  -3.39  difference  0.17 | 1 cubit in front of
+ 1  -373-11-02 night 16 morning Moon   - β Gem    x  +1.31  y  -2.26  difference  0.14 | [x]+1 cubit 4 fingers behind
+ 1  -373-11-02 night 20 morning Moon   - β Vir    x  -2.08  y  -1.76  difference -0.08 | 2 cubits in front of
+ 1  -373-11-02 night 21 morning Moon   - γ Vir    x  -2.54  y  -3.22  difference  0.13 | 2⅔ cubits in front of
+ 1  -373-11-02 night 22 morning Moon   - α Vir    x  -2.95  y  -1.29  difference -0.45 | 2½ cubits in front of
+ 2  -191-10-30 night  9 evening Moon   - η Psc    x  -0.95  y  -3.25  difference  1.55 | 2½ cubits in front of
+ 2  -191-10-30 night 11 morning Venus  - α Lib    x  -0.22  y  +0.54  difference  0.04 | ½ cubit above
+ 2  -191-10-30 night 13 evening Moon   - α Tau    x  +1.70  y  +3.62  difference -1.38 | 5 cubits above
+ 2  -191-10-30 night 14 evening Moon   - β Tau    x  +1.29  y  -0.93  difference  -0.1 | ⅚ cubit below
+ 2  -191-10-30 night 18 morning Moon   - ε Leo    x  -1.41  y  -2.11  difference -0.11 | 2 cubits low to the south
+ 2  -191-10-30 night 23 morning Mars   - α Lib    x  -0.17  y  +0.16  difference  0.08 | 2? fingers above
+ 2  -191-10-30 night 24 morning Moon   - α Lib    x  -4.13  y  -0.32  difference -1.63 | 2½ cubits in front of
+ 2  -191-10-30 night 25 morning Moon   - β Lib    x  +0.51  y  -4.61  difference -0.61 | 4 cubits below
+ 3  -187-10-16 night 16 morning Moon   - α Gem    x  -1.40  y  -3.40  difference  -0.4 | 1? cubit in front of
+ 3  -187-10-16 night 21 morning Moon   - β Vir    x  -0.12  y  -1.81  difference -0.14 | 1⅔? cubits (side lost)
+ 3  -187-10-16 night 25 morning Moon   - α Lib    x  +0.29  y  -2.66  difference -0.66 | 2 cubits below
+ 3  -187-11-14 night  3 evening Moon   - Venus    x  -0.98  y  +0.22  difference  0.02 | 1 cubit in front of
+ 4  -375-10-25 night  5 evening Moon   - δ Cap    x  +1.88  y  -0.56  difference -0.12 | 2 cubits behind
+ 4  -375-10-25 night  6 morning Venus  - α Vir    x  -0.58  y  +1.66  difference -0.17 | 1⅚ cubits above
+ 4  -375-10-25 night 10 evening Moon   - α Ari    x  +0.61  y  -3.36  difference -1.22 | 1⅚ cubits behind
+ 5  -111-04-21 night  3 evening Moon   - γ Gem    x  +0.47  y  +3.69  difference -0.31 | 4 cubits (above)
+ 5  -111-04-21 night  9 evening Moon   - Saturn   x  -0.68  y  -3.18  difference -0.18 | 3 cubits below
+ 5  -111-04-21 night 11 evening Moon   - α Vir    x  -0.58  y  -1.64  difference -0.14 | 1½ cubits below
+ 5  -111-04-21 night 26 morning Moon   - Venus    x  -2.24  y  +1.95  difference -1.74 | ½ cubit back to the west (night 26)
+ 5  -111-04-21 night 27 morning Moon   - Venus    x  +3.30  y  +1.76  difference   3.8 | ½ cubit back to the west (night 27)
+ 6  -156-05-08 night  3 evening Moon   - β Gem    x  +0.38  y  -2.01  difference -0.01 | 2 cubits below
+ 7   -82-12-23 night 27 morning Mars   - α Sco    x  +0.03  y  +2.40  difference -0.27 | 2⅔ cubits above
+ 8  -300-11-03 night 10 evening Moon   - η Psc    x  -1.85  y  -1.30  difference       | in front of (distance lost)
+ 8  -300-11-03 night 11 morning Mars   - β Lib    x  +0.42  y  -3.68  difference -0.18 | 2+ below (3½ on the copy BM 40079)
+ 8  -300-11-03 night 19 morning Moon   - α Leo    x  +1.07  y  +0.20  difference  0.24 | 20 fingers behind
+ 9  -378-02-03 night 18 morning Moon   - Jupiter  x  -1.22  y  -0.37  difference -0.22 | 1 cubit in front of
+10  -248-02-07 night  8 evening Moon   - γ Gem    x  +1.69  y  +4.25  difference -0.31 | 2 cubits behind
+10  -248-02-07 night 12 evening Moon   - ρ Leo    x  +1.51  y  +2.21  difference  0.01 | 1½ cubits behind
+10  -248-02-07 night 20 morning Moon   - θ Oph    x  +1.99  y  -0.18  difference -0.01 | 2 cubits behind
+11  -321-08-29 night  6 morning Mars   - α Leo    x  +0.03  y  +0.38  difference  0.13 | 6 fingers above
+11  -321-08-29 night  9 evening Moon   - β Cap    x  -1.03  y  -4.98  difference -0.03 | 1 cubit in front of
+12  -324-08-02 night 22 evening Mars   - α Lib    x  +0.03  y  -0.41  difference -0.08 | 8 fingers below
+12  -324-08-02 night 24 morning Moon   - γ Cnc    x  -1.87  y  -0.41  difference  0.13 | 2 cubits in front of
+12  -324-08-02 night 24 morning Moon   - η Cnc    x  -0.89  y  +0.34  difference  1.11 | 2 cubits in front of (star restored in the edition)
+12  -324-08-02 night 27 evening Mars   - β Lib    x  -0.32  y  -4.14  difference  0.36 | 4½ cubits below
+13  -269-02-28 night 22 morning Moon   - β Cap    x  +0.19  y  -2.81  difference -0.48 | 2 cubits 8 fingers below
+13  -269-02-28 night 22 morning Moon   - Jupiter  x  -0.93  y  -0.53  difference       | in front of (distance lost)
+13  -270-11-02 night  9 evening Moon   - η Psc    x  -2.97  y  -4.99  difference       | in front of (distance lost)
+13  -270-11-02 night 21 morning Moon   - β Vir    x  -1.98  y  +1.41  difference       | in front of (distance lost)
+13  -270-11-02 night 22 morning Mars   - α Lib    x  +0.20  y  +0.16  difference       | obv. 19: body and night lost; 1 [...]
+13  -270-11-02 night 23 morning Moon   - α Vir    x  -2.76  y  +3.06  difference       | in front of (distance lost)
+13  -270-11-02 night 25 morning Moon   - α Lib    x  -0.09  y  +1.95  difference  0.91 | obv. 19 as restored in the edition: 1 [cubit in front of]
+14  -122-05-23 night 10 evening Moon   - β Sco    x  -1.92  y  +1.53  difference  0.03 | 1½ cubits (above)
+14  -122-05-23 night 12 evening Moon   - θ Oph    x  +2.44  y  +2.52  difference -1.06 | 3½ cubits behind
+14  -122-06-21 night  7 evening Moon   - α Lib    x  -1.78  y  +1.74  difference -0.28 | 1½ cubits in front of
+14  -122-06-21 night  8 evening Moon   - β Lib    x  +2.66  y  -1.87  difference  0.66 | 2 cubits behind
+14  -122-06-21 night  9 evening Moon   - α Sco    x  -0.31  y  +3.99  difference -0.01 | 4 cubits above
+14  -122-06-21 night 15 evening Moon   - δ Cap    x  +1.58  y  +0.71  difference  0.08 | 1½ cubits (side lost)
+15   -96-04-05 night 12 evening Moon   - α Vir    x  +1.85  y  +0.04  difference -0.65 | 2½ cubits behind
+15   -96-04-05 night 21 morning Moon   - δ Cap    x  +2.39  y  -0.86  difference       | behind (distance lost)
+16  -108-07-15 night  7 evening Moon   - β Lib    x  +2.57  y  -4.31  difference  1.07 | 1½ cubits behind
+16  -108-07-15 night 20 morning Moon   - η Tau    x  -1.67  y  -2.03  difference  0.33 | 2 cubits in front of
+17  -221-02-08 night  5 evening Moon   - Mars     x  +1.02  y  +0.92  difference  0.35 | ⅔ cubit behind
+17  -221-02-08 night  6 evening Moon   - α Tau    x  +0.14  y  +3.30  difference   0.3 | 3 cubits above
+18  -284-10-08 night 11 evening Moon   - Mars     x  -1.10  y  -0.46  difference       | Mars entered the moon in this night
+18  -284-10-08 night 11 morning Moon   - Mars     x  +1.08  y  +0.06  difference       | Mars entered the moon in this night
+18  -284-10-08 night 12 evening Moon   - η Psc    x  +0.90  y  -3.16  difference  -0.6 | 1½ cubits behind
+18  -284-10-08 night 13 evening Moon   - α Ari    x  +2.68  y  -4.67  difference  0.18 | 2½ cubits behind
+19  -125-03-28 night  8 evening Moon   - ρ Leo    x  -0.25  y  -2.11  difference  1.25 | 1½ cubits in front of
+19  -125-03-28 night 12 evening Moon   - α Vir    x  +0.67  y  +0.52  difference  0.17 | ½ cubit behind
+20  -123-07-31 night 20 morning Venus  - α Vir    x  -1.44  y  +1.21  difference -0.29 | 1½ cubits above
+21  -102-04-12 night 27 evening Venus  - η Gem    x  +0.02  y  +0.93  difference -0.07 | 1 cubit (side lost)
+23  -172-04-05 night 14 evening Moon   - α Lib    x  -0.70  y  -0.51  difference  -0.2 | ½ cubit in front of
+24  -129-09-06 night 25 morning Moon   - Mars     x  -2.83  y  -2.91  difference -0.83 | 2 cubits in front of (night lost)
+25  -183-10-31 night  4 evening Moon   - γ Cap    x  -3.46  y  +3.05  difference -0.46 | 3? cubits in front of
+60 written distances; median difference 0.20 cubits; above 1.5 cubits: 3
+--- step time: 1 s
+
+=== blind sheet
+blind sheet written: forms of [28, 29] pairs; by type T/S/F/K = [25, 8, 16, 8]
+--- step time: 26 s
+
+total wall time: 571 s with 4 threads
+exit code: 0

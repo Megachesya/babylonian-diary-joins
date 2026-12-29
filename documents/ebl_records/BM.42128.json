@@ -1,0 +1,242 @@
+{
+ "museumNumber": {
+  "prefix": "BM",
+  "number": "42128",
+  "suffix": ""
+ },
+ "accession": {
+  "prefix": "1881,0625",
+  "number": "751",
+  "suffix": ""
+ },
+ "publication": "",
+ "acquisitions": [],
+ "description": "Astronomical Diary. LBAT 963.",
+ "cdliImages": [],
+ "collection": "Babylon",
+ "legacyScript": "NB",
+ "traditionalReferences": [
+  "ADART 4 412–413",
+  "ADART 4, 412–413",
+  "LBAT 963",
+  "LBAT No. 963",
+  "LBAT no. 963",
+  "LBAT, 963",
+  "LBAT, No. 963",
+  "LBAT, no. 963",
+  "Pinches, LBAT 963",
+  "Pinches, LBAT No. 963",
+  "Pinches, LBAT no. 963",
+  "Pinches, LBAT, 963",
+  "Pinches, LBAT, No. 963",
+  "Pinches, LBAT, no. 963"
+ ],
+ "museum": "THE_BRITISH_MUSEUM",
+ "width": {},
+ "length": {},
+ "thickness": {},
+ "joins": [],
+ "record": [
+  {
+   "user": "Hunger",
+   "type": "Transliteration",
+   "date": "2024-02-23T10:49:55.181733"
+  }
+ ],
+ "folios": [],
+ "signs": "ABZ75 ABZ60 ABZ427 ABZ480\nABZ537 4 ABZ545 ABZ13 ABZ411 ABZ319 X\nABZ461 ABZ335 ABZ75 ABZ68 ABZ381 9 X\nABZ74 ABZ318 ABZ1 ABZ393 ABZ13 ABZ592 ABZ393 ABZ597 ABZ112 ABZ570 ABZ318\nABZ318 ABZ411 ABZ411 ABZ112 13 14 ABZ545 ABZ1 ABZ538 ABZ592 ABZ112 ABZ579\nX X X X X ABZ570 ABZ318 ABZ470 ABZ545 ABZ545\nABZ411 ABZ411 ABZ112 ABZ371 ABZ574\nX X",
+ "notes": {
+  "text": "",
+  "parts": []
+ },
+ "references": [
+  {
+   "id": "RN808a",
+   "type": "COPY",
+   "pages": "no. 963",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "RN808a",
+    "type": "book",
+    "title": "Late Babylonian Astronomical and Related Texts",
+    "title-short": "LBAT",
+    "author": [
+     {
+      "family": "Pinches",
+      "given": "Theophilus G."
+     },
+     {
+      "family": "Strassmaier",
+      "given": "Johann"
+     }
+    ],
+    "editor": [
+     {
+      "family": "Sachs",
+      "given": "Abraham"
+     },
+     {
+      "family": "Schaumberger",
+      "given": "Johann"
+     }
+    ],
+    "collection-title": "Brown University Studies",
+    "container-title-short": "LBAT",
+    "publisher": "Brown University Press",
+    "publisher-place": "Providence, RI",
+    "issued": {
+     "date-parts": [
+      [
+       1955
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "RN3551",
+   "type": "DISCUSSION",
+   "pages": "502",
+   "notes": "Astronomical Diary. LBAT 963.",
+   "linesCited": [],
+   "document": {
+    "id": "RN3551",
+    "author": [
+     {
+      "family": "Leichty",
+      "given": "Erle"
+     },
+     {
+      "family": "Finkel",
+      "given": "Irving L."
+     },
+     {
+      "family": "Walker",
+      "given": "Christopher B.F."
+     }
+    ],
+    "title": "Catalogue of the Babylonian Tablets in the British Museum. Volumes IV-V",
+    "publisher": "Zaphon",
+    "publisher-place": "Münster",
+    "collection-title": "Dubsar",
+    "container-title-short": "Dubsar",
+    "collection-number": "10",
+    "title-short": "Catalogue of the Babylonian Tablets in the British Museum",
+    "volume": "4-5",
+    "type": "book",
+    "issued": {
+     "date-parts": [
+      [
+       2019
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "hunger2022astronomical",
+   "type": "EDITION",
+   "pages": "412–413",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "hunger2022astronomical",
+    "author": [
+     {
+      "family": "Hunger",
+      "given": "Hermann"
+     }
+    ],
+    "title": "Astronomical Diaries and Related Texts from Babylonia: Volume IV. Undated Diaries and Addenda",
+    "publisher": "Verlag der Österreichischen Akademie der Wissenschaften",
+    "publisher-place": "Wien",
+    "collection-title": "Astronomical Diaries and Related Text from Babylonia",
+    "container-title-short": "ADART",
+    "type": "book",
+    "citation-label": "hunger2022astronomical",
+    "issued": {
+     "date-parts": [
+      [
+       2022
+      ]
+     ]
+    },
+    "collection-number": "4",
+    "DOI": "10.1553/978OEAW90325"
+   }
+  },
+  {
+   "id": "RN698",
+   "type": "DISCUSSION",
+   "pages": "203, 217",
+   "notes": "Astronomical Diary. Hunger, ADART IV, Undated Diaries: p. 412–413.",
+   "linesCited": [],
+   "document": {
+    "id": "RN698",
+    "author": [
+     {
+      "given": "Joachim",
+      "family": "Oelsner"
+     }
+    ],
+    "title": "Materialien zur babylonischen Gesellschaft und Kultur in hellenistischer Zeit",
+    "publisher": "Eötvös Loránd Tudományegyetem",
+    "publisher-place": "Budapest",
+    "URL": "http://books.google.com/books/about/Materialien_zur_babylonischen_Gesellscha.html?id=Mb1tAAAAMAAJ",
+    "type": "book",
+    "citation-label": "RN698",
+    "issued": {
+     "date-parts": [
+      [
+       1986
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "uncuratedReferences": [],
+ "genres": [
+  {
+   "category": [
+    "CANONICAL",
+    "Technical",
+    "Astronomy",
+    "Astronomical Diaries"
+   ],
+   "uncertain": false
+  }
+ ],
+ "introduction": {
+  "text": "",
+  "parts": []
+ },
+ "script": {
+  "period": "Late Babylonian",
+  "periodModifier": "None",
+  "uncertain": false,
+  "sortKey": 16
+ },
+ "externalNumbers": {
+  "cdliNumber": "P365052",
+  "bmIdNumber": "W_1881-0625-751"
+ },
+ "projects": [],
+ "datesInText": [],
+ "archaeology": {
+  "excavationNumber": null,
+  "site": null,
+  "isRegularExcavation": false,
+  "date": null,
+  "findspotId": null,
+  "findspot": null,
+  "isFindspotUncertain": null,
+  "siteId": null
+ },
+ "dossiers": [],
+ "namedEntities": [],
+ "realia": [],
+ "atf": "@fragment  \n1'. [... NU] PAP GE₆ 1?# [...]\n#tr.en: [… I did not] watch. Night of the 1st?, […]\n2'. [... DI]B? 4 ŠU₂ AN UTAH x# [...]\n#tr.en: [… cross]ed? […] The 4th, overcast, rain shower, … […]\n3'. [...] ki-da-nu ŠUB-ut 9 x# [...]\n#tr.en: […] fell outside. The 9th, … […]\n4'. [...]+½ KUŠ₃ ina ZALAG₂ AN SIG RIN₂ ša₂ SI 2 K[UŠ₃ ...]\n#tr.en: [… x]+ ½ cubit […;] last part of the night, Mars was 2 cu[bits] below β Librae […]\n5'. [... K]UŠ₃? 20 SI 13 14 ŠU₂ ina KIN.SIG DI[R ...]\n#tr.en: [… cub]it? 20 fingers […] The 13th, moonset to sunrise: 14°; in the afternoon, clou[ds …]\n6'. [...] x# x# x# x# x# 2 KUŠ₃ 15 ŠU₂-Š[U₂ ...]\n#tr.en: […] … 2 cubits … The 15th, very overc[ast …]\n7'. [...] 20 SI bu-tuq [...]\n#tr.en: […] 20 fingers; a section [of a rainbow? …]\n8'. [...] x# x# [...]\n#tr.en: […] … […]",
+ "hasPhoto": true
+}

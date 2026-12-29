@@ -1,0 +1,196 @@
+{
+ "museumNumber": {
+  "prefix": "BM",
+  "number": "45798",
+  "suffix": ""
+ },
+ "accession": {
+  "prefix": "1881,0706",
+  "number": "216",
+  "suffix": ""
+ },
+ "publication": "",
+ "acquisitions": [],
+ "description": "Astronomical Diary.",
+ "cdliImages": [],
+ "collection": "Babylon",
+ "legacyScript": "NB",
+ "traditionalReferences": [
+  "ADART 4 450–451",
+  "ADART 4, 450–451"
+ ],
+ "museum": "THE_BRITISH_MUSEUM",
+ "width": {},
+ "length": {},
+ "thickness": {},
+ "joins": [],
+ "record": [
+  {
+   "user": "Hunger",
+   "type": "Transliteration",
+   "date": "2024-02-23T10:56:44.544962"
+  },
+  {
+   "user": "Jiménez",
+   "type": "Revision",
+   "date": "2025-10-21T09:56:17.060764"
+  }
+ ],
+ "folios": [
+  {
+   "name": "JS",
+   "number": "II 603c"
+  }
+ ],
+ "signs": "X X X X X X X X\nABZ112 ABZ433 ABZ427 ABZ480 ABZ480 ABZ480 ABZ411 ABZ411 ABZ411 ABZ592 ABZ115 ABZ579 4 ABZ74 ABZ318 ABZ411 ABZ411 ABZ411 ABZ480 ABZ318 ABZ480 ABZ545 ABZ481 ABZ480 ABZ480 ABZ480\nX ABZ13 ABZ411 ABZ319 ABZ142 ABZ586 ABZ598a ABZ112 ABZ206 ABZ427 ABZ598b ABZ115 ABZ427 ABZ411 ABZ411 ABZ411 ABZ306 ABZ444 ABZ306 ABZ597 ABZ579 ABZ570 ABZ318\nABZ308 ABZ597 ABZ115 ABZ10 ABZ124 ABZ480 ABZ74 ABZ318 ABZ411 ABZ411 ABZ411 ABZ74 ABZ318 ABZ480 ABZ545 ABZ481 ABZ112 ABZ579 ABZ13 ABZ586 ABZ107\nABZ411 ABZ411 ABZ411 ABZ306 ABZ376 ABZ366 ABZ597 ABZ15 ABZ12 ABZ295 ABZ480 ABZ480 ABZ480 ABZ74 ABZ318 ABZ411 ABZ411 ABZ411 ABZ480 ABZ74 ABZ318 ABZ480 ABZ112 ABZ433 X\nABZ427 ABZ470 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ306 ABZ112 ABZ76 ABZ480 ABZ480 ABZ480 ABZ318 ABZ427 16 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 X\nX ABZ318 ABZ480 ABZ49 ABZ592 ABZ427 22 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ592\nABZ480 ABZ49 ABZ592 ABZ306 ABZ13 ABZ480 ABZ318 ABZ480 ABZ433 X X X\nX X X X X X\nX X X X\nX X X\nABZ115 ABZ579 ABZ480 ABZ74 ABZ318 X X X X X X X X\nX ABZ427 ABZ598n1 ABZ115 ABZ427 ABZ411 ABZ411 ABZ411 ABZ1 ABZ449 ABZ393 ABZ597 ABZ49 ABZ480 ABZ74 ABZ318 X\nABZ74 ABZ318 ABZ480 ABZ433 ABZ537 ABZ1 ABZ393 ABZ1 ABZ69 ABZ308 ABZ101 ABZ486 ABZ597 ABZ49 4 ABZ318\nABZ76 ABZ480 ABZ74 ABZ318 ABZ411 ABZ411 ABZ411 ABZ572 ABZ318 ABZ480 ABZ112 ABZ433 ABZ427 ABZ470 X\nX ABZ480 ABZ318 ABZ427 ABZ411 ABZ411 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ1 ABZ449 ABZ376 ABZ449 ABZ597 ABZ115 ABZ536 X\nABZ1 ABZ69 ABZ308 ABZ74 ABZ74 ABZ597 ABZ295 ABZ537 ABZ570 ABZ572 ABZ318 ABZ427 X X\nABZ112 ABZ206 ABZ427 25 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ592 ABZ376 ABZ449 ABZ597 ABZ367 ABZ69 ABZ74 ABZ74\nX ABZ449 ABZ366 16 ABZ70 ABZ7 ABZ148 25 ABZ449\nABZ461 ABZ435 ABZ367 ABZ399 ABZ1 ABZ115 ABZ52 ABZ585a ABZ339 ABZ99 ABZ337\nX X X X X",
+ "notes": {
+  "text": "",
+  "parts": []
+ },
+ "references": [
+  {
+   "id": "RN3551",
+   "type": "DISCUSSION",
+   "pages": "607",
+   "notes": "Astronomical Diary.",
+   "linesCited": [],
+   "document": {
+    "id": "RN3551",
+    "author": [
+     {
+      "family": "Leichty",
+      "given": "Erle"
+     },
+     {
+      "family": "Finkel",
+      "given": "Irving L."
+     },
+     {
+      "family": "Walker",
+      "given": "Christopher B.F."
+     }
+    ],
+    "title": "Catalogue of the Babylonian Tablets in the British Museum. Volumes IV-V",
+    "publisher": "Zaphon",
+    "publisher-place": "Münster",
+    "collection-title": "Dubsar",
+    "container-title-short": "Dubsar",
+    "collection-number": "10",
+    "title-short": "Catalogue of the Babylonian Tablets in the British Museum",
+    "volume": "4-5",
+    "type": "book",
+    "issued": {
+     "date-parts": [
+      [
+       2019
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "hunger2022astronomical",
+   "type": "EDITION",
+   "pages": "450–451",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "hunger2022astronomical",
+    "author": [
+     {
+      "family": "Hunger",
+      "given": "Hermann"
+     }
+    ],
+    "title": "Astronomical Diaries and Related Texts from Babylonia: Volume IV. Undated Diaries and Addenda",
+    "publisher": "Verlag der Österreichischen Akademie der Wissenschaften",
+    "publisher-place": "Wien",
+    "collection-title": "Astronomical Diaries and Related Text from Babylonia",
+    "container-title-short": "ADART",
+    "type": "book",
+    "citation-label": "hunger2022astronomical",
+    "issued": {
+     "date-parts": [
+      [
+       2022
+      ]
+     ]
+    },
+    "collection-number": "4",
+    "DOI": "10.1553/978OEAW90325"
+   }
+  },
+  {
+   "id": "RN698",
+   "type": "DISCUSSION",
+   "pages": "203, 217",
+   "notes": "Astronomical Diary. Hunger, ADART IV, Undated Diaries: p. 450–451.",
+   "linesCited": [],
+   "document": {
+    "id": "RN698",
+    "author": [
+     {
+      "given": "Joachim",
+      "family": "Oelsner"
+     }
+    ],
+    "title": "Materialien zur babylonischen Gesellschaft und Kultur in hellenistischer Zeit",
+    "publisher": "Eötvös Loránd Tudományegyetem",
+    "publisher-place": "Budapest",
+    "URL": "http://books.google.com/books/about/Materialien_zur_babylonischen_Gesellscha.html?id=Mb1tAAAAMAAJ",
+    "type": "book",
+    "citation-label": "RN698",
+    "issued": {
+     "date-parts": [
+      [
+       1986
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "uncuratedReferences": [],
+ "genres": [
+  {
+   "category": [
+    "CANONICAL",
+    "Technical",
+    "Astronomy",
+    "Astronomical Diaries"
+   ],
+   "uncertain": false
+  }
+ ],
+ "introduction": {
+  "text": "",
+  "parts": []
+ },
+ "script": {
+  "period": "Late Babylonian",
+  "periodModifier": "None",
+  "uncertain": false,
+  "sortKey": 16
+ },
+ "externalNumbers": {
+  "cdliNumber": "P558365",
+  "bmIdNumber": "W_1881-0706-216"
+ },
+ "projects": [],
+ "datesInText": [],
+ "archaeology": {
+  "excavationNumber": null,
+  "site": null,
+  "isRegularExcavation": false,
+  "date": null,
+  "findspotId": null,
+  "findspot": null,
+  "isFindspotUncertain": null,
+  "siteId": null
+ },
+ "dossiers": [],
+ "namedEntities": [],
+ "realia": [],
+ "atf": "@obverse?\n1'. [...] x# x# x# x# x# x# x# x# [...]\n#tr.en: […] … […]\n2'. [... S]I? NIM? GE₆ 3 sin SIG SAG A 4 ½ KUŠ₃ sin 1 KUŠ₃ ana ŠU₂ LAL# 3# [...]\n#tr.en: […] high to the north?. Night of the 3rd, the moon was 4 ½ cubits below ε Leonis, the moon being 1 cubit back to the west. The 3rd, […]\n3'. [...] x# AN UTAH i-ṣa 5 SI GIN GE₆ 6 SAG GE₆ sin ar₂ GIR₃-ar₂-ša₂-A 2 [KUŠ₃ ...]\n#tr.en: […] … a little rain shower. The 5th, the north wind blew. Night of the 6th, beginning of the night, the moon was 2 [cubits] behind β Virginis […]\n4'. [...] e ša₂ SAG GIR₂.TAB 1 ½ KUŠ₃ sin ½ KUŠ₃ ana ŠU₂ LAL DIR AN ZA USAN?# [...]\n#tr.en: [… the moon was] 1 ½ cubits […] β Scorpii, the moon being ½ cubit back to the west; clouds were in the sky; first part? of the night, […]\n5'. [...] sin# ar₂ MUL₂ KUR ša₂ KIR₄ šil PA 3 ½ KUŠ₃ sin 1 ½ KUŠ₃ ana SI NIM x# [...]\n#tr.en: […] the moon was 3 ½ cubits behind ϑ Ophiuchi, the moon being 1 ½ cubits high to the north … […]\n6'. [... GE₆] 15 ina ZALAG₂ sin ar₂ SI MAŠ₂ 3 KUŠ₃ GE₆ 16 ina ZALAG₂ sin x# [...]\n#tr.en: [… Night] of the 15th, last part of the night, the moon was 3 cubits behind β Capricorni. Night of the 16th, last part of the night, the moon was … […]\n7'. [...] x# KUŠ₃# ana ULU₃# SIG# GE₆ 22 ina ZALAG₂ sin SIG [...]\n#tr.en: […] … cubits low to the south. Night of the 22nd, last part of the night, the moon was […] below […]\n8'. [... ana] ULU₃ SIG ar₂ AN 1 KUŠ₃# ana [NIM] x# x# x# [...]\n#tr.en: […] low to the south, (the moon) [stood?] 1 cubit behind Mars to the [east] … […]\n9'. [...] x# x# x# x# x# x# [...]\n#tr.en: […] … […]\n10'. [...] x# x# x# x# [...]\n#tr.en: […] … […]\n@reverse?\n1'. [...] x# x# x# [...]\n#tr.en: […] … […]\n2'. [...] SAG# A 1# ½# KUŠ₃# x# x# [x x x x] x# x# [...]\n#tr.en: […] 1 ½ cubits […] ε Leonis … […] … […]\n3'. [...] x# GE₆# 7# SAG GE₆ sin ina IGI RIN₂ ša₂ ULU₃ 1 ½ KUŠ₃ x# [...]\n#tr.en: […] … Night of the 7th, beginning of the night, the moon was 1 ½ cubits in front of α Librae … […]\n4'. [...] ½ KUŠ₃ ana NIM DIB ina ZALAG₂ dele-bat e šur GIGIR ša₂ ULU₃ 4? KUŠ₃ [...]\n#tr.en: […] having passed ½ cubit to the east; last part of the night, Venus was 4? cubits above ζ Tauri […]\n5'. [...] MAŠ₂# 1 ½ KUŠ₃ sin ⅔ KUŠ₃ ana SI# NIM# GE₆# 15?# x# [...]\n#tr.en: […] 1 ½ cubits […] Capricorni, the moon being ⅔ cubit high to the north. Night of the 15th?, … […]\n6'. [...] x# 1# KUŠ₃# GE₆ 20 ina ZALAG₂ sin ina IGI MUL₂ IGI ša₂ SAG# HUN# x# [...]\n#tr.en: […] 1 cubit […] Night of the 20th, last part of the night, the moon was […] in front of β Arietis … […]\n7'. [...] dele-bat e MAŠ.MAŠ ša₂ SIPA 2 ⅔ KUŠ₃ GE₆# x# x# [...]\n#tr.en: […] Venus was 2 ⅔ cubits above γ Geminorum. Night … […]\n8'. [...] SI# GIN# GE₆ 25 ina ZALAG₂ sin SIG MUL₂ IGI ša₂ še#-[pit₂] MAŠ#-MAŠ# [...]\n#tr.en: […] the north wind blew. Night of the 25th, last part of the night, the moon was […] below η Geminorum […]\n9'. [...] x# IGI# KUR# 16# na-su in 25 IGI [...]\n#tr.en: […] first appearance …; it was bright, rising [of …] to sunrise: 16°, (ideal) first appearance on the 25th […]\n10'. [... KI.LAM] še#-im# ina SAG ITU NIGIDAMIN BANEŠ EN MURUB₄# [...]\n#tr.en: [… the equivalent was:] barley, in the beginning of the month, 2 pān 3 sūt, until the middle [of the month, …]\n11'. [...] x# x# x# x# x# [...]\n#tr.en: […] … […]",
+ "hasPhoto": true
+}

@@ -1,0 +1,164 @@
+{
+ "museumNumber": {
+  "prefix": "BM",
+  "number": "42974",
+  "suffix": ""
+ },
+ "accession": {
+  "prefix": "1881,0701",
+  "number": "738",
+  "suffix": ""
+ },
+ "publication": "",
+ "acquisitions": [],
+ "description": "Astronomical.",
+ "cdliImages": [],
+ "collection": "Babylon",
+ "legacyScript": "NB",
+ "traditionalReferences": [],
+ "museum": "THE_BRITISH_MUSEUM",
+ "width": {},
+ "length": {},
+ "thickness": {},
+ "joins": [
+  [
+   {
+    "museumNumber": {
+     "prefix": "BM",
+     "number": "42803",
+     "suffix": ""
+    },
+    "isChecked": true,
+    "joinedBy": "",
+    "date": "",
+    "note": "",
+    "legacyData": "",
+    "isInFragmentarium": true,
+    "isEnvelope": false
+   },
+   {
+    "museumNumber": {
+     "prefix": "BM",
+     "number": "42974",
+     "suffix": ""
+    },
+    "isChecked": true,
+    "joinedBy": "Mitsuma",
+    "date": "19/08/2013",
+    "note": "",
+    "legacyData": "",
+    "isInFragmentarium": true,
+    "isEnvelope": false
+   }
+  ]
+ ],
+ "record": [],
+ "folios": [],
+ "signs": "",
+ "notes": {
+  "text": "",
+  "parts": []
+ },
+ "references": [
+  {
+   "id": "RN3551",
+   "type": "DISCUSSION",
+   "pages": "532",
+   "notes": "Astronomical.",
+   "linesCited": [],
+   "document": {
+    "id": "RN3551",
+    "author": [
+     {
+      "family": "Leichty",
+      "given": "Erle"
+     },
+     {
+      "family": "Finkel",
+      "given": "Irving L."
+     },
+     {
+      "family": "Walker",
+      "given": "Christopher B.F."
+     }
+    ],
+    "title": "Catalogue of the Babylonian Tablets in the British Museum. Volumes IV-V",
+    "publisher": "Zaphon",
+    "publisher-place": "Münster",
+    "collection-title": "Dubsar",
+    "container-title-short": "Dubsar",
+    "collection-number": "10",
+    "title-short": "Catalogue of the Babylonian Tablets in the British Museum",
+    "volume": "4-5",
+    "type": "book",
+    "issued": {
+     "date-parts": [
+      [
+       2019
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "NABU2017-81",
+   "type": "EDITION",
+   "pages": "",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "NABU2017-81",
+    "type": "article-journal",
+    "container-title": "Nouvelles Assyriologiques Brèves et Utilitaires",
+    "title": "BM 42803 + 42974: A New Fragment of the Astronomical Diary -375A",
+    "volume": "2017/81",
+    "author": [
+     {
+      "family": "Mitsuma",
+      "given": "Y."
+     }
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2017
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "uncuratedReferences": [],
+ "genres": [],
+ "introduction": {
+  "text": "",
+  "parts": []
+ },
+ "script": {
+  "period": "Neo-Babylonian",
+  "periodModifier": "None",
+  "uncertain": false,
+  "sortKey": 15
+ },
+ "externalNumbers": {
+  "cdliNumber": "P364401",
+  "bmIdNumber": "W_1881-0701-738"
+ },
+ "projects": [],
+ "datesInText": [],
+ "archaeology": {
+  "excavationNumber": null,
+  "site": null,
+  "isRegularExcavation": false,
+  "date": null,
+  "findspotId": null,
+  "findspot": null,
+  "isFindspotUncertain": null,
+  "siteId": null
+ },
+ "dossiers": [],
+ "namedEntities": [],
+ "realia": [],
+ "atf": "",
+ "hasPhoto": false
+}

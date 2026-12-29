@@ -1,0 +1,218 @@
+{
+ "museumNumber": {
+  "prefix": "VAT",
+  "number": "1777",
+  "suffix": ""
+ },
+ "publication": "",
+ "acquisitions": [
+  {
+   "description": "Purchase, Inv. VII 1580, 469",
+   "date": 0,
+   "supplier": "Bernard Maimon"
+  }
+ ],
+ "description": "",
+ "cdliImages": [],
+ "collection": "",
+ "legacyScript": "",
+ "traditionalReferences": [
+  "ADART 4 575",
+  "ADART 4, 575"
+ ],
+ "museum": "VORDERASIATISCHES_MUSEUM",
+ "width": {},
+ "length": {},
+ "thickness": {},
+ "joins": [],
+ "record": [
+  {
+   "user": "Hunger",
+   "type": "Transliteration",
+   "date": "2024-01-09T12:24:17.780469"
+  },
+  {
+   "user": "Jiménez",
+   "type": "Revision",
+   "date": "2025-10-21T10:00:50.350707"
+  }
+ ],
+ "folios": [
+  {
+   "name": "VAM",
+   "number": "3837"
+  }
+ ],
+ "signs": "X ABZ470 X X\nABZ115 ABZ427 ABZ411 ABZ411 ABZ411 ABZ1 ABZ449 ABZ74 ABZ74 ABZ449 ABZ480 ABZ318\nABZ306 ABZ376 ABZ306 ABZ597 ABZ560 ABZ597 ABZ49\nABZ444 ABZ306 ABZ597 ABZ579 ABZ480 ABZ572 ABZ318 21 X\n23 ABZ545 ABZ545 ABZ427 25 ABZ1 ABZ393\n28 ABZ545 ABZ545 ABZ427 29 X\nABZ579 ABZ70 ABZ480 ABZ595 ABZ468 ABZ381 ABZ207 ABZ545\nABZ52 ABZ56 ABZ411 ABZ411 ABZ411 X\nABZ1 ABZ449 ABZ1 ABZ69 ABZ480 ABZ318\nX X",
+ "notes": {
+  "text": "",
+  "parts": []
+ },
+ "references": [
+  {
+   "id": "hunger2022astronomical",
+   "type": "EDITION",
+   "pages": "575",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "hunger2022astronomical",
+    "author": [
+     {
+      "family": "Hunger",
+      "given": "Hermann"
+     }
+    ],
+    "title": "Astronomical Diaries and Related Texts from Babylonia: Volume IV. Undated Diaries and Addenda",
+    "publisher": "Verlag der Österreichischen Akademie der Wissenschaften",
+    "publisher-place": "Wien",
+    "collection-title": "Astronomical Diaries and Related Text from Babylonia",
+    "container-title-short": "ADART",
+    "type": "book",
+    "citation-label": "hunger2022astronomical",
+    "issued": {
+     "date-parts": [
+      [
+       2022
+      ]
+     ]
+    },
+    "collection-number": "4",
+    "DOI": "10.1553/978OEAW90325"
+   }
+  },
+  {
+   "id": "RN698",
+   "type": "DISCUSSION",
+   "pages": "203, 217",
+   "notes": "Astronomical Diary. Hunger, ADART IV, Undated Diaries: p. 575.",
+   "linesCited": [],
+   "document": {
+    "id": "RN698",
+    "author": [
+     {
+      "given": "Joachim",
+      "family": "Oelsner"
+     }
+    ],
+    "title": "Materialien zur babylonischen Gesellschaft und Kultur in hellenistischer Zeit",
+    "publisher": "Eötvös Loránd Tudományegyetem",
+    "publisher-place": "Budapest",
+    "URL": "http://books.google.com/books/about/Materialien_zur_babylonischen_Gesellscha.html?id=Mb1tAAAAMAAJ",
+    "type": "book",
+    "citation-label": "RN698",
+    "issued": {
+     "date-parts": [
+      [
+       1986
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "RN1927",
+   "type": "ACQUISITION",
+   "pages": "226",
+   "notes": "Sammlung Homsy II",
+   "linesCited": [],
+   "document": {
+    "id": "RN1927",
+    "author": [
+     {
+      "given": "G.",
+      "family": "Kalla"
+     }
+    ],
+    "title": "Die Geschichte der Entdeckung der altbabylonischen Sippar-Archive",
+    "container-title": "Zeitschrift für Assyriologie",
+    "page": "201-226",
+    "type": "article-journal",
+    "citation-label": "RN1927",
+    "issued": {
+     "date-parts": [
+      [
+       1999
+      ]
+     ]
+    },
+    "volume": "89",
+    "DOI": "10.1515/zava.1999.89.2.201"
+   }
+  },
+  {
+   "id": "vam1886erwerbungsbucher",
+   "type": "DISCUSSION",
+   "pages": "",
+   "notes": "**Gegenstand**: Bruchstück einer neubabylonischen Thontafel; Vs 3 Zeilen, Rs abgebrochen. Vgl. 1772. außen 5. [*cuneiform*] 6. [*cuneiform*] Babylon.; **Art der Erwerbung**: Desgl. 469.; **Bemerkungen**: pls VAU 4828 [Automatically extracted via Handwritten Text Recognition (HTR). May contain errors.]",
+   "linesCited": [],
+   "document": {
+    "id": "vam1886erwerbungsbucher",
+    "type": "dataset",
+    "title": "Erwerbungsbücher des Vorderasiatischen Museums",
+    "container-title": "Provenienz und Bestand. Online-Publikation der Erwerbungsbücher und Zugangsverzeichnisse der Staatlichen Museen zu Berlin",
+    "author": [
+     {
+      "family": "Vorderasiatisches Museum"
+     }
+    ],
+    "publisher": "Staatliche Museen zu Berlin",
+    "publisher-place": "Berlin",
+    "language": "de",
+    "URL": "https://www.smb.museum/museen-einrichtungen/vorderasiatisches-museum/sammeln-forschen/erwerbungsbuecher/",
+    "issued": {
+     "date-parts": [
+      [
+       1886
+      ],
+      [
+       2024
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "uncuratedReferences": [],
+ "genres": [
+  {
+   "category": [
+    "CANONICAL",
+    "Technical",
+    "Astronomy",
+    "Astronomical Diaries"
+   ],
+   "uncertain": false
+  }
+ ],
+ "introduction": {
+  "text": "",
+  "parts": []
+ },
+ "script": {
+  "period": "Late Babylonian",
+  "periodModifier": "None",
+  "uncertain": false,
+  "sortKey": 16
+ },
+ "externalNumbers": {
+  "cdliNumber": "P567436"
+ },
+ "projects": [],
+ "datesInText": [],
+ "archaeology": {
+  "excavationNumber": null,
+  "site": null,
+  "isRegularExcavation": false,
+  "date": null,
+  "findspotId": null,
+  "findspot": null,
+  "isFindspotUncertain": null,
+  "siteId": null
+ },
+ "dossiers": [],
+ "namedEntities": [],
+ "realia": [],
+ "atf": "@fragment  \n1'. [...] x# 15?# x# x# [...]\n#tr.en: […] … 15th?, … […]\n2'. [SAG G]E₆ sin ina IGI MAŠ.MAŠ IGI 1? [KUŠ₃ ...]\n#tr.en: [beginning of the ni]ght, the moon was 1? [cubit] in front of α Geminorum […]\n3'. ar₂?# MUL₂ ar₂ ša₂ ALLA ša₂ ULU₃ [...]\n#tr.en: behind? δ Cancri […]\n4'. GIR₃-ar₂-ša₂-A 1 ⅔? KUŠ₃ 21 x# [...]\n#tr.en: 1 ⅔? cubits […] β Virginis. The 21st, … […]\n5'. 23 ŠU₂.ŠU₂ GE₆ 25 ina ZALAG₂ [...]\n#tr.en: The 23rd, very overcast. Night of the 25th, last part of the night, […]\n6'. 28 ŠU₂.ŠU₂ GE₆ 29 x# [...]\n#tr.en: The 28th, very overcast. Night of the 29th, … […]\n7'. a-na 1 GIN₂ KU₃.BABBAR e[p₂?-šu₂? ...]\n#tr.en: for 1 shekel of wr[ought?] silver […] \n$ single ruling\n8'. {itu}APIN 30 x# [...]\n#tr.en: Month VIII, (the 1st of which was identical with) the 30th (of the preceding month), … […]\n9'. ina IGI dele-bat 1 K[UŠ₃? ...]\n#tr.en: 1 cu[bit?] in front of Venus […]\n10'. x# x# [...]\n#tr.en: … […]",
+ "hasPhoto": false
+}

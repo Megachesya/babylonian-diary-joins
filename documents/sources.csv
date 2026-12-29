@@ -1,0 +1,20 @@
+what,link,accessed,licence,used_for
+"Transliterations, English translations, references, joins and catalogue data of 1,554 records classified as astronomical diaries",https://www.ebl.lmu.de (interface: /api/fragments/<number>),2026-12-23 and 2026-12-24,CC BY-NC-SA 4.0,search corpus (data/corpus); all texts quoted
+Live records of the fragments used here (saved in documents/ebl_records),"https://www.ebl.lmu.de/library/<number>, e.g. https://www.ebl.lmu.de/library/BM.42128",2026-12-24,CC BY-NC-SA 4.0,line-by-line tables; check that no join is recorded
+Photographs of the fragments (not included; montages in figures/joins),https://www.ebl.lmu.de/api/fragments/<number>/photo,2026-12-24,"(c) The Trustees of the British Museum, CC BY-NC-SA 4.0","montages, line spacing, outlines"
+"Folio VAM 3837, inventory book of the Vorderasiatische Abteilung, Berlin, 1886: sketch and measurements of VAT 1777",https://www.ebl.lmu.de/library/VAT.1777 (folios),2026-12-24,not reproduced; no outline is included,size of VAT 1777 (join 3)
+"Folio JS II 618b, copy by J. N. Strassmaier of BM 46068 with a later note ""-224""",https://www.ebl.lmu.de/library/BM.46068 (folios),2026-12-24,not reproduced,rival date for BM 46068 (join 4)
+"A. J. Sachs and H. Hunger, Astronomical Diaries and Related Texts from Babylonia (ADART) I-III, Vienna 1988, 1989, 1996",https://www.ebl.lmu.de,through the eBL; printed volumes not seen,copyright; texts in the eBL CC BY-NC-SA 4.0,editions of the dated pieces; page numbers
+"H. Hunger, ADART IV: Undated Diaries and Addenda, Vienna 2022",https://doi.org/10.1553/978OEAW90325,through the eBL; index searched; printed volume not seen,copyright; texts in the eBL CC BY-NC-SA 4.0,editions of the undated pieces; page numbers
+"Y. Mitsuma, BM 42803 + 42974: A New Fragment of the Astronomical Diary -375A, N.A.B.U. 2017/3, no. 81",https://sepoa.fr (N.A.B.U. 2017/3),2026-12-24,copyright; four line-ends quoted,third piece of join 4
+"N.A.B.U. 1987 to 2026/3, 164 files",https://sepoa.fr,2026-12-24,copyright; not reproduced,search for earlier publication by museum number
+"CDLI, Cuneiform Digital Library Initiative, records of the pieces",https://cdli.earth,2026-12-24,see cdli.earth,search for earlier joins; CDLI numbers
+"L. C. D. Pinheiro et al. 2026, Automated, auditable dating of the Babylonian Astronomical Diaries, preprint and data",https://arxiv.org/abs/2610.34297 ; https://github.com/tingyuansen/Babylonian_Dating,2026-12-24,"CC BY 4.0 (paper and data), MIT (code)",comparison of dates
+"B. van Leeuwen, J. L. van Zanden, R. J. van der Spek, Monthly prices of various commodities in Babylon, -582 BC to -61 BC, DataverseNL 2025",https://doi.org/10.34894/VJZ5Z9,2026-12-24,CC0,comparison of the barley price in join 21
+"Bright Star Catalogue, 5th revised edition",https://cdsarc.cds.unistra.fr/viz-bin/cat/V/50,2026-12-24,public data,star positions
+JPL Horizons,https://ssd.jpl.nasa.gov/horizons/,2026-12-24,public domain (US government),check of Mars on 22 November 192 BC (join 2)
+"J. Taylor, Temporality on Clay Tablets, in Erasing and Rewriting in Manuscript Cultures, 2025, p. 149",https://doi.org/10.1515/9783111682983-004,2026-12-24,"open access, copyright of the author; short quotation","""dry from day 23"" for BM 40096 (join 2)"
+"Y. Mitsuma, From Preliminary Diaries to Short Diaries, SCIAMVS 16 (2015), p. 53-73",https://www.sciamvs.org,2026-12-24,copyright; not reproduced,description of BM 40096 (join 2)
+"R. Pirngruber, The Impact of Empire on Market Prices in Babylon, PhD thesis, Amsterdam 2012, p. 26",,2026-12-24,copyright; short quotation in the short note,barley price of 374 BC (join 1)
+"R. J. van der Spek, I. L. Finkel, R. Pirngruber, K. Stevens, Babylonian Chronographic Texts from the Hellenistic Period, Atlanta 2025",,not seen; cited after the eBL,copyright,possible earlier joins: not checked in the book
+British Museum collection online,https://www.britishmuseum.org/collection/object/<number>,addresses built from the object numbers in the eBL; only a few pages opened,(c) The Trustees of the British Museum,object numbers
